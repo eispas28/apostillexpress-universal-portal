@@ -2853,7 +2853,7 @@ function ConfirmationScreen({ form, onDone }) {
   return (
     <main className="page" data-screen-label="Order Confirmed">
       {notice ? <div className="scrim"><div className="modal" role="dialog" aria-modal="true" aria-label="Order Delivery Form" style={{ maxWidth: "35rem", width: "calc(100% - 2rem)", padding: 0 }}>
-        <div style={{ padding: "1.75rem var(--ax-space-8) var(--ax-space-5)", borderBottom: "1px solid #DEE2E6" }}><h2 className="modal-title" style={{ margin: 0 }}>Download your Order Delivery Form</h2></div>
+        <div style={{ padding: "1.75rem var(--ax-space-8) var(--ax-space-5)", borderBottom: "1px solid #DEE2E6" }}><h2 className="modal-title" style={{ margin: 0 }}>Download your Order Delivery Forms</h2></div>
         <div style={{ padding: "var(--ax-space-6) var(--ax-space-8)", color: "var(--ax-text-secondary, #495057)", fontSize: "var(--ax-text-md)", lineHeight: 1.5, display: "grid", gap: "var(--ax-space-4)" }}>
           <p style={{ margin: 0 }}>Please download the delivery forms.</p><p style={{ margin: "var(--ax-space-3) 0 0" }}>{isMailIn ? "Print each form and include it with your original documents when you mail them to the Competent Authority. The QR code on the form lets staff find your order at check-in." : "Print each form and bring it with your original documents to your appointment. The QR code on the form lets staff find your order at check-in."}</p>
         </div>
@@ -3306,7 +3306,7 @@ function App() {
       <ConfirmationScreen form={form} onDone={goOrders} />
       }
       {copyNotice ? <div className="scrim"><div className="modal" role="dialog" aria-modal="true" aria-label="Order Delivery Form" style={{ maxWidth: "35rem", width: "calc(100% - 2rem)", padding: 0 }}>
-        <div style={{ padding: "1.75rem var(--ax-space-8) var(--ax-space-5)", borderBottom: "1px solid #DEE2E6" }}><h2 className="modal-title" style={{ margin: 0 }}>Download your Order Delivery Form</h2></div>
+        <div style={{ padding: "1.75rem var(--ax-space-8) var(--ax-space-5)", borderBottom: "1px solid #DEE2E6" }}><h2 className="modal-title" style={{ margin: 0 }}>Download your Order Delivery Forms</h2></div>
         <div style={{ padding: "var(--ax-space-6) var(--ax-space-8)", color: "var(--ax-text-secondary, #495057)", fontSize: "var(--ax-text-md)", lineHeight: 1.5, display: "grid", gap: "var(--ax-space-4)" }}>
           <p style={{ margin: 0 }}>Your copied orders include paper. Download or print the Order Delivery Form and present it to the Competent Authority with your original documents.</p>
           <p style={{ margin: 0 }}>The form stays available after you close this notice.</p>
