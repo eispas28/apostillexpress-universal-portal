@@ -24,9 +24,10 @@
     document.body.classList.remove("ax-mnav-open");
   }
 
-  function item(iconClass, label, active, onClick, href) {
+  function item(iconClass, label, active, onClick, href, newTab) {
     var el = document.createElement(href ? "a" : "button");
     if (href) el.setAttribute("href", href);
+    if (newTab) { el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener"); }
     el.className = "ax-mnav-item" + (active ? " active" : "");
     el.setAttribute("role", "menuitem");
     el.innerHTML = '<i class="bi ' + iconClass + '"></i><span></span>';
@@ -43,16 +44,29 @@
     var links = document.querySelectorAll(".topbar .tb-nav > a, .topbar .tb-nav > button");
     Array.prototype.forEach.call(links, function (src) {
       var icon = src.querySelector("i");
-      var iconClass = icon ? (icon.className.replace(/\bbi\b/, "").trim() || "bi-dot") : "bi-dot";
+      var svg = icon ? null : src.querySelector("svg");
+      var iconClass = icon ? (icon.className.replace(/\bbi\b/, "").trim() || "bi-dot") : (svg ? "" : "bi-dot");
       var labelEl = src.querySelector("span");
       var label = (labelEl ? labelEl.textContent : src.textContent).trim();
       if (!label) return;
-      panel.appendChild(item(iconClass, label, src.classList.contains("active"), function () {
+      var it = item(iconClass, label, src.classList.contains("active"), function () {
         src.click();
-      }));
+      });
+      // links drawn with an inline SVG icon (e.g. Orders) keep that same icon here
+      if (svg) {
+        var copy = svg.cloneNode(true);
+        copy.setAttribute("aria-hidden", "true");
+        copy.setAttribute("focusable", "false");
+        copy.classList.add("ax-mnav-svg");
+        it.replaceChild(copy, it.querySelector("i"));
+      }
+      panel.appendChild(it);
     });
     panel.appendChild(document.createElement("hr")).className = "ax-mnav-sep";
     panel.appendChild(item("bi-person", "My Profile", isProfilePage(), null, "Profile.html"));
+    // FAQ lives in the desktop profile menu, which is hidden on small screens:
+    // offer it here so nothing in the header is lost when the page reflows.
+    panel.appendChild(item("bi-question-circle", "FAQ", false, null, "https://www.gov-secure.com/apostille-xpress/", true));
     panel.appendChild(item("bi-box-arrow-right", "Log Out", false, null, "CustomerAuth.dc.html"));
   }
 
@@ -105,4 +119,14 @@
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
+})();
+
+/* Device preview (press P): one shared script, loaded here so every page gets it. */
+(function () {
+  if (window.__axPreview || document.querySelector('script[data-ax-preview]')) return;
+  var s = document.createElement("script");
+  s.src = "ax-preview.js?v=1";
+  s.setAttribute("data-ax-preview", "");
+  s.defer = true;
+  (document.head || document.documentElement).appendChild(s);
 })();
