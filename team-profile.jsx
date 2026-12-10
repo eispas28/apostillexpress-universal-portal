@@ -70,7 +70,8 @@ function RemoveUserModal({ user, onClose, onRemove }) {
   );
 }
 
-function DField({ label, required, value, onChange, error, placeholder, options }) {
+function DField({ label, required, value, onChange, error, placeholder, options, hint }) {
+  const hintId = React.useId();
   return (
     <div className="field">
       <label className="flabel">{label}{required ? <span className="req"> *</span> : <span className="opt"> (optional)</span>}</label>
@@ -82,9 +83,9 @@ function DField({ label, required, value, onChange, error, placeholder, options 
           <i className="bi bi-chevron-down"></i>
         </div>
       ) : (
-        <input className={"tinput" + (error ? " err" : "")} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} />
+        <input className={"tinput" + (error ? " err" : "")} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} aria-describedby={hint && !error ? hintId : undefined} />
       )}
-      {error ? <div className="field-err">{error}</div> : null}
+      {error ? <div className="field-err">{error}</div> : hint ? <div className="hint" id={hintId}>{hint}</div> : null}
     </div>
   );
 }
@@ -137,7 +138,7 @@ function UpdateProfileDrawer({ user, onClose, onSave }) {
             <DField label="First Name" required value={f.first} onChange={(v) => set({ first: v })} error={show("first")} placeholder="Enter first name" />
             <DField label="Last Name" required value={f.last} onChange={(v) => set({ last: v })} error={show("last")} placeholder="Enter last name" />
             <DField label="Email" required value={f.email} onChange={(v) => set({ email: v })} error={show("email")} placeholder="name@company.com" />
-            <DField label="Phone Number" required value={f.phone} onChange={(v) => set({ phone: v })} error={show("phone")} placeholder="(555) 219-4480" />
+            <DField label="Phone Number" required value={f.phone} onChange={(v) => set({ phone: v })} error={show("phone")} placeholder="Enter phone number" hint="Example: (202) 555-0199 or +44 20 7946 0958" />
             <DField label="Division" value={f.division} onChange={(v) => set({ division: v })} placeholder="Enter division" />
             <DField label="Title" value={f.title} onChange={(v) => set({ title: v })} placeholder="Enter title" />
           </div>

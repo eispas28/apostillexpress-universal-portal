@@ -173,9 +173,9 @@ function CopyOrderScreen({ ctx, form, onCancel, onDone, stateRef, initial }) {
     </main>);
 }
 
-const F = ({ label, req, children }) => <FormField label={label} required={!!req}>{children}</FormField>;
+const F = ({ label, req, hint, hintId, children }) => <FormField label={label} required={!!req} hint={hint ? <span id={hintId}>{hint}</span> : undefined}>{children}</FormField>;
 const UpErr = () => <div className="co-ferr" role="alert" style={{ display: "flex", alignItems: "center", gap: "var(--ax-space-2)", marginTop: "var(--ax-space-2)" }}><i className="bi bi-exclamation-circle-fill" style={{ color: "var(--ax-danger-500)" }}></i><span style={{ color: "var(--ax-danger-700)" }}>Document file is missing. Upload a file to continue.</span></div>;
-const In = ({ v, on, ph, type }) => <Input type={type || "text"} value={v || ""} placeholder={ph} onChange={(e) => on(e.target.value)} />;
+const In = ({ v, on, ph, type, describedBy }) => <Input aria-describedby={describedBy} type={type || "text"} value={v || ""} placeholder={ph} onChange={(e) => on(e.target.value)} />;
 const Sel = ({ v, on, opts, ph }) => <Select value={v || ""} onChange={(e) => on(e.target.value)}><option value="">{ph}</option>{opts.map((o) => <option key={o} value={o}>{o}</option>)}</Select>;
 
 function makeEditable(it, form) {
@@ -260,7 +260,7 @@ function EditOrderPanel({ child, form, title, inPerson, onSave, onClose, orderEd
             {(!inPerson && mailMissing(d)) ? <div className="co-redbar" role="alert"><i className="bi bi-x-circle-fill"></i><div><div className="co-redbar-t">Mailing information is missing.</div><div>Paper apostilles are mailed to this address. Complete the required fields below.</div></div></div> : null}
             <div className="actionbar"><Button variant="primary" size="md" onClick={copyProfile}>Use My Profile Information</Button><button type="button" className="linkbtn" disabled={!Object.values(m).some((v) => (v || "").toString().trim())} onClick={clearMail}>Clear Fields</button></div>
             <div className="fg2"><F label="First Name" req><In v={m.firstName} on={(v) => setMail({ firstName: v })} ph="Enter first name" /></F><F label="Last Name" req><In v={m.lastName} on={(v) => setMail({ lastName: v })} ph="Enter last name" /></F></div>
-            <div className="fg2"><F label="Email" req><In type="email" v={m.email} on={(v) => setMail({ email: v })} ph="Enter email" /></F><F label="Phone Number"><In type="tel" v={m.phone} on={(v) => setMail({ phone: v })} ph="Enter phone number" /></F></div>
+            <div className="fg2"><F label="Email" req><In type="email" v={m.email} on={(v) => setMail({ email: v })} ph="Enter email" /></F><F label="Phone Number" hint="Example: (202) 555-0199 or +44 20 7946 0958" hintId="co-mail-phone-hint"><In describedBy="co-mail-phone-hint" type="tel" v={m.phone} on={(v) => setMail({ phone: v })} ph="Enter phone number" /></F></div>
             <F label="Organization"><In v={m.organization} on={(v) => setMail({ organization: v })} ph="Enter organization" /></F>
             <F label="Address Line 1" req><In v={m.addr1} on={(v) => setMail({ addr1: v })} ph="Enter address line 1" /></F>
             <div className="fg2"><F label="Country" req><Sel v={m.country} on={(v) => setMail({ country: v, state: "" })} opts={window.COUNTRIES} ph="Select country" /></F><window.StateField country={m.country} required value={m.state || ""} onChange={(v) => setMail({ state: v })} /></div>
@@ -278,7 +278,7 @@ function EditOrderPanel({ child, form, title, inPerson, onSave, onClose, orderEd
           </React.Fragment> : null}
           {tab === "cust" ? <React.Fragment>
             <div className="fg2"><F label="First Name" req><In v={c.firstName} on={(v) => setCust({ firstName: v })} ph="Enter first name" /></F><F label="Last Name" req><In v={c.lastName} on={(v) => setCust({ lastName: v })} ph="Enter last name" /></F></div>
-            <div className="fg2"><F label="Email" req><In type="email" v={c.email} on={(v) => setCust({ email: v })} ph="Enter email" /></F><F label="Phone Number"><In type="tel" v={c.phone} on={(v) => setCust({ phone: v })} ph="Enter phone number" /></F></div>
+            <div className="fg2"><F label="Email" req><In type="email" v={c.email} on={(v) => setCust({ email: v })} ph="Enter email" /></F><F label="Phone Number" hint="Example: (202) 555-0199 or +44 20 7946 0958" hintId="co-cust-phone-hint"><In describedBy="co-cust-phone-hint" type="tel" v={c.phone} on={(v) => setCust({ phone: v })} ph="Enter phone number" /></F></div>
             <div className="fg2"><F label="Organization"><In v={c.organization} on={(v) => setCust({ organization: v })} ph="Enter organization" /></F><F label="Title"><In v={c.title} on={(v) => setCust({ title: v })} ph="Enter title" /></F></div>
             {addrShown ? <React.Fragment><window.AddressBlock c={c} set={setCust} required={!d.digital} removable onRemove={() => { setCust({ addr1: "", addr2: "", country: "", state: "", city: "", zip: "" }); setAddrOpen(false); }} /></React.Fragment> :
             <button className="addbtn" onClick={() => setAddrOpen(true)}><i className="bi bi-plus-lg"></i>Add Address{d.digital ? <span style={{ fontWeight: 400, color: "var(--ax-text-tertiary)" }}> (optional)</span> : null}</button>}

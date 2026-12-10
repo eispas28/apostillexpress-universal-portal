@@ -1,8 +1,8 @@
 (function(){
 const { useState, useEffect } = React;
 const { Button, Modal, FormField, Input, Select, FileUpload, Alert } = window.ApostilleXpressDesignSystem_141fbe;
-const F = ({ label, req, children }) => <FormField label={label} required={!!req}>{children}</FormField>;
-const In = ({ v, on, ph, type }) => <Input type={type || "text"} value={v || ""} placeholder={ph} onChange={(e) => on(e.target.value)} />;
+const F = ({ label, req, hint, hintId, children }) => <FormField label={label} required={!!req} hint={hint ? <span id={hintId}>{hint}</span> : undefined}>{children}</FormField>;
+const In = ({ v, on, ph, type, describedBy }) => <Input aria-describedby={describedBy} type={type || "text"} value={v || ""} placeholder={ph} onChange={(e) => on(e.target.value)} />;
 const Sel = ({ v, on, opts, ph }) => <Select value={v || ""} onChange={(e) => on(e.target.value)}><option value="">{ph}</option>{opts.map((o) => <option key={o} value={o}>{o}</option>)}</Select>;
 const g2 = { display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(13rem,100%),1fr))", gap: "var(--ax-space-4)" };
 const fmtBytes = (n) => !n ? "" : n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : n >= 1024 ? Math.round(n / 1024) + " KB" : n + " B";
@@ -70,7 +70,7 @@ function AddFormatModal({ item, form, onClose, onAdd, inPerson: walkIn }) {
           </div>
           <div style={g2}>
             <F label="Email" req><In type="email" v={m.email} on={(v) => setMail({ email: v })} ph="Enter email" />{err(m.email, "Email is required")}</F>
-            <F label="Phone Number"><In type="tel" v={m.phone} on={(v) => setMail({ phone: v })} ph="Enter phone number" /></F>
+            <F label="Phone Number" hint="Example: (202) 555-0199 or +44 20 7946 0958" hintId="fm-mail-phone-hint"><In describedBy="fm-mail-phone-hint" type="tel" v={m.phone} on={(v) => setMail({ phone: v })} ph="Enter phone number" /></F>
           </div>
           <F label="Organization"><In v={m.organization} on={(v) => setMail({ organization: v })} ph="Enter organization" /></F>
           <F label="Address Line 1" req><In v={m.addr1} on={(v) => setMail({ addr1: v })} ph="Enter address line 1" />{err(m.addr1, "Address is required")}</F>
