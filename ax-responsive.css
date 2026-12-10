@@ -228,3 +228,17 @@ img,svg,video,canvas{max-width:100%}
   .ax-modal-foot>button,.modal-foot>button,.confirm-foot>button,
   .ax-modal-foot>.ax-btn,.modal-foot>.ax-btn,.confirm-foot>.ax-btn,.ax-modal>div:last-child>button{flex:1 1 auto!important;white-space:normal!important;min-width:0}
 }
+
+/* ==========================  DOCUMENT PREVIEW AT 320 × 256  ===============
+   WCAG 1.4.10 Reflow: file names, upload times and the toolbar file name
+   wrap instead of being cut to an ellipsis, and on short screens the
+   preview dialog grows with its content so the whole dialog scrolls.      */
+@media (max-width:480px),(max-height:480px){
+  .pv-modal{height:auto!important;overflow:visible!important}
+  .pv-body{flex-direction:column;flex:none}
+  .pv-side{width:auto;margin:var(--ax-space-3) var(--ax-space-3) 0}
+  .pv-view{margin:var(--ax-space-3);flex:none}
+  .pv-stage{flex:none;height:18rem}
+  .pv-tname{flex-wrap:wrap}
+  .pv-file .pfn,.pv-file .pfs,.pv-tname,.pv-tname>span{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;min-width:0}
+}
