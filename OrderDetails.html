@@ -779,7 +779,7 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .pf{display:flex;flex-direction:column;gap:0.4375rem}
 .pf.row2{display:grid;grid-template-columns:1fr 1fr;gap:0.875rem}
 .pf>label{font-size:var(--ax-text-sm);font-weight:600;color:var(--ax-text-primary)}
-.pf input,.pf textarea,.pf select{font-family:inherit;font-size:0.9375rem;color:var(--ax-text-primary);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem 0.8125rem;background:var(--ax-surface-card);width:100%;transition:border-color .12s,box-shadow .12s}
+.pf input,.pf textarea,.pf select{font-family:inherit;font-size:0.9375rem;color:var(--ax-text-primary);border:1px solid var(--ax-border-input,#8D949B);border-radius:var(--ax-radius-md);padding:0.6875rem 0.8125rem;background:var(--ax-surface-card);width:100%;transition:border-color .12s,box-shadow .12s}
 .pf input:focus,.pf textarea:focus,.pf select:focus{outline:none;border-color:var(--ax-aqua);box-shadow:var(--ax-focus-ring)}
 .pf textarea{resize:vertical;min-height:5.25rem}
 .pf select{cursor:pointer}
@@ -845,10 +845,10 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .flabel,.flabel2{font-size:var(--ax-text-md);font-weight:var(--ax-fw-regular);color:var(--ax-gray-700);margin-bottom:var(--ax-space-1-5);line-height:1.25rem}
 .flabel2 .opt{color:var(--ax-gray-600)}
 .field-err{font-size:var(--ax-text-sm);line-height:1.25rem;color:var(--ax-danger);margin-top:var(--ax-space-1-5)}
-.tinput,.tselect,.tsearch input,.searchbox input,.selwrap select,.pf-selwrap select,.tarea,.permsel-btn{border:1px solid #CED4DA;border-radius:var(--ax-radius-md);background-color:#fff;box-shadow:0 1px 2px rgba(10,13,18,.05);font-family:var(--ax-font-base);font-size:var(--ax-text-md);line-height:1.25rem;color:var(--ax-text-primary);padding-top:0.625rem;padding-bottom:0.625rem;transition:border-color .12s ease,box-shadow .12s ease}
+.tinput,.tselect,.tsearch input,.searchbox input,.selwrap select,.pf-selwrap select,.tarea,.permsel-btn{border:1px solid var(--ax-border-input,#8D949B);border-radius:var(--ax-radius-md);background-color:#fff;box-shadow:0 1px 2px rgba(10,13,18,.05);font-family:var(--ax-font-base);font-size:var(--ax-text-md);line-height:1.25rem;color:var(--ax-text-primary);padding-top:0.625rem;padding-bottom:0.625rem;transition:border-color .12s ease,box-shadow .12s ease}
 .tinput,.tselect,.tarea{padding-left:0.875rem}
 .tinput:focus,.tselect:focus,.tsearch input:focus,.searchbox input:focus,.selwrap select:focus,.pf-selwrap select:focus,.permsel-btn:focus-visible{outline:none;border-color:var(--ax-focus-control);box-shadow:var(--ax-focus-ring-control)}
-.tinput:hover,.tselect:hover,.tsearch input:hover,.searchbox input:hover,.selwrap select:hover,.pf-selwrap select:hover,.permsel-btn:hover{border-color:#CED4DA}
+.tinput:hover,.tselect:hover,.tsearch input:hover,.searchbox input:hover,.selwrap select:hover,.pf-selwrap select:hover,.permsel-btn:hover{border-color:var(--ax-border-input,#8D949B)}
 .tinput.err,.tselect.err,.tarea.err{border-color:#F1AEB5}
 .tinput.err:focus,.tselect.err:focus{border-color:#F04438;box-shadow:0 0 0 4px rgba(240,68,56,.25)}
 .tinput::placeholder,.tsearch input::placeholder,.searchbox input::placeholder{color:var(--ax-gray-600)}
