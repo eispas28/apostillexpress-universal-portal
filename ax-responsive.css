@@ -215,3 +215,16 @@ img,svg,video,canvas{max-width:100%}
   .srow-name h3,.meta-line,.meta-link{overflow-wrap:anywhere}
   .doc-name,.file-name,.pv-file .pfn,.em-att-n,.resend-meta span{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
 }
+
+/* ==========================  DIALOGS ON SMALL / SHORT SCREENS  ============
+   WCAG 1.4.10 Reflow (320 × 256): the whole dialog scrolls as one page
+   instead of pinning its header and footer, so the title, Close button,
+   every field and the action buttons are always reachable.                */
+@media (max-width:480px),(max-height:480px){
+  .scrim,.ax-scrim,.ax-modal-backdrop{align-items:flex-start!important;overflow-y:auto!important;padding:var(--ax-space-2)!important}
+  .scrim>.modal,.scrim>.confirm,.ax-modal{max-height:none!important;overflow:visible!important;margin:auto 0!important;flex-shrink:0}
+  .modal-body,.ax-modal-body,.cmodal-body,.ax-modal>div{overflow:visible!important;flex:none!important;min-height:auto}
+  .ax-modal-foot,.modal-foot,.confirm-foot,.ax-modal>div:last-child{flex-wrap:wrap!important}
+  .ax-modal-foot>button,.modal-foot>button,.confirm-foot>button,
+  .ax-modal-foot>.ax-btn,.modal-foot>.ax-btn,.confirm-foot>.ax-btn,.ax-modal>div:last-child>button{flex:1 1 auto!important;white-space:normal!important;min-width:0}
+}
