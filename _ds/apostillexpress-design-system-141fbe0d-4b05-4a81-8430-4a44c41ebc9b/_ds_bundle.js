@@ -644,7 +644,7 @@ function CloseButton({
   const st = state || (hover ? "hover" : focus ? "focused" : "default");
   const [box, ico] = DIM[size] || DIM.sm;
   const bg = st === "default" ? "transparent" : darkBackground ? "rgba(255,255,255,0.2)" : st === "hover" ? "rgb(250,250,250)" : "rgb(255,255,255)";
-  const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "rgb(164,167,174)" : "rgb(113,118,128)";
+  const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close, #848B92)" : "rgb(113,118,128)";
   return /*#__PURE__*/React.createElement("button", _extends({
     type: "button",
     "aria-label": label,
@@ -1810,7 +1810,7 @@ function Alert({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-text-tertiary)",
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 2,
       height: "fit-content"
@@ -2072,7 +2072,7 @@ function Badge({
       border: "none",
       background: "transparent",
       cursor: "pointer",
-      color: solid ? "#fff" : c.x,
+      color: solid ? "#fff" : "var(--ax-icon-close, #848B92)",
       borderRadius: pill && !modern ? 9999 : 3
     }
   }, /*#__PURE__*/React.createElement(Close, {
@@ -2165,7 +2165,7 @@ function Tag({
       display: "inline-flex",
       border: "none",
       background: "transparent",
-      color: c.fg,
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 2,
       borderRadius: 3,
@@ -2586,7 +2586,7 @@ function Toast({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-text-tertiary)",
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 2
     }
@@ -3115,7 +3115,7 @@ function FileUpload({
       style: {
         border: "none",
         background: "transparent",
-        color: "var(--ax-text-tertiary)",
+        color: "var(--ax-icon-close, #848B92)",
         cursor: "pointer",
         padding: 2
       }
@@ -3920,7 +3920,7 @@ function SearchBox({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-text-tertiary)",
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 2
     }
@@ -5378,7 +5378,7 @@ function Drawer({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-text-tertiary)",
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 4
     }
@@ -5906,7 +5906,7 @@ function Modal({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-text-tertiary)",
+      color: "var(--ax-icon-close, #848B92)",
       cursor: "pointer",
       padding: 4,
       marginTop: -2
