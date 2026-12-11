@@ -42,8 +42,8 @@ a{color:var(--ax-sea-depths)}a:hover{color:var(--ax-teal-700)}
 .btn-primary:hover{background:var(--ax-teal-700)}
 .btn-primary:active{transform:translateY(0.03125rem)}
 .btn-primary:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
-.btn-sec{display:inline-flex;align-items:center;gap:var(--ax-space-2);background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.5625rem 0.875rem;font-family:inherit;font-size:var(--ax-text-sm);font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:var(--ax-shadow-xs);transition:background .12s ease,border-color .12s ease}
-.btn-sec:hover{background:var(--ax-gray-100);border-color:var(--ax-border-strong)}
+.btn-sec{display:inline-flex;align-items:center;gap:var(--ax-space-2);background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.5625rem 0.875rem;font-family:inherit;font-size:var(--ax-text-sm);font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:var(--ax-shadow-xs);transition:background .12s ease,border-color .12s ease}
+.btn-sec:hover{background:var(--ax-gray-100);border-color:var(--ax-border-button,#848B92)}
 .btn-sec:active{transform:translateY(0.03125rem)}
 .btn-sec:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .btn-sec:disabled{opacity:.55;cursor:not-allowed}
@@ -385,6 +385,9 @@ button.stat:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .tinput::placeholder,.tsearch input::placeholder,.searchbox input::placeholder{color:var(--ax-gray-600)}
 .tinput:disabled,.tselect:disabled{background:var(--ax-surface-disabled);cursor:not-allowed}
 .drawer-body .dgrid{gap:var(--ax-space-4)}.drawer-body .dgrid .field,.drawer-body .field{margin-bottom:0}.drawer-body>*+*{margin-top:var(--ax-space-4)}
+
+/* contrast fixes: disabled secondary buttons keep #CED4DA */
+.btn-sec:disabled{border-color:#CED4DA}
 </style>
 <link rel="stylesheet" href="ax-responsive.css?v=19">
 <script src="./ax-mobile-nav.js?v=17" defer></script>

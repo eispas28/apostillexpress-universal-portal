@@ -8,14 +8,14 @@
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="ds/tokens/fonts.css?v=14">
-<link rel="stylesheet" href="ds/tokens/colors.css?v=14">
+<link rel="stylesheet" href="ds/tokens/colors.css?v=20">
 <link rel="stylesheet" href="ds/tokens/typography.css?v=15">
 <link rel="stylesheet" href="ds/tokens/spacing.css?v=14">
 <link rel="stylesheet" href="ds/tokens/shadows.css?v=14">
 <link rel="stylesheet" href="ds/tokens/base.css?v=14">
-<link rel="stylesheet" href="ds/components.css?v=14">
+<link rel="stylesheet" href="ds/components.css?v=20">
 <link rel="stylesheet" href="ds/styles.css?v=14">
-<script src="ds/ds-bundle.js?v=14"></script>
+<script src="ds/ds-bundle.js?v=20"></script>
 <script>
 // Shared mock order model for the Order Overview (parent) and Order Details
 // (child) pages. A parent order groups multiple child orders (apostilles),
@@ -667,11 +667,11 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .ppill{display:inline-flex;align-items:center;padding:var(--ax-space-1) 0.625rem;border-radius:0.3125rem;font-size:var(--ax-text-xs);font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .ppill.digital{background:var(--ax-info-50);color:var(--ax-info-700)}
 .ppill.paper{background:#EFE7FB;color:#6941C6}
-.icon-btn{width:2.5rem;height:2.5rem;border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);background:var(--ax-surface-card);display:inline-flex;align-items:center;justify-content:center;color:var(--ax-text-secondary);font-size:1.0625rem;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;flex-shrink:0}
+.icon-btn{width:2.5rem;height:2.5rem;border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);background:var(--ax-surface-card);display:inline-flex;align-items:center;justify-content:center;color:var(--ax-text-secondary);font-size:1.0625rem;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;flex-shrink:0}
 .icon-btn:hover:not(:disabled){background:var(--ax-gray-100);color:var(--ax-text-primary)}
 .icon-btn:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .icon-btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none;background:var(--ax-gray-100)}
-.dlbtn{display:inline-flex;align-items:center;gap:0.625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease}
+.dlbtn{display:inline-flex;align-items:center;gap:0.625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease}
 .dlbtn:hover{background:var(--ax-gray-100)}
 .dlbtn:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .dlbtn i{font-size:1.0625rem;color:var(--ax-text-secondary)}
@@ -710,7 +710,7 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 /* ---- Recipient card ---- */
 .recip-card{margin-top:var(--ax-space-6)}
 .recip-head .acts{display:flex;align-items:center;gap:var(--ax-space-3)}
-.btn-secondary{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;white-space:nowrap}
+.btn-secondary{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;white-space:nowrap}
 .btn-secondary:hover:not(:disabled){background:var(--ax-gray-100)}
 .btn-secondary:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .btn-secondary:disabled{opacity:.45;cursor:not-allowed;box-shadow:none;background:var(--ax-gray-100)}
@@ -760,7 +760,7 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .confirm-list .ci b{font-weight:600}
 .confirm-list .ci span{color:var(--ax-text-tertiary)}
 
-.btn-ghost{background:none;border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;transition:background .12s}
+.btn-ghost{background:none;border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;transition:background .12s}
 .btn-ghost:hover{background:var(--ax-gray-100)}
 .btn-danger{background:var(--ax-danger-600,#E33B32);color:#fff;border:none;border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;transition:background .12s}
 .btn-danger:hover{background:var(--ax-danger-700)}
@@ -798,8 +798,8 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .panel-foot .btn-teal:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 .panel-foot .btn-teal:disabled:hover{background:var(--ax-sea-depths)}
 /* ---- Prepaid shipping label ---- */
-.add-prepaid{display:inline-flex;align-items:center;gap:0.5625rem;align-self:flex-start;background:var(--ax-surface-card);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem var(--ax-space-4);font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;transition:background .12s,border-color .12s}
-.add-prepaid:hover{border-color:var(--ax-border-strong);background:var(--ax-gray-100)}
+.add-prepaid{display:inline-flex;align-items:center;gap:0.5625rem;align-self:flex-start;background:var(--ax-surface-card);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem var(--ax-space-4);font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;transition:background .12s,border-color .12s}
+.add-prepaid:hover{border-color:var(--ax-border-button,#848B92);background:var(--ax-gray-100)}
 .add-prepaid i{color:var(--ax-sea-depths)}
 .prepaid-card{border:1px solid var(--ax-border-subtle);border-radius:0.5rem;padding:var(--ax-space-4) 1.125rem;background:var(--ax-gray-100);display:flex;flex-direction:column;gap:var(--ax-space-3)}
 .prepaid-head{display:flex;align-items:center;justify-content:space-between;font-size:0.9375rem;font-weight:700;color:var(--ax-text-primary)}
@@ -853,6 +853,9 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .tinput.err:focus,.tselect.err:focus{border-color:#F04438;box-shadow:0 0 0 4px rgba(240,68,56,.25)}
 .tinput::placeholder,.tsearch input::placeholder,.searchbox input::placeholder{color:var(--ax-gray-600)}
 .tinput:disabled,.tselect:disabled{background:var(--ax-surface-disabled);cursor:not-allowed}
+
+/* contrast fixes: disabled secondary buttons keep #CED4DA */
+.icon-btn:disabled,.dlbtn:disabled,.btn-secondary:disabled,.btn-ghost:disabled,.add-prepaid:disabled{border-color:#CED4DA}
 </style>
 <link rel="stylesheet" href="ax-responsive.css?v=19">
 <script src="./ax-mobile-nav.js?v=17" defer></script>

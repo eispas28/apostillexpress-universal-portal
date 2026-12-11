@@ -130,22 +130,22 @@ const NEUTRAL = {
   secondary: {
     default: {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px rgb(206,212,218), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
       c: "rgb(73,80,87)"
     },
     hover: {
       bg: "rgb(242,242,242)",
-      sh: "inset 0 0 0 1px rgb(206,212,218), 0px 2px 4px 0px rgba(0,0,0,0.075)",
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)",
       c: "rgb(52,58,64)"
     },
     focus: {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px rgb(213,215,218), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
       c: "rgb(52,58,64)"
     },
     loading: {
       bg: "rgb(248,249,250)",
-      sh: "inset 0 0 0 1px rgb(206,212,218), 0px 2px 4px 0px rgba(0,0,0,0.075)",
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)",
       c: "rgb(73,80,87)"
     },
     disabled: DISABLED_SOLID,
@@ -710,8 +710,8 @@ const LOOK = {
     x: ["rgb(248,249,250)", "inset 0 0 0 1px rgb(233,234,235)", "rgb(173,181,189)"]
   },
   secondary: {
-    d: ["rgb(255,255,255)", "inset 0 0 0 1px rgb(206,212,218), " + SH, "rgb(73,80,87)"],
-    h: ["rgb(242,242,242)", "inset 0 0 0 1px rgb(206,212,218), 0px 2px 4px 0px rgba(0,0,0,0.075)", "rgb(52,58,64)"],
+    d: ["rgb(255,255,255)", "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH, "rgb(73,80,87)"],
+    h: ["rgb(242,242,242)", "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)", "rgb(52,58,64)"],
     x: ["rgb(248,249,250)", "inset 0 0 0 1px rgb(206,212,218), 0px 1px 2px 0px rgba(10,13,18,0.05)", "rgb(164,167,174)"]
   },
   tertiary: {
@@ -802,17 +802,17 @@ function look(h, st) {
     };
     if (st === "hover") return {
       bg: "rgb(242,242,242)",
-      sh: "inset 0 0 0 1px rgb(213,215,218), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
       c: "rgb(73,80,87)"
     };
     if (st === "focused") return {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px rgb(213,215,218), " + SH + ", " + RING,
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH + ", " + RING,
       c: "rgb(113,118,128)"
     };
     return {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px rgb(206,212,218), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
       c: "rgb(113,118,128)"
     };
   }

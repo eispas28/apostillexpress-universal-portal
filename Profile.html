@@ -8,14 +8,14 @@
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="ds/tokens/fonts.css?v=14">
-<link rel="stylesheet" href="ds/tokens/colors.css?v=14">
+<link rel="stylesheet" href="ds/tokens/colors.css?v=20">
 <link rel="stylesheet" href="ds/tokens/typography.css?v=15">
 <link rel="stylesheet" href="ds/tokens/spacing.css?v=14">
 <link rel="stylesheet" href="ds/tokens/shadows.css?v=14">
 <link rel="stylesheet" href="ds/tokens/base.css?v=14">
-<link rel="stylesheet" href="ds/components.css?v=14">
+<link rel="stylesheet" href="ds/components.css?v=20">
 <link rel="stylesheet" href="ds/styles.css?v=14">
-<script src="ds/ds-bundle.js?v=14"></script>
+<script src="ds/ds-bundle.js?v=20"></script>
 <script src="./geoData.js"></script>
 <link rel="stylesheet" href="ax-overlays.css?v=14">
 <style>
@@ -95,8 +95,8 @@ body{font-family:var(--ax-font-base);color:var(--ax-text-primary);background:var
 .addr-saved .addr-label{font-size:var(--ax-text-md);font-weight:700;margin-bottom:var(--ax-space-2)}
 .addr-saved .addr-lines{font-size:var(--ax-text-md);color:var(--ax-text-primary);line-height:1.55}
 .muted{font-size:var(--ax-text-md);color:var(--ax-text-tertiary)}
-.addbtn{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-surface-card);border:1px solid var(--ax-border);border-radius:var(--ax-radius-md);padding:0.6875rem var(--ax-space-4);font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;box-shadow:var(--ax-shadow-xs);margin-top:1.125rem;transition:border-color .12s ease,background .12s ease}
-.addbtn:hover{border-color:var(--ax-border-strong);background:var(--ax-gray-100)}
+.addbtn{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-surface-card);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem var(--ax-space-4);font-family:inherit;font-size:0.9375rem;font-weight:600;color:var(--ax-text-primary);cursor:pointer;box-shadow:var(--ax-shadow-xs);margin-top:1.125rem;transition:border-color .12s ease,background .12s ease}
+.addbtn:hover{border-color:var(--ax-border-button,#848B92);background:var(--ax-gray-100)}
 .addbtn i{font-size:0.9375rem;color:var(--ax-text-tertiary)}
 /* ---- Preferences ---- */
 .pref-block{margin-top:var(--ax-space-0-5)}
@@ -164,6 +164,9 @@ body{font-family:var(--ax-font-base);color:var(--ax-text-primary);background:var
 .tinput.err:focus,.tselect.err:focus{border-color:#F04438;box-shadow:0 0 0 4px rgba(240,68,56,.25)}
 .tinput::placeholder,.tsearch input::placeholder,.searchbox input::placeholder{color:var(--ax-gray-600)}
 .tinput:disabled,.tselect:disabled{background:var(--ax-surface-disabled);cursor:not-allowed}
+
+/* contrast fixes: disabled secondary buttons keep #CED4DA */
+.addbtn:disabled{border-color:#CED4DA}
 </style>
 <link rel="stylesheet" href="ax-responsive.css?v=19">
 <script src="./ax-mobile-nav.js?v=17" defer></script>
