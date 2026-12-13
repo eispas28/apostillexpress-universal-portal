@@ -257,7 +257,7 @@
       list.forEach(function (o) {
         (o.children || []).forEach(function (c) {
           var x = cxMap[c.number];
-          if (x) { c.status = "Cancelled"; c.cancelReason = x.reason; c.refundNote = x.refund; c.unpaid = true; }
+          if (x) { c.status = "Cancelled"; c.cancelReason = "Canceled before the appointment"; c.refundNote = "No refund has been issued for this order."; c.unpaid = true; }
         });
       });
     } catch (e) {}
