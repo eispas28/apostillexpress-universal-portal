@@ -251,6 +251,16 @@
         kids[b].number = core + "_" + ("0000" + (b + 1)).slice(-4);
       }
     }
+    // Orders canceled from Order Overview (prototype persistence): child -> { reason, refund }
+    try {
+      var cxMap = JSON.parse(localStorage.getItem("ax_cancelled") || "{}");
+      list.forEach(function (o) {
+        (o.children || []).forEach(function (c) {
+          var x = cxMap[c.number];
+          if (x) { c.status = "Cancelled"; c.cancelReason = x.reason; c.refundNote = x.refund; c.unpaid = true; }
+        });
+      });
+    } catch (e) {}
     var seen = {}, out = [];
     for (var i = 0; i < list.length; i++) {
       if (seen[list[i].number]) continue;
@@ -370,7 +380,7 @@
       case "Rejected":
         return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Your request was rejected", body: "Your request cannot be processed for the following reason(s):", reasonBlock: { reasonLabel: "Rejection reason:", reason: child.rejectionReason || "Improper Notarization/Certification", nextLabel: "Next steps:", next: "Please address the issue noted above and submit a new order at your earliest convenience.", refundLabel: "Refund:", refund: "A refund has already been processed." } };
       case "Cancelled":
-        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order Cancelled", lines: [["Reason:", child.cancelReason || "Customer requested cancellation."], child.unpaid ? ["Refund:", "No refund applies — this incomplete order was canceled before payment."] : ["Refund:", "A refund has already been processed."]] };
+        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order Canceled", lines: [["Reason:", child.cancelReason || "Customer requested cancellation."], ["Refund:", child.refundNote || (child.unpaid ? "No refund applies — this incomplete order was canceled before payment." : "A refund has already been processed.")]] };
       case "Revoked & Cancelled":
         return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order #" + child.number + " Revoked & Cancelled", body: "Your Apostille Certificate has been revoked and cancelled.", lines: [["Reason:", child.revokeReason || "Illegible"]] };
       default:
