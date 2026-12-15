@@ -1717,115 +1717,367 @@ Object.assign(__ds_scope, { Table });
 
 // components/feedback/Alert.jsx
 try { (() => {
-const KINDS = {
-  info: {
-    bg: "var(--ax-info-50)",
-    bd: "var(--ax-info-200)",
-    fg: "var(--ax-info-700)",
-    icon: "info-circle-fill"
-  },
-  success: {
-    bg: "var(--ax-success-50)",
-    bd: "var(--ax-success-200)",
-    fg: "var(--ax-success-600)",
-    icon: "check-circle-fill"
-  },
-  warning: {
-    bg: "var(--ax-warning-50)",
-    bd: "var(--ax-warning-200)",
-    fg: "var(--ax-warning-700)",
-    icon: "exclamation-triangle-fill"
-  },
-  danger: {
-    bg: "var(--ax-danger-50)",
-    bd: "var(--ax-danger-200)",
-    fg: "var(--ax-danger-600)",
-    icon: "x-circle-fill"
-  },
-  brand: {
-    bg: "var(--ax-teal-50)",
-    bd: "var(--ax-teal-100)",
-    fg: "var(--ax-sea-depths)",
-    icon: "stars"
-  }
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+// Figma "Alert" component set (Design System 2.0, node 3896:7102):
+// Theme Light | Dark × Hierarchy Primary | Secondary × Variant Info | Warning | Error | Success × Breakpoint Desktop | Mobile.
+// Toggles: Show heading, Show Info Icon, Description, Action, Show Close Button, Show additional content.
+// Primary tints are Figma's overlays: 100-shade at 48% on white (light) and 800-shade at 32% on gray-900 (dark).
+
+const FG_LIGHT = {
+  info: "var(--ax-blue-700)",
+  warning: "var(--ax-yellow-800)",
+  error: "var(--ax-red-800)",
+  success: "var(--ax-green-800)"
+};
+const FG_DARK = {
+  info: "var(--ax-blue-300)",
+  warning: "var(--ax-yellow-300)",
+  error: "var(--ax-red-300)",
+  success: "var(--ax-green-300)"
+};
+const TINT_LIGHT = {
+  info: "--ax-blue-100",
+  warning: "--ax-yellow-100",
+  error: "--ax-red-100",
+  success: "--ax-green-100"
+};
+const BD_LIGHT = {
+  info: "var(--ax-blue-200)",
+  warning: "var(--ax-yellow-200)",
+  error: "var(--ax-red-200)",
+  success: "var(--ax-green-200)"
+};
+const BASE_DARK = {
+  info: "--ax-blue-800",
+  warning: "--ax-yellow-800",
+  error: "--ax-red-800",
+  success: "--ax-green-800"
 };
 
+// Legacy `kind` values map onto the Figma variants (danger → Error; brand has no Figma variant → Info).
+const KIND_TO_VARIANT = {
+  info: "info",
+  success: "success",
+  warning: "warning",
+  danger: "error",
+  error: "error",
+  brand: "info"
+};
+function look(theme, hierarchy, v) {
+  if (theme === "dark") {
+    if (hierarchy === "secondary") return {
+      bg: "var(--ax-gray-900)",
+      bd: "var(--ax-gray-800)",
+      text: "var(--ax-gray-100)",
+      icon: FG_DARK[v]
+    };
+    return {
+      bg: `color-mix(in srgb, var(${BASE_DARK[v]}) 32%, var(--ax-gray-900))`,
+      bd: `var(${BASE_DARK[v]})`,
+      text: FG_DARK[v],
+      icon: FG_DARK[v]
+    };
+  }
+  if (hierarchy === "secondary") return {
+    bg: "var(--ax-white)",
+    bd: "var(--ax-gray-300)",
+    text: "var(--ax-gray-900)",
+    icon: FG_LIGHT[v]
+  };
+  return {
+    bg: `color-mix(in srgb, var(${TINT_LIGHT[v]}) 48%, var(--ax-white))`,
+    bd: BD_LIGHT[v],
+    text: FG_LIGHT[v],
+    icon: FG_LIGHT[v]
+  };
+}
+
+// Desktop / Mobile metrics from Figma. "auto" switches to Mobile below 576px (Bootstrap sm).
+const CSS = `
+.ax-alert{--axa-pad:var(--ax-space-6);--axa-gap:var(--ax-space-4);--axa-h:var(--ax-text-xl);--axa-hlh:30px;--axa-close:16px;--axa-cr:-12px;--axa-ct:-8px;--axa-dcr:-10px;--axa-dct:-10px}
+.ax-alert[data-breakpoint=mobile]{--axa-pad:var(--ax-space-4);--axa-gap:var(--ax-space-2);--axa-h:var(--ax-text-md);--axa-hlh:24px;--axa-close:36px;--axa-cr:2px;--axa-ct:2px;--axa-dcr:0px;--axa-dct:0px}
+@media (max-width:575.98px){.ax-alert[data-breakpoint=auto]{--axa-pad:var(--ax-space-4);--axa-gap:var(--ax-space-2);--axa-h:var(--ax-text-md);--axa-hlh:24px;--axa-close:36px;--axa-cr:2px;--axa-ct:2px;--axa-dcr:0px;--axa-dct:0px}}
+.ax-alert__desc a{color:inherit;text-decoration:underline}
+.ax-alert__extra a{color:inherit;text-decoration:underline}
+.ax-alert__extra p{margin:0}
+.ax-alert__extra ul,.ax-alert__extra ol{margin:0;padding-left:1.25rem}
+`;
+// Icon/text alignment: the icon slot takes the height of the first text line (heading line
+// height when a heading shows, else the body line height) and centers the 24px icon in it.
+const BODY_LH = "calc(var(--ax-text-md) * 1.5)";
+let cssInjected = false;
+function injectCss() {
+  if (cssInjected || typeof document === "undefined") return;
+  cssInjected = true;
+  const s = document.createElement("style");
+  s.setAttribute("data-ax", "alert-v2");
+  s.textContent = CSS;
+  document.head.appendChild(s);
+}
+
+// Icons use the vector data of Figma's Essentials/alert/circle, arrow-narrow-right, Arrows/arrow/right and x-close.
+const AlertCircle = () => /*#__PURE__*/React.createElement("svg", {
+  width: "24",
+  height: "24",
+  viewBox: "0 0 24 24",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M12 8V13M12 16V16.01M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z",
+  stroke: "currentColor",
+  strokeWidth: "2",
+  strokeLinecap: "round"
+}));
+const ArrowNarrowRight = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true",
+  style: {
+    color: "var(--ax-gray-500)"
+  }
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M11.6667 5L16.6667 10L11.6667 15M3.3333 10H16.6667",
+  stroke: "currentColor",
+  strokeWidth: "1.6667",
+  strokeLinecap: "round",
+  strokeLinejoin: "round"
+}));
+const ArrowRight = () => /*#__PURE__*/React.createElement("svg", {
+  width: "16",
+  height: "16",
+  viewBox: "0 0 16 16",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M3.3333 8H12M8.6667 4L12.1953 7.5286C12.4556 7.7889 12.4556 8.2111 12.1953 8.4714L8.6667 12",
+  stroke: "currentColor",
+  strokeWidth: "1.5",
+  strokeLinecap: "round",
+  strokeLinejoin: "round"
+}));
+const XClose = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M15 5L5 15M5 5L15 15",
+  stroke: "currentColor",
+  strokeWidth: "1.67",
+  strokeLinecap: "round",
+  strokeLinejoin: "round"
+}));
+
+// The close controls reuse the system's CloseButton (dark) and UtilityButton (light), looked up
+// from the bundle namespace at render time because each source file is bundled in its own scope.
+function dsPart(name) {
+  const ns = typeof window !== "undefined" ? window.ApostilleXpressDesignSystem_141fbe : null;
+  return ns && ns[name];
+}
+
 /**
- * Alert — inline contextual message. Uses Bootstrap Icons by default
- * (pass your own `icon` node to override). Optional title + dismiss.
+ * Alert — inline contextual message, matching the Figma Alert component set.
+ * Every section toggles independently: showHeading, showInfoIcon, showDescription,
+ * showAction, showCloseButton, showAdditionalContent.
  */
 function Alert({
-  kind = "info",
+  theme = "light",
+  hierarchy = "primary",
+  variant,
+  kind,
+  breakpoint = "auto",
   title,
+  description,
   children,
+  actionLabel,
+  actionHref,
+  onAction,
   icon,
   onDismiss,
+  dismissLabel = "Dismiss",
+  showHeading,
+  showInfoIcon = true,
+  showDescription,
+  showAction,
+  showCloseButton,
+  showAdditionalContent,
   className = "",
-  style = {}
+  style = {},
+  ...props
 }) {
-  const k = KINDS[kind] || KINDS.info;
-  return /*#__PURE__*/React.createElement("div", {
-    role: "alert",
-    className: `ax-alert ${className}`,
+  injectCss();
+  const CloseButton = dsPart("CloseButton");
+  const UtilityButton = dsPart("UtilityButton");
+  const v = KIND_TO_VARIANT[variant || kind] || "info";
+  const dark = theme === "dark";
+  const L = look(dark ? "dark" : "light", hierarchy === "secondary" ? "secondary" : "primary", v);
+
+  // Legacy usage: <Alert title="…">message</Alert> — children are the description when no
+  // `description` prop is given and the additional-content slot isn't requested.
+  const legacy = description === undefined && showAdditionalContent === undefined;
+  const descNode = legacy ? children : description;
+  const extraNode = legacy ? null : children;
+  const hasHeading = showHeading ?? (title != null && title !== false);
+  const hasDesc = showDescription ?? (descNode != null && descNode !== false);
+  const hasExtra = showAdditionalContent ?? (extraNode != null && extraNode !== false);
+  const hasAction = showAction ?? actionLabel != null;
+  const hasClose = showCloseButton ?? typeof onDismiss === "function";
+  const actionStyle = dark ? {
+    color: "var(--ax-gray-100)",
+    gap: "var(--ax-space-1-5)",
+    lineHeight: "20px",
+    letterSpacing: "0.1px",
+    borderRadius: "var(--ax-radius-sm)"
+  } : {
+    lineHeight: "normal"
+  };
+  const actionInner = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("span", null, actionLabel), dark ? /*#__PURE__*/React.createElement(ArrowRight, null) : /*#__PURE__*/React.createElement(ArrowNarrowRight, null));
+  const linkBtnBase = {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: "var(--ax-space-1)",
+    padding: 0,
+    border: "none",
+    background: "transparent",
+    fontFamily: "var(--ax-font-base)",
+    fontWeight: "var(--ax-fw-semibold)",
+    fontSize: "var(--ax-text-sm)",
+    color: "var(--ax-gray-700)",
+    textDecoration: "none",
+    cursor: "pointer",
+    whiteSpace: "nowrap",
+    alignSelf: "flex-start"
+  };
+  return /*#__PURE__*/React.createElement("div", _extends({
+    role: v === "error" || v === "warning" ? "alert" : "status",
+    "data-breakpoint": breakpoint,
+    "data-theme": dark ? "dark" : "light",
+    "data-hierarchy": hierarchy === "secondary" ? "secondary" : "primary",
+    "data-variant": v,
+    className: `ax-alert ax-alert--${v} ${className}`
+  }, props, {
     style: {
       display: "flex",
-      gap: "12px",
-      padding: "14px 16px",
-      background: k.bg,
-      border: `1px solid ${k.bd}`,
-      borderRadius: "var(--ax-radius-lg)",
+      alignItems: "flex-start",
+      gap: "var(--axa-gap)",
+      padding: "var(--axa-pad)",
+      boxSizing: "border-box",
+      width: "100%",
+      overflow: "hidden",
+      background: L.bg,
+      border: `1px solid ${L.bd}`,
+      borderRadius: "var(--ax-radius-xl)",
+      boxShadow: "var(--ax-shadow-xs)",
       fontFamily: "var(--ax-font-base)",
-      color: "var(--ax-text-primary)",
       ...style
     }
-  }, /*#__PURE__*/React.createElement("span", {
+  }), showInfoIcon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      color: k.fg,
-      fontSize: "18px",
-      lineHeight: "22px",
-      flexShrink: 0
+      width: 24,
+      height: hasHeading ? "var(--axa-hlh)" : BODY_LH,
+      flexShrink: 0,
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      color: L.icon
     }
-  }, icon || /*#__PURE__*/React.createElement("i", {
-    className: `bi bi-${k.icon}`
-  })), /*#__PURE__*/React.createElement("div", {
+  }, icon || /*#__PURE__*/React.createElement(AlertCircle, null)) : null, /*#__PURE__*/React.createElement("div", {
     style: {
-      flex: 1,
-      minWidth: 0
+      flex: "1 0 0",
+      minWidth: 1,
+      display: "flex",
+      flexDirection: "column",
+      gap: "var(--ax-space-4)",
+      alignItems: "flex-start"
     }
-  }, title ? /*#__PURE__*/React.createElement("div", {
+  }, hasHeading || hasDesc ? /*#__PURE__*/React.createElement("div", {
     style: {
+      display: "flex",
+      flexDirection: "column",
+      gap: "var(--ax-space-2)",
+      width: "100%",
+      color: L.text,
+      wordBreak: "break-word",
+      overflowWrap: "anywhere"
+    }
+  }, hasHeading ? /*#__PURE__*/React.createElement("p", {
+    style: {
+      margin: 0,
+      fontFamily: "var(--ax-font-heading)",
       fontWeight: "var(--ax-fw-semibold)",
-      fontSize: "14px",
-      marginBottom: children ? 2 : 0
+      fontSize: "var(--axa-h)",
+      lineHeight: "var(--axa-hlh)"
     }
-  }, title) : null, children ? /*#__PURE__*/React.createElement("div", {
+  }, title) : null, hasDesc ? /*#__PURE__*/React.createElement("p", {
+    className: "ax-alert__desc",
     style: {
-      fontSize: "14px",
-      color: "var(--ax-text-secondary)"
+      margin: 0,
+      fontWeight: 400,
+      fontSize: "var(--ax-text-md)",
+      lineHeight: 1.5
     }
-  }, children) : null), onDismiss ? /*#__PURE__*/React.createElement("button", {
+  }, descNode) : null) : null, hasExtra ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__extra",
+    style: {
+      width: "100%",
+      color: L.text,
+      fontSize: "var(--ax-text-md)",
+      lineHeight: 1.5,
+      wordBreak: "break-word",
+      overflowWrap: "anywhere"
+    }
+  }, extraNode) : null, hasAction ? actionHref ? /*#__PURE__*/React.createElement("a", {
+    href: actionHref,
+    onClick: onAction,
+    className: "ax-btn ax-btn--link-gray",
+    style: {
+      ...linkBtnBase,
+      ...actionStyle
+    }
+  }, actionInner) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: onAction,
+    className: "ax-btn ax-btn--link-gray",
+    style: {
+      ...linkBtnBase,
+      ...actionStyle
+    }
+  }, actionInner) : null), hasClose ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "relative",
+      flexShrink: 0,
+      width: "var(--axa-close)",
+      height: "var(--axa-close)"
+    }
+  }, dark ? /*#__PURE__*/React.createElement(CloseButton, {
+    size: "sm",
+    darkBackground: true,
+    label: dismissLabel,
     onClick: onDismiss,
-    "aria-label": "Dismiss",
     style: {
-      border: "none",
-      background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
-      cursor: "pointer",
-      padding: 2,
-      height: "fit-content"
+      position: "absolute",
+      right: "var(--axa-dcr)",
+      top: "var(--axa-dct)"
     }
-  }, /*#__PURE__*/React.createElement("svg", {
-    width: "14",
-    height: "14",
-    viewBox: "0 0 16 16",
-    fill: "none"
-  }, /*#__PURE__*/React.createElement("path", {
-    d: "M4 4l8 8M12 4l-8 8",
-    stroke: "currentColor",
-    strokeWidth: "1.8",
-    strokeLinecap: "round"
-  }))) : null);
+  }) : /*#__PURE__*/React.createElement(UtilityButton, {
+    hierarchy: "tertiary",
+    size: "sm",
+    label: dismissLabel,
+    icon: /*#__PURE__*/React.createElement(XClose, null),
+    onClick: onDismiss,
+    style: {
+      position: "absolute",
+      right: "var(--axa-cr)",
+      top: "var(--axa-ct)",
+      width: 32,
+      height: 32,
+      color: "var(--ax-icon-close)"
+    }
+  })) : null);
 }
 Object.assign(__ds_scope, { Alert });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/Alert.jsx", error: String((e && e.message) || e) }); }
