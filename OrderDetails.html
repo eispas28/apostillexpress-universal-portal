@@ -8,14 +8,14 @@
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="ds/tokens/fonts.css?v=14">
-<link rel="stylesheet" href="ds/tokens/colors.css?v=21">
+<link rel="stylesheet" href="ds/tokens/colors.css?v=22">
 <link rel="stylesheet" href="ds/tokens/typography.css?v=15">
 <link rel="stylesheet" href="ds/tokens/spacing.css?v=14">
-<link rel="stylesheet" href="ds/tokens/shadows.css?v=14">
+<link rel="stylesheet" href="ds/tokens/shadows.css?v=15">
 <link rel="stylesheet" href="ds/tokens/base.css?v=14">
-<link rel="stylesheet" href="ds/components.css?v=20">
+<link rel="stylesheet" href="ds/components.css?v=23">
 <link rel="stylesheet" href="ds/styles.css?v=14">
-<script src="ds/ds-bundle.js?v=23"></script>
+<script src="ds/ds-bundle.js?v=24"></script>
 <script>
 // Shared mock order model for the Order Overview (parent) and Order Details
 // (child) pages. A parent order groups multiple child orders (apostilles),
@@ -548,7 +548,7 @@
 
 </script>
 <script src="./geoData.js"></script>
-<link rel="stylesheet" href="ax-overlays.css?v=21">
+<link rel="stylesheet" href="ax-overlays.css?v=22">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -631,9 +631,9 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .reason-box .rl:first-child{margin-top:0}
 .banner-action{flex-shrink:0}
 .btn-teal{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-sea-depths);color:#fff;border:none;border-radius:var(--ax-radius-md);padding:var(--ax-space-3) var(--ax-space-5);font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;white-space:nowrap}
-.btn-teal:hover{background:var(--ax-teal-700)}
+.btn-teal:hover{background:#083D41}
 .btn-teal:active{transform:translateY(0.03125rem)}
-.btn-teal:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
+.btn-teal:focus-visible{outline:none;box-shadow:0 0 0 1px rgba(10,13,18,0.18) inset,0 -2px 0 0 rgba(10,13,18,0.05) inset,0 1px 2px 0 rgba(10,13,18,0.05),0 0 0 2px #FFFFFF,0 0 0 4px #087990}
 .btn-teal i{font-size:1.0625rem}
 .btn-teal:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 .banner-sub{display:flex;align-items:center;gap:1.375rem;flex-wrap:wrap;padding:0.8125rem var(--ax-space-6);background:rgba(31,148,92,.08);border-top:1px solid rgba(31,148,92,.18);font-size:var(--ax-text-sm);color:#225c3f}
@@ -678,12 +678,12 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .ppill.digital{background:var(--ax-info-50);color:var(--ax-info-700)}
 .ppill.paper{background:#EFE7FB;color:#6941C6}
 .icon-btn{width:2.5rem;height:2.5rem;border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);background:var(--ax-surface-card);display:inline-flex;align-items:center;justify-content:center;color:var(--ax-text-secondary);font-size:1.0625rem;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;flex-shrink:0}
-.icon-btn:hover:not(:disabled){background:var(--ax-gray-100);color:var(--ax-text-primary)}
+.icon-btn:hover:not(:disabled){background:#F2F2F2;color:var(--ax-text-primary)}
 .icon-btn:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
 .icon-btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none;background:var(--ax-gray-100)}
 .dlbtn{display:inline-flex;align-items:center;gap:0.625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease}
-.dlbtn:hover{background:var(--ax-gray-100)}
-.dlbtn:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
+.dlbtn:hover{background:#F2F2F2}
+.dlbtn:focus-visible{outline:none;box-shadow:0 0 0 1px rgba(10,13,18,0.18) inset,0 -2px 0 0 rgba(10,13,18,0.05) inset,0 1px 2px 0 rgba(10,13,18,0.05),0 0 0 2px #FFFFFF,0 0 0 4px #087990}
 .dlbtn i{font-size:1.0625rem;color:var(--ax-text-secondary)}
 .copy-ic{background:none;border:none;cursor:pointer;color:var(--ax-text-tertiary);font-size:0.9375rem;padding:var(--ax-space-0-5) var(--ax-space-1);border-radius:0.3125rem;transition:color .12s,background .12s}
 .copy-ic:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
@@ -721,8 +721,8 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .recip-card{margin-top:var(--ax-space-6)}
 .recip-head .acts{display:flex;align-items:center;gap:var(--ax-space-3)}
 .btn-secondary{display:inline-flex;align-items:center;gap:0.5625rem;background:var(--ax-surface-card);color:var(--ax-text-primary);border:1px solid var(--ax-border-button,#848B92);border-radius:var(--ax-radius-md);padding:0.6875rem 1.125rem;font-family:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;box-shadow:var(--ax-shadow-xs);transition:background .12s ease;white-space:nowrap}
-.btn-secondary:hover:not(:disabled){background:var(--ax-gray-100)}
-.btn-secondary:focus-visible{outline:none;box-shadow:var(--ax-focus-ring)}
+.btn-secondary:hover:not(:disabled){background:#F2F2F2}
+.btn-secondary:focus-visible{outline:none;box-shadow:0 0 0 1px rgba(10,13,18,0.18) inset,0 -2px 0 0 rgba(10,13,18,0.05) inset,0 1px 2px 0 rgba(10,13,18,0.05),0 0 0 2px #FFFFFF,0 0 0 4px #087990}
 .btn-secondary:disabled{opacity:.45;cursor:not-allowed;box-shadow:none;background:var(--ax-gray-100)}
 .btn-secondary i{font-size:var(--ax-text-md);color:var(--ax-text-secondary)}
 .selectall-row{display:flex;align-items:center;justify-content:space-between;gap:var(--ax-space-4);padding:0.875rem 1.75rem;border-bottom:1px solid var(--ax-border-subtle)}
@@ -790,15 +790,15 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .pf.row2{display:grid;grid-template-columns:1fr 1fr;gap:0.875rem}
 .pf>label{font-size:var(--ax-text-sm);font-weight:600;color:var(--ax-text-primary)}
 .pf input,.pf textarea,.pf select{font-family:inherit;font-size:0.9375rem;color:var(--ax-text-primary);border:1px solid var(--ax-border-input,#8D949B);border-radius:var(--ax-radius-md);padding:0.6875rem 0.8125rem;background:var(--ax-surface-card);width:100%;transition:border-color .12s,box-shadow .12s}
-.pf input:focus,.pf textarea:focus,.pf select:focus{outline:none;border-color:var(--ax-aqua);box-shadow:var(--ax-focus-ring)}
+.pf input:focus,.pf textarea:focus,.pf select:focus{outline:none;border-color:var(--ax-focus-control);box-shadow:var(--ax-focus-ring-control)}
 .pf textarea{resize:vertical;min-height:5.25rem}
 .pf select{cursor:pointer}
-.pf input:focus,.pf textarea:focus,.pf select:focus{outline:none;border-color:var(--ax-aqua);box-shadow:var(--ax-focus-ring)}
+.pf input:focus,.pf textarea:focus,.pf select:focus{outline:none;border-color:var(--ax-focus-control);box-shadow:var(--ax-focus-ring-control)}
 .pf input::placeholder,.pf textarea::placeholder{color:var(--ax-text-placeholder)}
-.pf .req{color:var(--ax-danger-600);font-weight:700}
+.pf .req{color:var(--ax-text-error);font-weight:700}
 .pf .opt{color:var(--ax-text-tertiary);font-weight:400}
 .pf input.bad,.pf textarea.bad,.pf select.bad{border-color:var(--ax-border-error);background:var(--ax-danger-50)}
-.pf input.bad:focus,.pf select.bad:focus{box-shadow:0 0 0 4px rgba(227,59,50,.18)}
+.pf input.bad:focus,.pf select.bad:focus{border-color:var(--ax-border-error);box-shadow:var(--ax-ring-error)}
 .pf-err{display:flex;align-items:center;gap:var(--ax-space-1-5);font-size:0.8125rem;font-weight:500;color:var(--ax-text-error);margin-top:0.0625rem}
 .pf-err i{font-size:0.8125rem}
 .pf-selwrap{position:relative}
@@ -854,13 +854,13 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 /* DS fields */
 .flabel,.flabel2{font-size:var(--ax-text-md);font-weight:var(--ax-fw-regular);color:var(--ax-gray-700);margin-bottom:var(--ax-space-1-5);line-height:1.25rem}
 .flabel2 .opt{color:var(--ax-gray-600)}
-.field-err{font-size:var(--ax-text-sm);line-height:1.25rem;color:var(--ax-danger);margin-top:var(--ax-space-1-5)}
+.field-err{font-size:var(--ax-text-sm);line-height:1.25rem;color:var(--ax-text-error);margin-top:var(--ax-space-1-5)}
 .tinput,.tselect,.tsearch input,.searchbox input,.selwrap select,.pf-selwrap select,.tarea,.permsel-btn{border:1px solid var(--ax-border-input,#8D949B);border-radius:var(--ax-radius-md);background-color:#fff;box-shadow:0 1px 2px rgba(10,13,18,.05);font-family:var(--ax-font-base);font-size:var(--ax-text-md);line-height:1.25rem;color:var(--ax-text-primary);padding-top:0.625rem;padding-bottom:0.625rem;transition:border-color .12s ease,box-shadow .12s ease}
 .tinput,.tselect,.tarea{padding-left:0.875rem}
 .tinput:focus,.tselect:focus,.tsearch input:focus,.searchbox input:focus,.selwrap select:focus,.pf-selwrap select:focus,.permsel-btn:focus-visible{outline:none;border-color:var(--ax-focus-control);box-shadow:var(--ax-focus-ring-control)}
 .tinput:hover,.tselect:hover,.tsearch input:hover,.searchbox input:hover,.selwrap select:hover,.pf-selwrap select:hover,.permsel-btn:hover{border-color:var(--ax-border-input,#8D949B)}
-.tinput.err,.tselect.err,.tarea.err{border-color:#F1AEB5}
-.tinput.err:focus,.tselect.err:focus{border-color:#F04438;box-shadow:0 0 0 4px rgba(240,68,56,.25)}
+.tinput.err,.tselect.err,.tarea.err{border-color:var(--ax-border-error)}
+.tinput.err:focus,.tselect.err:focus{border-color:var(--ax-border-error);box-shadow:var(--ax-ring-error)}
 .tinput::placeholder,.tsearch input::placeholder,.searchbox input::placeholder{color:var(--ax-gray-600)}
 .tinput:disabled,.tselect:disabled{background:var(--ax-surface-disabled);cursor:not-allowed}
 
@@ -880,7 +880,7 @@ a.crumb:hover{color:var(--ax-text-primary);background:var(--ax-gray-100)}
 .dl-del{display:flex;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-4);row-gap:var(--ax-space-1);margin-top:var(--ax-space-4);font-size:var(--ax-text-sm);line-height:1.5}.dl-chip{display:inline-flex;align-items:center;gap:var(--ax-space-1-5)}.dl-chip b,.dl-del>b{font-weight:600}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
-<link rel="stylesheet" href="ax-responsive.css?v=19">
+<link rel="stylesheet" href="ax-responsive.css?v=20">
 <script src="./ax-mobile-nav.js?v=17" defer></script>
 <script src="ax-loading.js?v=17"></script>
 <script src="ax-deeplink.js"></script>

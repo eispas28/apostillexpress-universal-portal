@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"942c6d3b24d1","components/buttons/ButtonGroup.jsx":"398134954970","components/buttons/CloseButton.jsx":"32dfea1a7ee4","components/buttons/IconButton.jsx":"c4b84593edcd","components/buttons/UtilityButton.jsx":"7b31fdd9f179","components/commerce/PaymentMethod.jsx":"98d9f69a39b4","components/data-display/Accordion.jsx":"d466664aceab","components/data-display/Avatar.jsx":"a598ddc4dfeb","components/data-display/Card.jsx":"f6942fe76ccf","components/data-display/Carousel.jsx":"b7c10bf9f997","components/data-display/EmptyState.jsx":"770f33d56673","components/data-display/ListGroup.jsx":"d9ac0f884b41","components/data-display/Skeleton.jsx":"1360a62d036b","components/data-display/Table.jsx":"94623836f776","components/feedback/Alert.jsx":"3aa5f7a7eb54","components/feedback/Badge.jsx":"ccc5be189fb3","components/feedback/NotificationItem.jsx":"ce4e9ba30ccc","components/feedback/Spinner.jsx":"d3a9a2f43b3c","components/feedback/Stepper.jsx":"44720b606054","components/feedback/Toast.jsx":"571554ceb09a","components/feedback/Tooltip.jsx":"a055d90fde8a","components/forms/Checkbox.jsx":"f369822e3e99","components/forms/Datepicker.jsx":"8b0fd0df1fe7","components/forms/FileUpload.jsx":"c6b05a88b797","components/forms/FormField.jsx":"4c484559dab9","components/forms/Input.jsx":"5fb0a4454475","components/forms/Radio.jsx":"aeb68a91310c","components/forms/RadioGroupItem.jsx":"89a62f391589","components/forms/SearchBox.jsx":"bfaf740494bd","components/forms/Select.jsx":"5f722395defc","components/forms/Switch.jsx":"a33e4b691efd","components/layout/Divider.jsx":"1fa329a82f53","components/layout/FeaturedIcon.jsx":"78e3ee64c74c","components/navigation/Breadcrumb.jsx":"ffcfef9c6bb7","components/navigation/Navbar.jsx":"a2a062fa3453","components/navigation/Pagination.jsx":"72a9f129e4a2","components/navigation/SideNav.jsx":"ae5767a1a8e1","components/navigation/Tabs.jsx":"df7a22be19ed","components/overlays/Drawer.jsx":"048019395eac","components/overlays/Dropdown.jsx":"4a91a05a7c5b","components/overlays/Modal.jsx":"fd414dd235e7","ui_kits/competent-authority-portal/InfoCard.jsx":"b07ca3c8140a","ui_kits/competent-authority-portal/OrderDetail.jsx":"ed6a3ea99c4d","ui_kits/competent-authority-portal/OrderList.jsx":"109b0b2fa9e2","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"926f6d58fc93"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -62,33 +62,36 @@ Object.assign(__ds_scope, { Logo });
 // components/buttons/Button.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const rem = n => `${n / 16}rem`;
+
 // Values transcribed from Buttons.fig — "Buttons/Button" (120 variants) and
 // "Buttons/Button danger" (105 variants). Size × Hierarchy × State × Icon only.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
 const XS = "0px 1px 2px 0px rgba(10,13,18,0.05)";
 const ring = c => `0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px ${c}`;
-const TEAL_RING = "rgb(8,121,144)";
+const TEAL_RING = "var(--ax-cyan-700)"; // Buttons.fig focus ring: 2px white gap + 2px #087990
+
 const SIZES = {
   sm: {
-    pad: "8px 12px",
-    icoPad: "8px",
-    fs: 14,
-    lh: "20px",
-    gap: 4
+    pad: "0.5rem 0.75rem",
+    icoPad: "0.5rem",
+    fs: "var(--ax-text-sm)",
+    lh: "1.25rem",
+    gap: "var(--ax-space-1)"
   },
   md: {
-    pad: "10px 14px",
-    icoPad: "10px",
-    fs: 14,
-    lh: "20px",
-    gap: 4
+    pad: "0.625rem 0.875rem",
+    icoPad: "0.625rem",
+    fs: "var(--ax-text-sm)",
+    lh: "1.25rem",
+    gap: "var(--ax-space-1)"
   },
   lg: {
-    pad: "10px 16px",
-    icoPad: "12px",
-    fs: 16,
-    lh: "24px",
-    gap: 6
+    pad: "0.625rem 1rem",
+    icoPad: "0.75rem",
+    fs: "var(--ax-text-md)",
+    lh: "1.5rem",
+    gap: "var(--ax-space-1-5)"
   }
 };
 const DISABLED_SOLID = {
@@ -130,22 +133,22 @@ const NEUTRAL = {
   secondary: {
     default: {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button), " + SH,
       c: "rgb(73,80,87)"
     },
     hover: {
       bg: "rgb(242,242,242)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)",
+      sh: "inset 0 0 0 1px var(--ax-border-button), 0px 2px 4px 0px rgba(0,0,0,0.075)",
       c: "rgb(52,58,64)"
     },
     focus: {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button), " + SH,
       c: "rgb(52,58,64)"
     },
     loading: {
       bg: "rgb(248,249,250)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)",
+      sh: "inset 0 0 0 1px var(--ax-border-button), 0px 2px 4px 0px rgba(0,0,0,0.075)",
       c: "rgb(73,80,87)"
     },
     disabled: DISABLED_SOLID,
@@ -313,18 +316,18 @@ function ButtonSpinner({
     "aria-hidden": "true",
     style: {
       position: "relative",
-      width: size,
-      height: size,
+      width: rem(size),
+      height: rem(size),
       flexShrink: 0,
       display: "inline-block"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       position: "absolute",
-      left: inset,
-      top: inset,
-      width: d,
-      height: d,
+      left: rem(inset),
+      top: rem(inset),
+      width: rem(d),
+      height: rem(d),
       boxSizing: "border-box",
       borderRadius: "50%",
       border: "2px solid currentColor",
@@ -333,10 +336,10 @@ function ButtonSpinner({
   }), /*#__PURE__*/React.createElement("span", {
     style: {
       position: "absolute",
-      left: inset,
-      top: inset,
-      width: d,
-      height: d,
+      left: rem(inset),
+      top: rem(inset),
+      width: rem(d),
+      height: rem(d),
       boxSizing: "border-box",
       borderRadius: "50%",
       border: "2px solid transparent",
@@ -356,13 +359,13 @@ function injectSpin() {
 const iconSlot = node => /*#__PURE__*/React.createElement("span", {
   "aria-hidden": "true",
   style: {
-    width: 20,
-    height: 20,
+    width: "1.25rem",
+    height: "1.25rem",
     flexShrink: 0,
     display: "inline-flex",
     alignItems: "center",
     justifyContent: "center",
-    fontSize: 18,
+    fontSize: "var(--ax-text-lg)",
     lineHeight: 1
   }
 }, node);
@@ -413,7 +416,7 @@ function Button({
     fontSize: s.fs,
     lineHeight: s.lh,
     padding: isLink ? 0 : iconOnly ? s.icoPad : s.pad,
-    borderRadius: isLink ? 4 : destructive || variant === "danger" ? 8 : 6,
+    borderRadius: isLink ? "var(--ax-radius-xs)" : destructive || variant === "danger" ? "var(--ax-radius-md)" : "var(--ax-radius-sm)",
     border: "none",
     appearance: "none",
     background: look.bg,
@@ -470,7 +473,7 @@ function Button({
   }) : leadingIcon ? iconSlot(leadingIcon) : null, /*#__PURE__*/React.createElement("span", {
     style: {
       display: "inline-flex",
-      padding: isLink ? 0 : "0 2px"
+      padding: isLink ? 0 : "0 0.125rem"
     }
   }, children), st !== "loading" && trailingIcon ? iconSlot(trailingIcon) : null);
 }
@@ -495,7 +498,7 @@ function ButtonGroup({
 }) {
   const h = size === "sm" ? 36 : size === "lg" ? 44 : 40;
   const fs = size === "lg" ? 16 : 14;
-  const lh = size === "lg" ? "24px" : "20px";
+  const lh = size === "lg" ? "1.5rem" : "1.25rem";
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-btn-group ${className}`,
     role: "group",
@@ -503,7 +506,7 @@ function ButtonGroup({
       display: "inline-flex",
       flexDirection: "row",
       alignItems: "stretch",
-      borderRadius: 8,
+      borderRadius: "var(--ax-radius-md)",
       overflow: "hidden",
       isolation: "isolate",
       boxShadow: "inset 0 0 0 1px rgb(213,215,218), 0px 1px 2px 0px rgba(10,13,18,0.05)",
@@ -538,7 +541,7 @@ function Segment({
   const dot = !!item.dot;
   const dis = !!item.disabled;
   const lit = !dis && (active || hover);
-  const pad = iconOnly ? "8px 12px" : item.icon ? "8px 16px 8px 14px" : "8px 16px";
+  const pad = iconOnly ? "0.5rem 0.75rem" : item.icon ? "0.5rem 1rem 0.5rem 0.875rem" : "0.5rem 1rem";
   return /*#__PURE__*/React.createElement("button", {
     type: "button",
     "aria-pressed": active,
@@ -560,7 +563,7 @@ function Segment({
     style: {
       display: "inline-flex",
       flexDirection: "row",
-      gap: dot ? 8 : 6,
+      gap: dot ? "var(--ax-space-2)" : "var(--ax-space-1-5)",
       alignItems: "center",
       justifyContent: "center",
       boxSizing: "border-box",
@@ -580,14 +583,14 @@ function Segment({
       outline: "none",
       position: "relative",
       zIndex: focus ? 2 : active ? 1 : 0,
-      boxShadow: focus ? "0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px rgb(8,121,144)" : "none",
+      boxShadow: focus ? "var(--ax-focus-ring)" : "none",
       transition: "background .12s ease, color .12s ease"
     }
   }, dot ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 10,
-      height: 10,
+      width: "0.625rem",
+      height: "0.625rem",
       flexShrink: 0,
       display: "inline-flex",
       alignItems: "center",
@@ -595,21 +598,21 @@ function Segment({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 8,
-      height: 8,
+      width: "0.5rem",
+      height: "0.5rem",
       borderRadius: "50%",
       background: dis ? "rgb(164,167,174)" : item.dotColor || "rgb(23,178,106)"
     }
   })) : item.icon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       flexShrink: 0,
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 18,
+      fontSize: "var(--ax-text-lg)",
       lineHeight: 1
     }
   }, item.icon) : null, iconOnly ? null : item.label);
@@ -622,7 +625,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 // Buttons.fig "Buttons/Button close X" — Size sm 36 | md 40 | lg 44, padding 8, radius 8.
 // Icon 20 (sm, md) / 24 (lg). Dark background variant for use on teal/midnight surfaces.
-const RING = "0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px rgb(8,121,144)";
+const RING = "var(--ax-focus-ring)";
 const DIM = {
   sm: [36, 20],
   md: [40, 20],
@@ -644,7 +647,7 @@ function CloseButton({
   const st = state || (hover ? "hover" : focus ? "focused" : "default");
   const [box, ico] = DIM[size] || DIM.sm;
   const bg = st === "default" ? "transparent" : darkBackground ? "rgba(255,255,255,0.2)" : st === "hover" ? "rgb(250,250,250)" : "rgb(255,255,255)";
-  const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close, #848B92)" : "rgb(113,118,128)";
+  const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close)" : "rgb(113,118,128)";
   return /*#__PURE__*/React.createElement("button", _extends({
     type: "button",
     "aria-label": label,
@@ -664,9 +667,9 @@ function CloseButton({
     style: {
       width: box,
       height: box,
-      padding: 8,
+      padding: "var(--ax-space-2)",
       boxSizing: "border-box",
-      borderRadius: 8,
+      borderRadius: "var(--ax-radius-md)",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
@@ -700,9 +703,9 @@ Object.assign(__ds_scope, { CloseButton });
 // components/buttons/IconButton.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-// Icon-only Buttons/Button (Icon only=True): sm 8 / md 10 / lg 12 padding, 20px icon, radius 6.
+// Icon-only Buttons/Button (Icon only=True): sm 8 / md 10 / lg 12 padding, 1.25rem icon, radius 6.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px rgb(8,121,144)";
+const RING = "var(--ax-focus-ring)";
 const LOOK = {
   primary: {
     d: ["rgb(6,75,80)", SH, "rgb(248,249,250)"],
@@ -710,8 +713,8 @@ const LOOK = {
     x: ["rgb(248,249,250)", "inset 0 0 0 1px rgb(233,234,235)", "rgb(173,181,189)"]
   },
   secondary: {
-    d: ["rgb(255,255,255)", "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH, "rgb(73,80,87)"],
-    h: ["rgb(242,242,242)", "inset 0 0 0 1px var(--ax-border-button, #848B92), 0px 2px 4px 0px rgba(0,0,0,0.075)", "rgb(52,58,64)"],
+    d: ["rgb(255,255,255)", "inset 0 0 0 1px var(--ax-border-button), " + SH, "rgb(73,80,87)"],
+    h: ["rgb(242,242,242)", "inset 0 0 0 1px var(--ax-border-button), 0px 2px 4px 0px rgba(0,0,0,0.075)", "rgb(52,58,64)"],
     x: ["rgb(248,249,250)", "inset 0 0 0 1px rgb(206,212,218), 0px 1px 2px 0px rgba(10,13,18,0.05)", "rgb(164,167,174)"]
   },
   tertiary: {
@@ -758,8 +761,8 @@ function IconButton({
       alignItems: "center",
       justifyContent: "center",
       boxSizing: "border-box",
-      padding: size === "sm" ? 8 : size === "lg" ? 12 : 10,
-      borderRadius: 6,
+      padding: size === "sm" ? "var(--ax-space-2)" : size === "lg" ? "var(--ax-space-3)" : "0.625rem",
+      borderRadius: "var(--ax-radius-sm)",
       border: "none",
       appearance: "none",
       outline: "none",
@@ -773,12 +776,12 @@ function IconButton({
   }), /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 18,
+      fontSize: "var(--ax-text-lg)",
       lineHeight: 1
     }
   }, icon));
@@ -789,10 +792,12 @@ Object.assign(__ds_scope, { IconButton });
 // components/buttons/UtilityButton.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-// Buttons.fig "Buttons/Button utility" — Size xs (16px icon) | sm (20px icon), Hierarchy secondary | tertiary,
+const rem = n => `${n / 16}rem`;
+
+// Buttons.fig "Buttons/Button utility" — Size xs (1rem icon) | sm (1.25rem icon), Hierarchy secondary | tertiary,
 // State default | hover | focused | disabled. Padding 6, radius 6.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px rgb(8,121,144)";
+const RING = "var(--ax-focus-ring)";
 function look(h, st) {
   if (h === "secondary") {
     if (st === "disabled") return {
@@ -802,17 +807,17 @@ function look(h, st) {
     };
     if (st === "hover") return {
       bg: "rgb(242,242,242)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button), " + SH,
       c: "rgb(73,80,87)"
     };
     if (st === "focused") return {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH + ", " + RING,
+      sh: "inset 0 0 0 1px var(--ax-border-button), " + SH + ", " + RING,
       c: "rgb(113,118,128)"
     };
     return {
       bg: "rgb(255,255,255)",
-      sh: "inset 0 0 0 1px var(--ax-border-button, #848B92), " + SH,
+      sh: "inset 0 0 0 1px var(--ax-border-button), " + SH,
       c: "rgb(113,118,128)"
     };
   }
@@ -877,8 +882,8 @@ function UtilityButton({
       alignItems: "center",
       justifyContent: "center",
       boxSizing: "border-box",
-      padding: 6,
-      borderRadius: 6,
+      padding: "var(--ax-space-1-5)",
+      borderRadius: "var(--ax-radius-sm)",
       border: "none",
       appearance: "none",
       outline: "none",
@@ -892,12 +897,12 @@ function UtilityButton({
   }), /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: ico,
-      height: ico,
+      width: rem(ico),
+      height: rem(ico),
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: ico - 2,
+      fontSize: rem(ico - 2),
       lineHeight: 1
     }
   }, icon));
@@ -947,8 +952,8 @@ function PaymentMethod({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 14,
-      padding: "14px 16px",
+      gap: "0.875rem",
+      padding: "0.875rem var(--ax-space-4)",
       border: `1px solid ${selected ? "var(--ax-sea-depths)" : "var(--ax-border)"}`,
       borderRadius: "var(--ax-radius-lg)",
       background: selected ? "var(--ax-teal-50)" : "var(--ax-surface-card)",
@@ -961,15 +966,15 @@ function PaymentMethod({
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      width: 46,
-      height: 30,
+      width: "2.875rem",
+      height: "1.875rem",
       borderRadius: "var(--ax-radius-sm)",
       background: "#fff",
       border: "1px solid var(--ax-border-subtle)",
       color: b.color,
       fontWeight: 800,
       fontStyle: "italic",
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       flexShrink: 0
     }
   }, b.label), /*#__PURE__*/React.createElement("div", {
@@ -979,20 +984,20 @@ function PaymentMethod({
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, label || `${brand[0].toUpperCase()}${brand.slice(1)} ending with ${last4}`), /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 13,
+      fontSize: "0.8125rem",
       color: "var(--ax-text-tertiary)"
     }
   }, "Credit Card (CC)")), action || (onSelect ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       borderRadius: "50%",
       border: `2px solid ${selected ? "var(--ax-sea-depths)" : "var(--ax-border-strong)"}`,
       display: "inline-flex",
@@ -1001,8 +1006,8 @@ function PaymentMethod({
     }
   }, selected ? /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 10,
-      height: 10,
+      width: "0.625rem",
+      height: "0.625rem",
       borderRadius: "50%",
       background: "var(--ax-sea-depths)"
     }
@@ -1045,7 +1050,7 @@ function Accordion({
     return /*#__PURE__*/React.createElement("div", {
       key: i,
       style: {
-        borderTop: i === 0 ? "none" : "1px solid var(--ax-border-subtle)"
+        borderTop: i === 0 ? "none" : "0.0625rem solid var(--ax-border-subtle)"
       }
     }, /*#__PURE__*/React.createElement("button", {
       onClick: () => toggle(i),
@@ -1053,10 +1058,10 @@ function Accordion({
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 12,
+        gap: "var(--ax-space-3)",
         width: "100%",
         textAlign: "left",
-        padding: "14px 18px",
+        padding: "0.875rem 1.125rem",
         border: "none",
         background: isOpen ? "var(--ax-gray-25)" : "var(--ax-surface-card)",
         cursor: "pointer"
@@ -1064,7 +1069,7 @@ function Accordion({
     }, /*#__PURE__*/React.createElement("span", {
       style: {
         flex: 1,
-        fontSize: 15,
+        fontSize: "0.9375rem",
         fontWeight: 600,
         color: "var(--ax-text-primary)"
       }
@@ -1089,8 +1094,8 @@ function Accordion({
       strokeLinejoin: "round"
     })))), isOpen ? /*#__PURE__*/React.createElement("div", {
       style: {
-        padding: "0 18px 16px",
-        fontSize: 14,
+        padding: "0 1.125rem var(--ax-space-4)",
+        fontSize: "var(--ax-text-sm)",
         color: "var(--ax-text-secondary)",
         lineHeight: "var(--ax-lh-base)"
       }
@@ -1103,6 +1108,7 @@ Object.assign(__ds_scope, { Accordion });
 // components/data-display/Avatar.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const rem = n => `${n / 16}rem`;
 const SIZES = {
   xs: 24,
   sm: 32,
@@ -1140,15 +1146,15 @@ function Avatar({
     style: {
       position: "relative",
       display: "inline-flex",
-      width: px,
-      height: px,
+      width: rem(px),
+      height: rem(px),
       flexShrink: 0,
       ...style
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: px,
-      height: px,
+      width: rem(px),
+      height: rem(px),
       borderRadius: square ? "var(--ax-radius-md)" : "50%",
       overflow: "hidden",
       background: "var(--ax-teal-50)",
@@ -1158,7 +1164,7 @@ function Avatar({
       justifyContent: "center",
       fontFamily: "var(--ax-font-base)",
       fontWeight: "var(--ax-fw-semibold)",
-      fontSize: px * 0.4,
+      fontSize: rem(px * 0.4),
       border: "1px solid var(--ax-border-subtle)"
     }
   }, src ? /*#__PURE__*/React.createElement("img", {
@@ -1174,8 +1180,8 @@ function Avatar({
       position: "absolute",
       right: 0,
       bottom: 0,
-      width: dot,
-      height: dot,
+      width: rem(dot),
+      height: rem(dot),
       borderRadius: "50%",
       background: STATUS[status] || STATUS.offline,
       border: "2px solid var(--ax-surface-card)"
@@ -1206,7 +1212,7 @@ function AvatarGroup({
   }, shown.map((a, i) => /*#__PURE__*/React.createElement("span", {
     key: i,
     style: {
-      marginLeft: i === 0 ? 0 : -px * 0.3,
+      marginLeft: i === 0 ? 0 : rem(-px * 0.3),
       borderRadius: "50%",
       boxShadow: "0 0 0 2px var(--ax-surface-card)"
     }
@@ -1214,9 +1220,9 @@ function AvatarGroup({
     size: size
   })))), extra > 0 ? /*#__PURE__*/React.createElement("span", {
     style: {
-      marginLeft: -px * 0.3,
-      width: px,
-      height: px,
+      marginLeft: rem(-px * 0.3),
+      width: rem(px),
+      height: rem(px),
       borderRadius: "50%",
       background: "var(--ax-gray-100)",
       color: "var(--ax-text-secondary)",
@@ -1224,7 +1230,7 @@ function AvatarGroup({
       alignItems: "center",
       justifyContent: "center",
       fontFamily: "var(--ax-font-base)",
-      fontSize: px * 0.34,
+      fontSize: rem(px * 0.34),
       fontWeight: "var(--ax-fw-semibold)",
       boxShadow: "0 0 0 2px var(--ax-surface-card)"
     }
@@ -1237,11 +1243,11 @@ Object.assign(__ds_scope, { Avatar, AvatarGroup });
 try { (() => {
 /**
  * Card — surface container with optional header/footer. White, soft shadow,
- * 12px radius. Compose freely; or use CardHeader / CardBody / CardFooter.
+ * 0.75rem radius. Compose freely; or use CardHeader / CardBody / CardFooter.
  */
 function Card({
   children,
-  padding = "20px",
+  padding = "1.25rem",
   hoverable = false,
   className = "",
   style = {}
@@ -1277,8 +1283,8 @@ function CardHeader({
       display: "flex",
       alignItems: "flex-start",
       justifyContent: "space-between",
-      gap: "12px",
-      padding: "16px 20px",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-4) var(--ax-space-5)",
       borderBottom: "1px solid var(--ax-border-subtle)",
       ...style
     }
@@ -1289,16 +1295,16 @@ function CardHeader({
   }, title ? /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: "var(--ax-font-heading)",
-      fontSize: "16px",
+      fontSize: "var(--ax-text-md)",
       fontWeight: "var(--ax-fw-semibold)",
       color: "var(--ax-text-primary)"
     }
   }, title) : null, subtitle ? /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "13px",
+      fontSize: "0.8125rem",
       color: "var(--ax-text-tertiary)",
-      marginTop: 2
+      marginTop: "var(--ax-space-0-5)"
     }
   }, subtitle) : null, children), action ? /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1308,7 +1314,7 @@ function CardHeader({
 }
 function CardBody({
   children,
-  padding = "20px",
+  padding = "1.25rem",
   className = "",
   style = {}
 }) {
@@ -1331,8 +1337,8 @@ function CardFooter({
       display: "flex",
       alignItems: "center",
       justifyContent: "flex-end",
-      gap: "10px",
-      padding: "14px 20px",
+      gap: "0.625rem",
+      padding: "0.875rem var(--ax-space-5)",
       borderTop: "1px solid var(--ax-border-subtle)",
       background: "var(--ax-gray-25)",
       ...style
@@ -1372,8 +1378,8 @@ function Carousel({
       top: "50%",
       transform: "translateY(-50%)",
       [dir === "prev" ? "left" : "right"]: 12,
-      width: 36,
-      height: 36,
+      width: "2.25rem",
+      height: "2.25rem",
       borderRadius: "50%",
       border: "none",
       cursor: "pointer",
@@ -1425,12 +1431,12 @@ function Carousel({
   }, s))), n > 1 ? navBtn("prev") : null, n > 1 ? navBtn("next") : null, n > 1 ? /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
-      bottom: 14,
+      bottom: "0.875rem",
       left: 0,
       right: 0,
       display: "flex",
       justifyContent: "center",
-      gap: 7,
+      gap: "0.4375rem",
       zIndex: 2
     }
   }, slides.map((_, idx) => /*#__PURE__*/React.createElement("button", {
@@ -1438,8 +1444,8 @@ function Carousel({
     onClick: () => setI(idx),
     "aria-label": `Go to slide ${idx + 1}`,
     style: {
-      width: idx === i ? 22 : 8,
-      height: 8,
+      width: idx === i ? "1.375rem" : "0.5rem",
+      height: "0.5rem",
       borderRadius: "var(--ax-radius-full)",
       border: "none",
       cursor: "pointer",
@@ -1472,42 +1478,42 @@ function EmptyState({
       flexDirection: "column",
       alignItems: "center",
       textAlign: "center",
-      gap: 6,
-      padding: "44px 24px",
+      gap: "var(--ax-space-1-5)",
+      padding: "2.75rem var(--ax-space-6)",
       fontFamily: "var(--ax-font-base)",
       ...style
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 52,
-      height: 52,
+      width: "3.25rem",
+      height: "3.25rem",
       borderRadius: "var(--ax-radius-full)",
       background: "var(--ax-teal-50)",
       color: "var(--ax-sea-depths)",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 24,
-      marginBottom: 6
+      fontSize: "var(--ax-h4)",
+      marginBottom: "var(--ax-space-1-5)"
     }
   }, icon || /*#__PURE__*/React.createElement("i", {
     className: "bi bi-inbox"
   })), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, title), description ? /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-tertiary)",
-      maxWidth: 360
+      maxWidth: "22.5rem"
     }
   }, description) : null, action ? /*#__PURE__*/React.createElement("div", {
     style: {
-      marginTop: 12
+      marginTop: "var(--ax-space-3)"
     }
   }, action) : null);
 }
@@ -1559,9 +1565,9 @@ function ListItem({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 12,
-      padding: "12px 16px",
-      borderTop: _first ? "none" : "1px solid var(--ax-border-subtle)",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-3) var(--ax-space-4)",
+      borderTop: _first ? "none" : "0.0625rem solid var(--ax-border-subtle)",
       background: active ? "var(--ax-teal-50)" : "transparent",
       cursor: onClick ? "pointer" : "default",
       ...style
@@ -1578,15 +1584,15 @@ function ListItem({
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, title), subtitle ? /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 13,
+      fontSize: "0.8125rem",
       color: "var(--ax-text-tertiary)",
-      marginTop: 1
+      marginTop: "0.0625rem"
     }
   }, subtitle) : null), trailing ? /*#__PURE__*/React.createElement("span", {
     style: {
@@ -1616,17 +1622,17 @@ function Skeleton({
   const base = {
     text: {
       width: width || "100%",
-      height: height || 12,
+      height: height || "0.75rem",
       borderRadius: "var(--ax-radius-xs)"
     },
     rect: {
       width: width || "100%",
-      height: height || 80,
+      height: height || "5rem",
       borderRadius: radius || "var(--ax-radius-md)"
     },
     circle: {
-      width: width || 40,
-      height: height || width || 40,
+      width: width || "2.5rem",
+      height: height || width || "2.5rem",
       borderRadius: "50%"
     }
   }[variant];
@@ -1683,8 +1689,8 @@ function Table({
     key: c.key,
     style: {
       textAlign: c.align || "left",
-      padding: "10px 16px",
-      fontSize: "12px",
+      padding: "0.625rem var(--ax-space-4)",
+      fontSize: "var(--ax-text-xs)",
       fontWeight: "var(--ax-fw-semibold)",
       color: "var(--ax-text-tertiary)",
       textTransform: "uppercase",
@@ -1699,14 +1705,14 @@ function Table({
     onClick: onRowClick ? () => onRowClick(row) : undefined,
     style: {
       cursor: onRowClick ? "pointer" : "default",
-      borderBottom: ri === rows.length - 1 ? "none" : "1px solid var(--ax-border-subtle)"
+      borderBottom: ri === rows.length - 1 ? "none" : "0.0625rem solid var(--ax-border-subtle)"
     }
   }, columns.map(c => /*#__PURE__*/React.createElement("td", {
     key: c.key,
     style: {
       textAlign: c.align || "left",
-      padding: "12px 16px",
-      fontSize: "14px",
+      padding: "var(--ax-space-3) var(--ax-space-4)",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)",
       verticalAlign: "middle"
     }
@@ -2084,6 +2090,8 @@ Object.assign(__ds_scope, { Alert });
 
 // components/feedback/Badge.jsx
 try { (() => {
+const rem = n => `${n / 16}rem`;
+
 // Design system.fig Badge — [bg, border, text, dot/icon, close-x]
 const COLORS = {
   gray: {
@@ -2191,24 +2199,24 @@ const SIZES = {
     v: 2,
     hp: 8,
     hb: 6,
-    fontSize: "12px",
-    lh: "18px",
+    fontSize: "var(--ax-text-xs)",
+    lh: "1.125rem",
     icon: 12
   },
   md: {
     v: 2,
     hp: 10,
     hb: 8,
-    fontSize: "14px",
-    lh: "20px",
+    fontSize: "var(--ax-text-sm)",
+    lh: "1.25rem",
     icon: 12
   },
   lg: {
     v: 4,
     hp: 12,
     hb: 10,
-    fontSize: "14px",
-    lh: "20px",
+    fontSize: "var(--ax-text-sm)",
+    lh: "1.25rem",
     icon: 14
   }
 };
@@ -2244,8 +2252,8 @@ const Close = ({
 }));
 const icoWrap = (s, color) => ({
   display: "inline-flex",
-  width: s,
-  height: s,
+  width: rem(s),
+  height: rem(s),
   flexShrink: 0,
   color,
   alignItems: "center",
@@ -2254,7 +2262,7 @@ const icoWrap = (s, color) => ({
 
 /**
  * Badge — status / count label (Design system.fig "Badge").
- * Shapes: pill (default) · badge (pill={false}, 6px radius) · modern (white fill, #D5D7DA outline, shadow-xs).
+ * Shapes: pill (default) · badge (pill={false}, 0.375rem radius) · modern (white fill, #D5D7DA outline, shadow-xs).
  * Icons: dot · iconLeading · iconTrailing · onClose (x) · iconOnly. 12 colors, sm/md/lg.
  */
 function Badge({
@@ -2279,13 +2287,13 @@ function Badge({
   const lead = showDot || iconLeading;
   const fg = solid ? "#fff" : modern ? "#414651" : c.fg;
   const accent = solid ? "#fff" : c.dot;
-  const padding = iconOnly ? 5 : `${s.v}px ${onClose ? h - 5 : iconTrailing ? h - 2 : h}px ${s.v}px ${lead ? h - 2 : h}px`;
+  const padding = iconOnly ? "0.3125rem" : `${rem(s.v)} ${rem(onClose ? h - 5 : iconTrailing ? h - 2 : h)} ${rem(s.v)} ${rem(lead ? h - 2 : h)}`;
   return /*#__PURE__*/React.createElement("span", {
     className: `ax-badge ${className}`,
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: showDot ? 4 : 2,
+      gap: showDot ? "var(--ax-space-1)" : "var(--ax-space-0-5)",
       boxSizing: "border-box",
       padding,
       fontFamily: "var(--ax-font-base)",
@@ -2295,15 +2303,15 @@ function Badge({
       color: fg,
       background: solid ? SOLID[color] : modern ? "#fff" : c.bg,
       boxShadow: solid ? "none" : modern ? "inset 0 0 0 1px #D5D7DA, 0px 1px 2px rgba(10,13,18,0.05)" : `inset 0 0 0 1px ${c.bd}`,
-      borderRadius: pill && !modern ? 9999 : 6,
+      borderRadius: pill && !modern ? "var(--ax-radius-full)" : "var(--ax-radius-sm)",
       whiteSpace: "nowrap",
       ...style
     }
   }, showDot ? /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 6,
-      height: 6,
-      margin: 1,
+      width: "0.375rem",
+      height: "0.375rem",
+      margin: "0.0625rem",
       borderRadius: "50%",
       background: accent,
       flexShrink: 0
@@ -2320,12 +2328,12 @@ function Badge({
     "aria-label": "Remove",
     style: {
       display: "inline-flex",
-      padding: 2,
+      padding: "var(--ax-space-0-5)",
       border: "none",
       background: "transparent",
       cursor: "pointer",
-      color: solid ? "#fff" : "var(--ax-icon-close, #848B92)",
-      borderRadius: pill && !modern ? 9999 : 3
+      color: solid ? "#fff" : "var(--ax-icon-close)",
+      borderRadius: pill && !modern ? "var(--ax-radius-full)" : "0.1875rem"
     }
   }, /*#__PURE__*/React.createElement(Close, {
     s: 12
@@ -2363,10 +2371,10 @@ function BadgeGroup({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       boxSizing: "border-box",
-      padding: lead ? sm ? "2px 8px 2px 2px" : "4px 8px 4px 4px" : sm ? "2px 2px 2px 8px" : "4px 4px 4px 8px",
-      borderRadius: 9999,
+      padding: lead ? sm ? "0.125rem 0.5rem 0.125rem 0.125rem" : "0.25rem 0.5rem 0.25rem 0.25rem" : sm ? "0.125rem 0.125rem 0.125rem 0.5rem" : "0.25rem 0.25rem 0.25rem 0.5rem",
+      borderRadius: "var(--ax-radius-full)",
       background: modern ? "#fff" : c.bg,
       boxShadow: `inset 0 0 0 1px ${modern ? "#D5D7DA" : c.bd}`,
       fontFamily: "var(--ax-font-base)"
@@ -2375,10 +2383,10 @@ function BadgeGroup({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: 4,
+      gap: "var(--ax-space-1)",
       fontWeight: 500,
-      fontSize: 12,
-      lineHeight: "18px",
+      fontSize: "var(--ax-text-xs)",
+      lineHeight: "1.125rem",
       color: modern ? "var(--ax-gray-700)" : c.fg
     }
   }, children, arrow ? /*#__PURE__*/React.createElement(Arrow, null) : null), lead ? null : inner);
@@ -2400,10 +2408,10 @@ function Tag({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: "6px",
-      padding: "4px 6px 4px 10px",
+      gap: "var(--ax-space-1-5)",
+      padding: "var(--ax-space-1) var(--ax-space-1-5) var(--ax-space-1) 0.625rem",
       fontFamily: "var(--ax-font-base)",
-      fontSize: "13px",
+      fontSize: "0.8125rem",
       color: c.fg,
       background: c.bg,
       border: `1px solid ${c.bd}`,
@@ -2417,10 +2425,10 @@ function Tag({
       display: "inline-flex",
       border: "none",
       background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
+      color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: 2,
-      borderRadius: 3,
+      padding: "var(--ax-space-0-5)",
+      borderRadius: "0.1875rem",
       opacity: 0.7
     }
   }, /*#__PURE__*/React.createElement("svg", {
@@ -2481,8 +2489,8 @@ function NotificationItem({
     className: `ax-notification ${onClick ? "ax-row--hover" : ""} ${className}`,
     style: {
       display: "flex",
-      gap: 12,
-      padding: "13px 16px",
+      gap: "var(--ax-space-3)",
+      padding: "0.8125rem var(--ax-space-4)",
       background: unread ? "var(--ax-teal-50)" : "transparent",
       cursor: onClick ? "pointer" : "default",
       fontFamily: "var(--ax-font-base)",
@@ -2494,8 +2502,8 @@ function NotificationItem({
     }
   }, avatar) : /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 36,
-      height: 36,
+      width: "2.25rem",
+      height: "2.25rem",
       flexShrink: 0,
       borderRadius: "50%",
       background: "var(--ax-gray-100)",
@@ -2503,7 +2511,7 @@ function NotificationItem({
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 16
+      fontSize: "var(--ax-text-md)"
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: `bi bi-${t.icon}`
@@ -2514,7 +2522,7 @@ function NotificationItem({
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)"
     }
   }, /*#__PURE__*/React.createElement("span", {
@@ -2523,24 +2531,24 @@ function NotificationItem({
     }
   }, title)), body ? /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 13,
+      fontSize: "0.8125rem",
       color: "var(--ax-text-secondary)",
-      marginTop: 1
+      marginTop: "0.0625rem"
     }
   }, body) : null, time ? /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)",
-      marginTop: 3
+      marginTop: "0.1875rem"
     }
   }, time) : null), unread ? /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 8,
-      height: 8,
+      width: "0.5rem",
+      height: "0.5rem",
       borderRadius: "50%",
       background: "var(--ax-sea-depths)",
       flexShrink: 0,
-      marginTop: 6
+      marginTop: "var(--ax-space-1-5)"
     }
   }) : null);
 }
@@ -2549,6 +2557,8 @@ Object.assign(__ds_scope, { NotificationItem });
 
 // components/feedback/Spinner.jsx
 try { (() => {
+const rem = n => `${n / 16}rem`;
+
 /**
  * Spinner — indeterminate loading indicator in brand teal.
  */
@@ -2567,13 +2577,13 @@ function Spinner({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: "8px",
+      gap: "var(--ax-space-2)",
       ...style
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: size,
-      height: size,
+      width: rem(size),
+      height: rem(size),
       borderRadius: "50%",
       border: `${thickness}px solid var(--ax-gray-200)`,
       borderTopColor: color,
@@ -2583,7 +2593,7 @@ function Spinner({
   }), label ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-secondary)"
     }
   }, label) : null, /*#__PURE__*/React.createElement("style", null, `@keyframes ax-spin{to{transform:rotate(360deg)}}`));
@@ -2606,7 +2616,7 @@ function ProgressBar({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: "10px",
+      gap: "0.625rem",
       ...style
     }
   }, /*#__PURE__*/React.createElement("div", {
@@ -2628,9 +2638,9 @@ function ProgressBar({
   })), showLabel ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "13px",
+      fontSize: "0.8125rem",
       color: "var(--ax-text-secondary)",
-      minWidth: 34,
+      minWidth: "2.125rem",
       textAlign: "right"
     }
   }, pct, "%") : null);
@@ -2683,8 +2693,8 @@ function Stepper({
       }
     }, /*#__PURE__*/React.createElement("span", {
       style: {
-        width: 32,
-        height: 32,
+        width: "2rem",
+        height: "2rem",
         flexShrink: 0,
         borderRadius: "var(--ax-radius-full)",
         background: circleBg,
@@ -2694,7 +2704,7 @@ function Stepper({
         alignItems: "center",
         justifyContent: "center",
         fontFamily: "var(--ax-font-base)",
-        fontSize: "14px",
+        fontSize: "var(--ax-text-sm)",
         fontWeight: "var(--ax-fw-semibold)",
         boxShadow: status === "current" ? "var(--ax-ring)" : "none"
       }
@@ -2711,8 +2721,8 @@ function Stepper({
       strokeLinejoin: "round"
     })) : type === "number" ? i + 1 : /*#__PURE__*/React.createElement("span", {
       style: {
-        width: 8,
-        height: 8,
+        width: "0.5rem",
+        height: "0.5rem",
         borderRadius: "50%",
         background: "currentColor"
       }
@@ -2720,28 +2730,28 @@ function Stepper({
       style: {
         flex: 1,
         height: 2,
-        margin: "0 8px",
+        margin: "0 var(--ax-space-2)",
         background: i < current ? "#087990" : "var(--ax-gray-200)",
-        borderRadius: 2
+        borderRadius: "0.125rem"
       }
     }) : null), /*#__PURE__*/React.createElement("div", {
       style: {
-        paddingTop: 8,
-        paddingRight: 12
+        paddingTop: "var(--ax-space-2)",
+        paddingRight: "var(--ax-space-3)"
       }
     }, /*#__PURE__*/React.createElement("div", {
       style: {
         fontFamily: "var(--ax-font-base)",
-        fontSize: "14px",
+        fontSize: "var(--ax-text-sm)",
         fontWeight: "var(--ax-fw-semibold)",
         color: status === "upcoming" ? "var(--ax-text-tertiary)" : "var(--ax-text-primary)"
       }
     }, step.label), step.description ? /*#__PURE__*/React.createElement("div", {
       style: {
         fontFamily: "var(--ax-font-base)",
-        fontSize: "13px",
+        fontSize: "0.8125rem",
         color: "var(--ax-text-tertiary)",
-        marginTop: 2
+        marginTop: "var(--ax-space-0-5)"
       }
     }, step.description) : null));
   }));
@@ -2789,11 +2799,11 @@ function Toast({
     className: `ax-toast ${className}`,
     style: {
       display: "flex",
-      gap: "12px",
+      gap: "var(--ax-space-3)",
       alignItems: "flex-start",
-      width: 360,
+      width: "22.5rem",
       maxWidth: "100%",
-      padding: "14px 16px",
+      padding: "0.875rem var(--ax-space-4)",
       background: "var(--ax-surface-card)",
       border: "1px solid var(--ax-border-subtle)",
       borderRadius: "var(--ax-radius-lg)",
@@ -2805,8 +2815,8 @@ function Toast({
     "aria-hidden": "true",
     style: {
       color: k.fg,
-      fontSize: "18px",
-      lineHeight: "20px",
+      fontSize: "var(--ax-text-lg)",
+      lineHeight: "1.25rem",
       flexShrink: 0
     }
   }, /*#__PURE__*/React.createElement("i", {
@@ -2819,18 +2829,18 @@ function Toast({
   }, title ? /*#__PURE__*/React.createElement("div", {
     style: {
       fontWeight: "var(--ax-fw-semibold)",
-      fontSize: "14px",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)"
     }
   }, title) : null, children ? /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: "13px",
+      fontSize: "0.8125rem",
       color: "var(--ax-text-secondary)",
-      marginTop: 2
+      marginTop: "var(--ax-space-0-5)"
     }
   }, children) : null, action ? /*#__PURE__*/React.createElement("div", {
     style: {
-      marginTop: 10
+      marginTop: "0.625rem"
     }
   }, action) : null), onClose ? /*#__PURE__*/React.createElement("button", {
     onClick: onClose,
@@ -2838,9 +2848,9 @@ function Toast({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
+      color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: 2
+      padding: "var(--ax-space-0-5)"
     }
   }, /*#__PURE__*/React.createElement("svg", {
     width: "14",
@@ -2874,25 +2884,25 @@ function Tooltip({
       bottom: "100%",
       left: "50%",
       transform: "translateX(-50%)",
-      marginBottom: 8
+      marginBottom: "0.5rem"
     },
     bottom: {
       top: "100%",
       left: "50%",
       transform: "translateX(-50%)",
-      marginTop: 8
+      marginTop: "0.5rem"
     },
     left: {
       right: "100%",
       top: "50%",
       transform: "translateY(-50%)",
-      marginRight: 8
+      marginRight: "0.5rem"
     },
     right: {
       left: "100%",
       top: "50%",
       transform: "translateY(-50%)",
-      marginLeft: 8
+      marginLeft: "0.5rem"
     }
   }[placement];
   return /*#__PURE__*/React.createElement("span", {
@@ -2911,9 +2921,9 @@ function Tooltip({
       background: "var(--ax-gray-900)",
       color: "#fff",
       fontFamily: "var(--ax-font-base)",
-      fontSize: "12px",
+      fontSize: "var(--ax-text-xs)",
       fontWeight: "var(--ax-fw-medium)",
-      padding: "6px 10px",
+      padding: "var(--ax-space-1-5) 0.625rem",
       borderRadius: "var(--ax-radius-sm)",
       whiteSpace: "nowrap",
       boxShadow: "var(--ax-shadow-md)",
@@ -2955,7 +2965,7 @@ function Checkbox({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: "8px",
+      gap: "var(--ax-space-2)",
       cursor: disabled ? "not-allowed" : "pointer",
       opacity: disabled ? 0.55 : 1,
       ...style
@@ -3019,7 +3029,7 @@ function Checkbox({
   })) : null)), label ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)"
     }
   }, label) : null);
@@ -3079,15 +3089,15 @@ function Datepicker({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: 10,
-      minWidth: 220,
-      padding: "10px 14px",
+      gap: "0.625rem",
+      minWidth: "13.75rem",
+      padding: "0.625rem 0.875rem",
       background: "var(--ax-surface-card)",
-      border: "1px solid var(--ax-border-input, #8D949B)",
+      border: "1px solid var(--ax-border-input)",
       borderRadius: "var(--ax-radius-md)",
       boxShadow: "var(--ax-shadow-xs)",
       cursor: "pointer",
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       color: value ? "var(--ax-text-primary)" : "var(--ax-text-placeholder)"
     }
   }, /*#__PURE__*/React.createElement("i", {
@@ -3103,22 +3113,22 @@ function Datepicker({
   }, value ? `${MONTHS[value.getMonth()]} ${value.getDate()}, ${value.getFullYear()}` : placeholder)), open ? /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
-      top: "calc(100% + 6px)",
+      top: "calc(100% + 0.375rem)",
       left: 0,
       zIndex: "var(--ax-z-dropdown)",
-      width: 280,
+      width: "17.5rem",
       background: "var(--ax-surface-card)",
       border: "1px solid var(--ax-border-subtle)",
       borderRadius: "var(--ax-radius-lg)",
       boxShadow: "var(--ax-shadow-lg)",
-      padding: 14
+      padding: "0.875rem"
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      marginBottom: 10
+      marginBottom: "0.625rem"
     }
   }, /*#__PURE__*/React.createElement("button", {
     onClick: () => setView(new Date(y, m - 1, 1)),
@@ -3128,7 +3138,7 @@ function Datepicker({
     className: "bi bi-chevron-left"
   })), /*#__PURE__*/React.createElement("span", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
@@ -3142,23 +3152,23 @@ function Datepicker({
     style: {
       display: "grid",
       gridTemplateColumns: "repeat(7,1fr)",
-      gap: 2,
-      marginBottom: 4
+      gap: "var(--ax-space-0-5)",
+      marginBottom: "var(--ax-space-1)"
     }
   }, DOW.map(d => /*#__PURE__*/React.createElement("div", {
     key: d,
     style: {
       textAlign: "center",
-      fontSize: 11,
+      fontSize: "0.6875rem",
       fontWeight: 600,
       color: "var(--ax-text-tertiary)",
-      padding: "4px 0"
+      padding: "var(--ax-space-1) 0"
     }
   }, d))), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "grid",
       gridTemplateColumns: "repeat(7,1fr)",
-      gap: 2
+      gap: "var(--ax-space-0-5)"
     }
   }, cells.map((d, i) => {
     if (!d) return /*#__PURE__*/React.createElement("div", {
@@ -3173,11 +3183,11 @@ function Datepicker({
         setOpen(false);
       },
       style: {
-        height: 34,
+        height: "2.125rem",
         borderRadius: "var(--ax-radius-sm)",
         border: "none",
         cursor: "pointer",
-        fontSize: 13,
+        fontSize: "0.8125rem",
         background: selected ? "var(--ax-sea-depths)" : "transparent",
         color: selected ? "#fff" : "var(--ax-text-primary)",
         fontWeight: selected || isToday ? 600 : 400,
@@ -3190,8 +3200,8 @@ const navBtn = {
   display: "inline-flex",
   alignItems: "center",
   justifyContent: "center",
-  width: 28,
-  height: 28,
+  width: "1.75rem",
+  height: "1.75rem",
   border: "1px solid var(--ax-border)",
   borderRadius: "var(--ax-radius-sm)",
   background: "var(--ax-surface-card)",
@@ -3222,7 +3232,7 @@ function FileUpload({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: 14,
+      gap: "0.875rem",
       fontFamily: "var(--ax-font-base)",
       ...style
     }
@@ -3241,9 +3251,9 @@ function FileUpload({
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       textAlign: "center",
-      padding: "28px 20px",
+      padding: "1.75rem var(--ax-space-5)",
       borderRadius: "var(--ax-radius-xl)",
       cursor: "pointer",
       background: "var(--ax-gray-25)",
@@ -3252,21 +3262,21 @@ function FileUpload({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 44,
-      height: 44,
+      width: "2.75rem",
+      height: "2.75rem",
       borderRadius: "50%",
       background: "var(--ax-teal-50)",
       color: "var(--ax-sea-depths)",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 20
+      fontSize: "var(--ax-text-xl)"
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-cloud-arrow-up"
   })), /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14
+      fontSize: "var(--ax-text-sm)"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
@@ -3279,7 +3289,7 @@ function FileUpload({
     }
   }, " or drag and drop")), /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)"
     }
   }, hint), /*#__PURE__*/React.createElement("input", {
@@ -3295,8 +3305,8 @@ function FileUpload({
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 12,
-        padding: "12px 14px",
+        gap: "var(--ax-space-3)",
+        padding: "var(--ax-space-3) 0.875rem",
         border: `1px solid ${err ? "var(--ax-border-error)" : "var(--ax-border-subtle)"}`,
         borderRadius: "var(--ax-radius-md)",
         background: "var(--ax-surface-card)"
@@ -3305,7 +3315,7 @@ function FileUpload({
       className: "bi bi-file-earmark-pdf-fill",
       style: {
         color: "var(--ax-danger-600)",
-        fontSize: 24,
+        fontSize: "var(--ax-h4)",
         flexShrink: 0
       }
     }), /*#__PURE__*/React.createElement("div", {
@@ -3317,11 +3327,11 @@ function FileUpload({
       style: {
         display: "flex",
         justifyContent: "space-between",
-        gap: 10
+        gap: "0.625rem"
       }
     }, /*#__PURE__*/React.createElement("span", {
       style: {
-        fontSize: 14,
+        fontSize: "var(--ax-text-sm)",
         fontWeight: 500,
         color: "var(--ax-text-primary)",
         whiteSpace: "nowrap",
@@ -3330,14 +3340,14 @@ function FileUpload({
       }
     }, f.name), /*#__PURE__*/React.createElement("span", {
       style: {
-        fontSize: 12,
+        fontSize: "var(--ax-text-xs)",
         color: err ? "var(--ax-danger-600)" : "var(--ax-text-tertiary)",
         flexShrink: 0
       }
     }, err ? "Upload failed" : done ? f.size : `${f.progress || 0}%`)), !done && !err ? /*#__PURE__*/React.createElement("div", {
       style: {
-        marginTop: 6,
-        height: 6,
+        marginTop: "var(--ax-space-1-5)",
+        height: "0.375rem",
         background: "var(--ax-gray-200)",
         borderRadius: "var(--ax-radius-full)",
         overflow: "hidden"
@@ -3351,15 +3361,15 @@ function FileUpload({
       }
     })) : /*#__PURE__*/React.createElement("div", {
       style: {
-        fontSize: 12,
+        fontSize: "var(--ax-text-xs)",
         color: "var(--ax-text-tertiary)",
-        marginTop: 2
+        marginTop: "var(--ax-space-0-5)"
       }
     }, f.size)), done ? /*#__PURE__*/React.createElement("i", {
       className: "bi bi-check-circle-fill",
       style: {
         color: "var(--ax-success-600)",
-        fontSize: 18
+        fontSize: "var(--ax-text-lg)"
       }
     }) : null, /*#__PURE__*/React.createElement("button", {
       onClick: () => onRemove && onRemove(i),
@@ -3367,9 +3377,9 @@ function FileUpload({
       style: {
         border: "none",
         background: "transparent",
-        color: "var(--ax-icon-close, #848B92)",
+        color: "var(--ax-icon-close)",
         cursor: "pointer",
-        padding: 2
+        padding: "var(--ax-space-0-5)"
       }
     }, /*#__PURE__*/React.createElement("svg", {
       width: "14",
@@ -3408,38 +3418,38 @@ function FormField({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: "6px",
+      gap: "var(--ax-space-1-5)",
       ...style
     }
   }, label ? /*#__PURE__*/React.createElement("label", {
     htmlFor: htmlFor,
     style: {
       display: "flex",
-      gap: 2,
+      gap: "var(--ax-space-0-5)",
       fontFamily: "var(--ax-font-base)",
-      fontSize: "16px",
+      fontSize: "var(--ax-text-md)",
       fontWeight: 400,
-      lineHeight: "20px",
+      lineHeight: "1.25rem",
       color: "var(--ax-gray-700)"
     }
   }, label, required ? /*#__PURE__*/React.createElement("span", {
     style: {
-      color: "var(--ax-danger)",
+      color: "var(--ax-text-error)",
       fontWeight: 500,
-      fontSize: 14
+      fontSize: "var(--ax-text-sm)"
     }
   }, "*") : null) : null, children, error ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
-      lineHeight: "20px",
-      color: "var(--ax-danger)"
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "1.25rem",
+      color: "var(--ax-text-error)"
     }
   }, error) : hint ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
-      lineHeight: "20px",
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "1.25rem",
       color: "var(--ax-gray-600)"
     }
   }, hint) : null);
@@ -3452,22 +3462,22 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const SIZES = {
   sm: {
-    padding: "8px 12px",
-    fontSize: "14px",
-    lineHeight: "16px"
+    padding: "var(--ax-space-2) var(--ax-space-3)",
+    fontSize: "var(--ax-text-sm)",
+    lineHeight: "1rem"
   },
   md: {
-    padding: "10px 14px",
-    fontSize: "16px",
-    lineHeight: "20px"
+    padding: "0.625rem 0.875rem",
+    fontSize: "var(--ax-text-md)",
+    lineHeight: "1.25rem"
   },
   lg: {
-    padding: "10px 14px",
-    fontSize: "16px",
-    lineHeight: "24px"
+    padding: "0.625rem 0.875rem",
+    fontSize: "var(--ax-text-md)",
+    lineHeight: "1.5rem"
   }
 };
-const FIELD_BORDER = "var(--ax-border-input, #8D949B)";
+const FIELD_BORDER = "var(--ax-border-input)";
 const FIELD_SHADOW = "0px 1px 2px 0px rgba(10,13,18,0.05)";
 
 /**
@@ -3488,10 +3498,10 @@ function Input({
   const wrap = {
     display: "flex",
     alignItems: "center",
-    gap: "8px",
+    gap: "var(--ax-space-2)",
     background: disabled ? "var(--ax-surface-disabled)" : "var(--ax-surface-card)",
-    border: `1px solid ${invalid ? "#F1AEB5" : FIELD_BORDER}`,
-    borderRadius: 8,
+    border: `1px solid ${invalid ? "var(--ax-border-error)" : FIELD_BORDER}`,
+    borderRadius: "var(--ax-radius-md)",
     padding: s.padding,
     boxShadow: FIELD_SHADOW,
     opacity: disabled ? 0.6 : 1,
@@ -3564,13 +3574,13 @@ function Textarea({
       boxSizing: "border-box",
       resize: "vertical",
       background: disabled ? "var(--ax-surface-disabled)" : "var(--ax-surface-card)",
-      border: `1px solid ${invalid ? "#F1AEB5" : FIELD_BORDER}`,
-      borderRadius: 8,
-      padding: "12px 14px",
-      minHeight: 158,
+      border: `1px solid ${invalid ? "var(--ax-border-error)" : FIELD_BORDER}`,
+      borderRadius: "var(--ax-radius-md)",
+      padding: "var(--ax-space-3) 0.875rem",
+      minHeight: "9.875rem",
       fontFamily: "var(--ax-font-base)",
-      fontSize: "16px",
-      lineHeight: "24px",
+      fontSize: "var(--ax-text-md)",
+      lineHeight: "1.5rem",
       color: "var(--ax-text-primary)",
       boxShadow: FIELD_SHADOW,
       outline: "none",
@@ -3603,7 +3613,7 @@ function Radio({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: "8px",
+      gap: "var(--ax-space-2)",
       cursor: disabled ? "not-allowed" : "pointer",
       opacity: disabled ? 0.55 : 1,
       ...style
@@ -3625,16 +3635,16 @@ function Radio({
     style: {
       position: "absolute",
       opacity: 0,
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       margin: 0,
       cursor: "inherit"
     }
   }, props)), /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       borderRadius: "50%",
       border: `1.5px solid ${checked ? "var(--ax-sea-depths)" : "var(--ax-border-strong)"}`,
       background: "var(--ax-surface-card)",
@@ -3645,15 +3655,15 @@ function Radio({
     }
   }, checked ? /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 10,
-      height: 10,
+      width: "0.625rem",
+      height: "0.625rem",
       borderRadius: "50%",
       background: "var(--ax-sea-depths)"
     }
   }) : null)), label ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)"
     }
   }, label) : null);
@@ -3677,7 +3687,7 @@ function RadioGroup({
     style: {
       display: "flex",
       flexDirection: direction,
-      gap: direction === "row" ? "20px" : "12px",
+      gap: direction === "row" ? "1.25rem" : "0.75rem",
       ...style
     }
   }, options.map(o => {
@@ -3701,28 +3711,30 @@ Object.assign(__ds_scope, { Radio, RadioGroup });
 // components/forms/RadioGroupItem.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const rem = n => `${n / 16}rem`;
+
 /* RadioGroupItem — selectable card row from the "Radio group item" Figma set.
    Axes: type (radio | checkbox | icon | card | payment | avatar) × size (sm | md)
    × selected × state (default | hover | focused | disabled). */
 
 const SZ = {
   sm: {
-    control: 16,
-    media: 32,
-    contentGap: 12,
+    control: "1rem",
+    media: "2rem",
+    contentGap: "var(--ax-space-3)",
     textGap: 0,
-    subGap: 4,
-    title: 14,
-    body: 14
+    subGap: "var(--ax-space-1)",
+    title: "var(--ax-text-sm)",
+    body: "var(--ax-text-sm)"
   },
   md: {
-    control: 16,
-    media: 40,
-    contentGap: 12,
-    textGap: 2,
-    subGap: 6,
-    title: 14,
-    body: 14
+    control: "1rem",
+    media: "2.5rem",
+    contentGap: "var(--ax-space-3)",
+    textGap: "var(--ax-space-0-5)",
+    subGap: "var(--ax-space-1-5)",
+    title: "var(--ax-text-sm)",
+    body: "var(--ax-text-sm)"
   }
 };
 function Control({
@@ -3735,11 +3747,11 @@ function Control({
   const on = !!selected;
   const accent = disabled ? "var(--ax-border-strong)" : "var(--ax-sea-depths)";
   const shell = {
-    width: d,
-    height: d,
+    width: rem(d),
+    height: rem(d),
     flexShrink: 0,
     boxSizing: "border-box",
-    borderRadius: kind === "radio" ? "50%" : d >= 20 ? 6 : 4,
+    borderRadius: kind === "radio" ? "50%" : d >= 20 ? "var(--ax-radius-sm)" : "var(--ax-radius-xs)",
     border: `1px solid ${on ? accent : "var(--ax-border-strong)"}`,
     background: on ? accent : disabled ? "var(--ax-surface-disabled)" : "var(--ax-surface-card)",
     display: "inline-flex",
@@ -3752,8 +3764,8 @@ function Control({
     style: shell
   }, on && kind === "radio" ? /*#__PURE__*/React.createElement("span", {
     style: {
-      width: d * 0.375,
-      height: d * 0.375,
+      width: rem(d * 0.375),
+      height: rem(d * 0.375),
       borderRadius: "50%",
       background: "var(--ax-white)"
     }
@@ -3792,16 +3804,16 @@ function Media({
   if (type === "payment") {
     return /*#__PURE__*/React.createElement("span", {
       style: {
-        width: 46,
-        height: 32,
+        width: "2.875rem",
+        height: "2rem",
         flexShrink: 0,
-        borderRadius: 4,
+        borderRadius: "var(--ax-radius-xs)",
         background: "var(--ax-surface-card)",
         boxShadow: "inset 0 0 0 1px var(--ax-border), var(--ax-shadow-xs)",
         display: "inline-flex",
         alignItems: "center",
         justifyContent: "center",
-        fontSize: 13,
+        fontSize: "0.8125rem",
         fontWeight: 700,
         letterSpacing: ".02em",
         color: "var(--ax-text-secondary)",
@@ -3814,13 +3826,13 @@ function Media({
       width: s.media,
       height: s.media,
       flexShrink: 0,
-      borderRadius: 8,
+      borderRadius: "var(--ax-radius-md)",
       background: "var(--ax-white)",
       boxShadow: "inset 0 0 0 1px var(--ax-border-strong), var(--ax-shadow-xs)",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: size === "md" ? 20 : 16,
+      fontSize: size === "md" ? "var(--ax-text-xl)" : "var(--ax-text-md)",
       color: "var(--ax-text-secondary)"
     }
   }, icon);
@@ -3853,7 +3865,7 @@ function RadioGroupItem({
   const isCard = type === "card";
   const trailing = type === "radio" ? "radio" : "checkbox";
   const textColor = disabled ? "var(--ax-text-disabled)" : "var(--ax-text-secondary)";
-  const ring = focused ? ", 0 0 0 2px var(--ax-white), var(--ax-focus-ring-control)" : "";
+  const ring = focused ? ", var(--ax-focus-ring-control)" : "";
   const container = {
     position: "relative",
     boxSizing: "border-box",
@@ -3862,13 +3874,13 @@ function RadioGroupItem({
     fontFamily: "var(--ax-font-base)",
     border: "none",
     appearance: "none",
-    borderRadius: 12,
+    borderRadius: "var(--ax-radius-xl)",
     background: disabled ? "var(--ax-surface-hover)" : hover && !isCard ? "var(--ax-surface-hover)" : "var(--ax-surface-card)",
     boxShadow: `0px 0px 0px 1px #CED4DA${ring}`,
     display: "flex",
     flexDirection: isCard ? "column" : "row",
-    gap: isCard ? 0 : 4,
-    padding: isCard ? 0 : 16,
+    gap: isCard ? 0 : "var(--ax-space-1)",
+    padding: isCard ? 0 : "var(--ax-space-4)",
     alignItems: isCard ? "stretch" : "flex-start",
     cursor: disabled ? "not-allowed" : "pointer",
     transition: "background .12s ease, box-shadow .12s ease",
@@ -3902,16 +3914,16 @@ function RadioGroupItem({
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 4,
-        padding: "12px 20px 12px 12px",
-        borderRadius: "12px 12px 0 0",
+        gap: "var(--ax-space-1)",
+        padding: "var(--ax-space-3) var(--ax-space-5) var(--ax-space-3) var(--ax-space-3)",
+        borderRadius: "var(--ax-radius-xl) var(--ax-radius-xl) 0 0",
         boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)"
       }
     }, /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 12,
+        gap: "var(--ax-space-3)",
         flexGrow: 1,
         minWidth: 0
       }
@@ -3921,7 +3933,7 @@ function RadioGroupItem({
       icon: icon
     }), /*#__PURE__*/React.createElement("span", {
       style: {
-        fontSize: 16,
+        fontSize: "var(--ax-text-md)",
         fontWeight: 600,
         lineHeight: 1,
         color: disabled ? "var(--ax-text-disabled)" : "var(--ax-text-primary)"
@@ -3935,14 +3947,14 @@ function RadioGroupItem({
       style: {
         display: "flex",
         alignItems: "flex-start",
-        gap: 4,
-        padding: 16
+        gap: "var(--ax-space-1)",
+        padding: "var(--ax-space-4)"
       }
     }, /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
         flexDirection: "column",
-        gap: 8,
+        gap: "var(--ax-space-2)",
         flexGrow: 1,
         minWidth: 0
       }
@@ -3950,20 +3962,20 @@ function RadioGroupItem({
       style: {
         display: "flex",
         alignItems: "flex-end",
-        gap: 4
+        gap: "var(--ax-space-1)"
       }
     }, /*#__PURE__*/React.createElement("span", {
       style: {
-        fontSize: 28,
+        fontSize: "var(--ax-h3)",
         fontWeight: 600,
         lineHeight: 1,
         color: disabled ? "var(--ax-text-disabled)" : "var(--ax-text-primary)"
       }
     }, price || "$10"), /*#__PURE__*/React.createElement("span", {
       style: {
-        fontSize: 14,
+        fontSize: "var(--ax-text-sm)",
         lineHeight: 1,
-        paddingBottom: 3,
+        paddingBottom: "0.1875rem",
         color: textColor
       }
     }, period || "per month")), supportingText ? /*#__PURE__*/React.createElement("span", {
@@ -3986,7 +3998,7 @@ function RadioGroupItem({
     style: {
       display: "flex",
       flexDirection: "row",
-      gap: type === "payment" ? 16 : leadingControl ? size === "md" ? 12 : 8 : s.contentGap,
+      gap: type === "payment" ? "var(--ax-space-4)" : leadingControl ? size === "md" ? "var(--ax-space-3)" : "var(--ax-space-2)" : s.contentGap,
       alignItems: "flex-start",
       flexGrow: 1,
       minWidth: 0
@@ -3994,7 +4006,7 @@ function RadioGroupItem({
   }, leadingControl ? /*#__PURE__*/React.createElement("span", {
     style: {
       display: "inline-flex",
-      padding: "1px 0",
+      padding: "0.0625rem 0",
       flexShrink: 0
     }
   }, /*#__PURE__*/React.createElement(Control, {
@@ -4012,7 +4024,7 @@ function RadioGroupItem({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: type === "payment" ? 12 : s.textGap,
+      gap: type === "payment" ? "var(--ax-space-3)" : s.textGap,
       flexGrow: 1,
       minWidth: 0
     }
@@ -4020,7 +4032,7 @@ function RadioGroupItem({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: type === "payment" ? 2 : s.textGap
+      gap: type === "payment" ? "var(--ax-space-0-5)" : s.textGap
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -4031,15 +4043,15 @@ function RadioGroupItem({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: type === "payment" ? {
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       fontWeight: 500,
-      lineHeight: "24px",
+      lineHeight: "1.5rem",
       color: disabled ? "var(--ax-text-disabled)" : "var(--ax-gray-700)"
     } : titleStyle
   }, title), subtext ? /*#__PURE__*/React.createElement("span", {
     style: type === "payment" ? {
-      fontSize: 16,
-      lineHeight: "24px",
+      fontSize: "var(--ax-text-md)",
+      lineHeight: "1.5rem",
       color: textColor
     } : {
       ...bodyStyle,
@@ -4048,14 +4060,14 @@ function RadioGroupItem({
     }
   }, subtext) : null), supportingText ? /*#__PURE__*/React.createElement("span", {
     style: type === "payment" ? {
-      fontSize: 16,
-      lineHeight: "24px",
+      fontSize: "var(--ax-text-md)",
+      lineHeight: "1.5rem",
       color: textColor
     } : bodyStyle
   }, supportingText) : null), actions ? /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
-      gap: 12,
+      gap: "var(--ax-space-3)",
       alignItems: "center"
     }
   }, actions) : null)), !leadingControl ? /*#__PURE__*/React.createElement(Control, {
@@ -4140,10 +4152,10 @@ function SearchBox({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 8,
-      padding: "9px 12px",
+      gap: "var(--ax-space-2)",
+      padding: "0.5625rem var(--ax-space-3)",
       background: "var(--ax-surface-card)",
-      border: "1px solid var(--ax-border-input, #8D949B)",
+      border: "1px solid var(--ax-border-input)",
       borderRadius: "var(--ax-radius-md)",
       boxShadow: "var(--ax-shadow-xs)"
     }
@@ -4163,7 +4175,7 @@ function SearchBox({
       border: "none",
       outline: "none",
       background: "transparent",
-      fontSize: 15,
+      fontSize: "0.9375rem",
       color: "var(--ax-text-primary)"
     }
   }), value ? /*#__PURE__*/React.createElement("button", {
@@ -4172,9 +4184,9 @@ function SearchBox({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
+      color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: 2
+      padding: "var(--ax-space-0-5)"
     }
   }, /*#__PURE__*/React.createElement("svg", {
     width: "13",
@@ -4189,7 +4201,7 @@ function SearchBox({
   }))) : null), show ? /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
-      top: "calc(100% + 6px)",
+      top: "calc(100% + 0.375rem)",
       left: 0,
       right: 0,
       zIndex: "var(--ax-z-dropdown)",
@@ -4197,14 +4209,14 @@ function SearchBox({
       border: "1px solid var(--ax-border-subtle)",
       borderRadius: "var(--ax-radius-lg)",
       boxShadow: "var(--ax-shadow-lg)",
-      padding: 6,
-      maxHeight: 320,
+      padding: "var(--ax-space-1-5)",
+      maxHeight: "20rem",
       overflowY: "auto"
     }
   }, loading ? /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: "12px 10px",
-      fontSize: 14,
+      padding: "var(--ax-space-3) 0.625rem",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-tertiary)"
     }
   }, "Searching\u2026") : results.map((r, i) => /*#__PURE__*/React.createElement("button", {
@@ -4217,10 +4229,10 @@ function SearchBox({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 10,
+      gap: "0.625rem",
       width: "100%",
       textAlign: "left",
-      padding: "8px 10px",
+      padding: "var(--ax-space-2) 0.625rem",
       border: "none",
       background: "transparent",
       cursor: "pointer",
@@ -4230,7 +4242,7 @@ function SearchBox({
     style: {
       display: "inline-flex",
       color: "var(--ax-text-tertiary)",
-      width: 16
+      width: "1rem"
     },
     "aria-hidden": "true"
   }, r.icon) : null, /*#__PURE__*/React.createElement("span", {
@@ -4241,14 +4253,14 @@ function SearchBox({
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       display: "block",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)",
       fontWeight: 500
     }
   }, r.label), r.meta ? /*#__PURE__*/React.createElement("span", {
     style: {
       display: "block",
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)"
     }
   }, r.meta) : null)))) : null);
@@ -4260,8 +4272,8 @@ Object.assign(__ds_scope, { SearchBox });
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
- * Select — styled native select with a 20px chevron (Design system.fig "Select").
- * md: 44px tall, 10/14 padding, 16px text. sm: 40px, 14px text. Focus ring #6EA8FE.
+ * Select — styled native select with a 1.25rem chevron (Design system.fig "Select").
+ * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #3D8BFD).
  */
 function Select({
   size = "md",
@@ -4292,14 +4304,14 @@ function Select({
       WebkitAppearance: "none",
       width: "100%",
       boxSizing: "border-box",
-      height: sm ? 40 : 44,
-      padding: sm ? "8px 40px 8px 12px" : "10px 42px 10px 14px",
+      height: sm ? "2.5rem" : "2.75rem",
+      padding: sm ? "0.5rem 2.5rem 0.5rem 0.75rem" : "0.625rem 2.625rem 0.625rem 0.875rem",
       fontFamily: "var(--ax-font-base)",
-      fontSize: sm ? "14px" : "16px",
+      fontSize: sm ? "0.875rem" : "1rem",
       color: "var(--ax-gray-900)",
       background: disabled ? "var(--ax-surface-disabled)" : "#fff",
-      border: `1px solid ${invalid ? "#F1AEB5" : open ? "#6EA8FE" : "var(--ax-border-input, #8D949B)"}`,
-      borderRadius: 8,
+      border: `1px solid ${invalid ? "var(--ax-border-error)" : open ? "var(--ax-focus-control)" : "var(--ax-border-input)"}`,
+      borderRadius: "var(--ax-radius-md)",
       boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
       outline: "none",
       cursor: disabled ? "not-allowed" : "pointer"
@@ -4308,7 +4320,7 @@ function Select({
     "aria-hidden": "true",
     style: {
       position: "absolute",
-      right: 14,
+      right: "0.875rem",
       top: "50%",
       transform: "translateY(-50%)",
       pointerEvents: "none",
@@ -4334,6 +4346,8 @@ Object.assign(__ds_scope, { Select });
 // components/forms/Switch.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const rem = n => `${n / 16}rem`;
+
 /**
  * Switch — on/off toggle. Teal track when on.
  */
@@ -4355,7 +4369,7 @@ function Switch({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: "10px",
+      gap: "0.625rem",
       cursor: disabled ? "not-allowed" : "pointer",
       opacity: disabled ? 0.55 : 1,
       ...style
@@ -4375,16 +4389,16 @@ function Switch({
     style: {
       position: "absolute",
       opacity: 0,
-      width: w,
-      height: h,
+      width: rem(w),
+      height: rem(h),
       margin: 0,
       cursor: "inherit"
     }
   }, props)), /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: w,
-      height: h,
+      width: rem(w),
+      height: rem(h),
       borderRadius: "var(--ax-radius-full)",
       background: checked ? "var(--ax-sea-depths)" : "var(--ax-gray-300)",
       transition: "background .15s ease",
@@ -4394,10 +4408,10 @@ function Switch({
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       position: "absolute",
-      top: 3,
-      left: checked ? w - knob - 3 : 3,
-      width: knob,
-      height: knob,
+      top: "0.1875rem",
+      left: rem(checked ? w - knob - 3 : 3),
+      width: rem(knob),
+      height: rem(knob),
       borderRadius: "50%",
       background: "#fff",
       boxShadow: "var(--ax-shadow-sm)",
@@ -4406,7 +4420,7 @@ function Switch({
   }))), label ? /*#__PURE__*/React.createElement("span", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px",
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-primary)"
     }
   }, label) : null);
@@ -4416,6 +4430,8 @@ Object.assign(__ds_scope, { Switch });
 
 // components/layout/Divider.jsx
 try { (() => {
+const rem = n => `${n / 16}rem`;
+
 /**
  * Divider — horizontal or vertical rule, optionally with centered label text.
  */
@@ -4435,7 +4451,7 @@ function Divider({
         width: 1,
         alignSelf: "stretch",
         background: "var(--ax-border-subtle)",
-        margin: `0 ${spacing}px`,
+        margin: `0 ${rem(spacing)}`,
         ...style
       }
     });
@@ -4447,8 +4463,8 @@ function Divider({
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 12,
-        margin: `${spacing}px 0`,
+        gap: "var(--ax-space-3)",
+        margin: `${rem(spacing)} 0`,
         ...style
       }
     }, /*#__PURE__*/React.createElement("span", {
@@ -4460,7 +4476,7 @@ function Divider({
     }), /*#__PURE__*/React.createElement("span", {
       style: {
         fontFamily: "var(--ax-font-base)",
-        fontSize: 12,
+        fontSize: "var(--ax-text-xs)",
         fontWeight: 600,
         textTransform: "uppercase",
         letterSpacing: "var(--ax-tracking-wide)",
@@ -4480,7 +4496,7 @@ function Divider({
       border: "none",
       height: 1,
       background: "var(--ax-border-subtle)",
-      margin: `${spacing}px 0`,
+      margin: `${rem(spacing)} 0`,
       ...style
     }
   });
@@ -4490,6 +4506,7 @@ Object.assign(__ds_scope, { Divider });
 
 // components/layout/FeaturedIcon.jsx
 try { (() => {
+const rem = n => `${n / 16}rem`;
 const COLORS = {
   brand: {
     fg: "var(--ax-sea-depths)",
@@ -4560,14 +4577,14 @@ function FeaturedIcon({
   return /*#__PURE__*/React.createElement("span", {
     className: `ax-featured-icon ${className}`,
     style: {
-      width: px,
-      height: px,
+      width: rem(px),
+      height: rem(px),
       flexShrink: 0,
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
       borderRadius: square ? "var(--ax-radius-lg)" : "50%",
-      fontSize: px * 0.45,
+      fontSize: rem(px * 0.45),
       ...look,
       ...style
     },
@@ -4612,12 +4629,12 @@ function Breadcrumb({
       display: "flex",
       alignItems: "center",
       flexWrap: "wrap",
-      gap: "8px",
+      gap: "var(--ax-space-2)",
       listStyle: "none",
       margin: 0,
       padding: 0,
       fontFamily: "var(--ax-font-base)",
-      fontSize: "14px"
+      fontSize: "var(--ax-text-sm)"
     }
   }, items.map((item, i) => {
     const last = i === items.length - 1;
@@ -4626,7 +4643,7 @@ function Breadcrumb({
       style: {
         display: "inline-flex",
         alignItems: "center",
-        gap: "8px"
+        gap: "var(--ax-space-2)"
       }
     }, item.href && !last ? /*#__PURE__*/React.createElement("a", {
       href: item.href,
@@ -4672,9 +4689,9 @@ function Navbar({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 24,
-      height: 64,
-      padding: "0 24px",
+      gap: "var(--ax-space-6)",
+      height: "4rem",
+      padding: "0 var(--ax-space-6)",
       background: "var(--ax-surface-card)",
       borderBottom: "1px solid var(--ax-border-subtle)",
       fontFamily: "var(--ax-font-base)",
@@ -4690,7 +4707,7 @@ function Navbar({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 4,
+      gap: "var(--ax-space-1)",
       flex: 1
     }
   }, links.map((l, i) => /*#__PURE__*/React.createElement("a", {
@@ -4698,9 +4715,9 @@ function Navbar({
     href: l.href || "#",
     className: "ax-navlink",
     style: {
-      padding: "8px 12px",
+      padding: "var(--ax-space-2) var(--ax-space-3)",
       borderRadius: "var(--ax-radius-md)",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: l.active ? 600 : 500,
       textDecoration: "none",
       color: l.active ? "var(--ax-sea-depths)" : "var(--ax-text-secondary)",
@@ -4710,7 +4727,7 @@ function Navbar({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: 10,
+      gap: "0.625rem",
       flexShrink: 0
     }
   }, actions));
@@ -4720,9 +4737,9 @@ Object.assign(__ds_scope, { Navbar });
 
 // components/navigation/Pagination.jsx
 try { (() => {
-function range(total, current, span = 1) {
+function range(total, current, siblings = 2) {
   const pages = new Set([1, total, current]);
-  for (let i = 1; i <= span; i++) {
+  for (let i = 1; i <= siblings; i++) {
     pages.add(current - i);
     pages.add(current + i);
   }
@@ -4736,32 +4753,86 @@ function range(total, current, span = 1) {
   }
   return out;
 }
+const PATHS = {
+  first: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+    d: "M5 3.5v9"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M11 4l-4 4 4 4"
+  })),
+  prev: /*#__PURE__*/React.createElement("path", {
+    d: "M10 4l-4 4 4 4"
+  }),
+  next: /*#__PURE__*/React.createElement("path", {
+    d: "M6 4l4 4-4 4"
+  }),
+  last: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+    d: "M11 3.5v9"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M5 4l4 4-4 4"
+  }))
+};
+const LABELS = {
+  first: "First page",
+  prev: "Previous page",
+  next: "Next page",
+  last: "Last page"
+};
 
 /**
- * Pagination — page navigation with prev/next and ellipsis.
+ * Pagination — joined page group with first/prev/next/last, ellipsis, an optional
+ * "Total N items" count and an optional "Items per page" select.
  */
 function Pagination({
   page = 1,
-  total = 1,
+  total,
   onChange,
+  totalItems,
+  pageSize = 10,
+  pageSizeOptions = [10, 20, 50, 100],
+  onPageSizeChange,
+  showTotal,
+  showPageSize,
+  showFirstLast = true,
+  siblings = 2,
   className = "",
   style = {}
 }) {
-  const items = range(total, page);
-  const arrow = (dir, disabled) => /*#__PURE__*/React.createElement("button", {
-    onClick: () => !disabled && onChange && onChange(dir === "prev" ? page - 1 : page + 1),
+  const pages = Math.max(1, total != null ? total : Math.ceil((totalItems || 0) / pageSize) || 1);
+  const items = range(pages, page, siblings);
+  const go = p => {
+    if (p >= 1 && p <= pages && p !== page && onChange) onChange(p);
+  };
+  const withTotal = showTotal != null ? showTotal : totalItems != null;
+  const withSize = showPageSize != null ? showPageSize : !!onPageSizeChange;
+  const cell = {
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+    boxSizing: "border-box",
+    height: "2.375rem",
+    padding: "0 0.75rem",
+    margin: 0,
+    marginLeft: "-1px",
+    border: "1px solid var(--ax-border-strong)",
+    background: "var(--ax-surface-card)",
+    fontFamily: "var(--ax-font-base)",
+    fontSize: "var(--ax-text-md)",
+    lineHeight: 1.5,
+    fontWeight: "var(--ax-fw-regular)",
+    color: "var(--ax-text-tertiary)"
+  };
+  const arrow = (dir, disabled, target) => /*#__PURE__*/React.createElement("button", {
+    key: dir,
+    type: "button",
+    className: "ax-page-item ax-page-item--icon",
+    onClick: () => go(target),
     disabled: disabled,
-    "aria-label": dir === "prev" ? "Previous page" : "Next page",
+    "aria-label": LABELS[dir],
     style: {
-      display: "inline-flex",
-      alignItems: "center",
-      justifyContent: "center",
-      width: 36,
-      height: 36,
-      borderRadius: "var(--ax-radius-md)",
-      border: "1px solid var(--ax-border)",
-      background: "var(--ax-surface-card)",
-      color: disabled ? "var(--ax-gray-400)" : "var(--ax-text-secondary)",
+      ...cell,
+      width: "2.4375rem",
+      padding: 0,
+      color: disabled ? "var(--ax-gray-400)" : "var(--ax-text-primary)",
       cursor: disabled ? "not-allowed" : "pointer"
     }
   }, /*#__PURE__*/React.createElement("svg", {
@@ -4769,51 +4840,128 @@ function Pagination({
     height: "16",
     viewBox: "0 0 16 16",
     fill: "none",
-    style: {
-      transform: dir === "prev" ? "rotate(180deg)" : "none"
-    }
-  }, /*#__PURE__*/React.createElement("path", {
-    d: "M6 4l4 4-4 4",
     stroke: "currentColor",
-    strokeWidth: "1.6",
+    strokeWidth: "1.1",
     strokeLinecap: "round",
-    strokeLinejoin: "round"
-  })));
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, PATHS[dir]));
+  const atStart = page <= 1,
+    atEnd = page >= pages;
   return /*#__PURE__*/React.createElement("nav", {
     "aria-label": "Pagination",
     className: `ax-pagination ${className}`,
     style: {
-      display: "inline-flex",
+      display: "flex",
       alignItems: "center",
-      gap: "6px",
+      gap: "0.75rem",
       fontFamily: "var(--ax-font-base)",
+      fontSize: "var(--ax-text-md)",
+      color: "var(--ax-text-primary)",
       ...style
     }
-  }, arrow("prev", page <= 1), items.map((it, i) => it === "…" ? /*#__PURE__*/React.createElement("span", {
-    key: `e${i}`,
+  }, withTotal ? /*#__PURE__*/React.createElement("span", {
+    className: "ax-pagination-total",
     style: {
-      width: 36,
-      textAlign: "center",
-      color: "var(--ax-text-tertiary)"
+      whiteSpace: "nowrap"
     }
-  }, "\u2026") : /*#__PURE__*/React.createElement("button", {
-    key: it,
-    onClick: () => onChange && onChange(it),
-    "aria-current": it === page ? "page" : undefined,
-    className: `ax-page-num ${it === page ? "ax-page-num--active" : ""}`,
+  }, "Total ", totalItems != null ? totalItems : pages, " items") : null, /*#__PURE__*/React.createElement("div", {
+    className: "ax-page-group",
     style: {
-      minWidth: 36,
-      height: 36,
-      padding: "0 8px",
-      borderRadius: "var(--ax-radius-md)",
-      border: `1px solid ${it === page ? "var(--ax-sea-depths)" : "var(--ax-border)"}`,
-      background: it === page ? "var(--ax-teal-50)" : "var(--ax-surface-card)",
-      color: it === page ? "var(--ax-sea-depths)" : "var(--ax-text-secondary)",
-      fontWeight: "var(--ax-fw-semibold)",
-      fontSize: "14px",
+      display: "inline-flex",
+      alignItems: "stretch",
+      paddingLeft: "1px"
+    }
+  }, showFirstLast ? arrow("first", atStart, 1) : null, arrow("prev", atStart, page - 1), items.map((it, i) => it === "…" ? /*#__PURE__*/React.createElement("span", {
+    key: `e${i}`,
+    className: "ax-page-item ax-page-item--ellipsis",
+    "aria-hidden": "true",
+    style: cell
+  }, /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "currentColor"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "3",
+    cy: "8",
+    r: "1.25"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "8",
+    cy: "8",
+    r: "1.25"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "13",
+    cy: "8",
+    r: "1.25"
+  }))) : /*#__PURE__*/React.createElement("button", {
+    key: it,
+    type: "button",
+    onClick: () => go(it),
+    "aria-current": it === page ? "page" : undefined,
+    className: `ax-page-item ax-page-num ${it === page ? "ax-page-num--active" : ""}`,
+    style: {
+      ...cell,
+      minWidth: "2.1875rem",
+      cursor: "pointer",
+      background: it === page ? "var(--ax-gray-200)" : "var(--ax-surface-card)",
+      color: it === page ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+    }
+  }, it)), arrow("next", atEnd, page + 1), showFirstLast ? arrow("last", atEnd, pages) : null), withSize ? /*#__PURE__*/React.createElement("label", {
+    className: "ax-pagination-size",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "0.75rem",
+      marginLeft: "auto",
+      whiteSpace: "nowrap"
+    }
+  }, "Items per page", /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: "relative",
+      display: "inline-flex"
+    }
+  }, /*#__PURE__*/React.createElement("select", {
+    value: pageSize,
+    onChange: e => onPageSizeChange && onPageSizeChange(Number(e.target.value)),
+    className: "ax-page-size",
+    style: {
+      appearance: "none",
+      WebkitAppearance: "none",
+      boxSizing: "border-box",
+      height: "2.375rem",
+      padding: "0 1.875rem 0 1rem",
+      border: "1px solid var(--ax-border-input)",
+      borderRadius: "var(--ax-radius-sm)",
+      background: "var(--ax-surface-card)",
+      fontFamily: "var(--ax-font-base)",
+      fontSize: "var(--ax-text-md)",
+      color: "var(--ax-text-tertiary)",
       cursor: "pointer"
     }
-  }, it)), arrow("next", page >= total));
+  }, pageSizeOptions.map(n => /*#__PURE__*/React.createElement("option", {
+    key: n,
+    value: n
+  }, n))), /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    stroke: "var(--ax-gray-800)",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true",
+    style: {
+      position: "absolute",
+      right: "0.875rem",
+      top: "50%",
+      marginTop: "-8px",
+      pointerEvents: "none"
+    }
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M4 6l4 4 4-4"
+  })))) : null);
 }
 Object.assign(__ds_scope, { Pagination });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Pagination.jsx", error: String((e && e.message) || e) }); }
@@ -4822,8 +4970,8 @@ Object.assign(__ds_scope, { Pagination });
 try { (() => {
 /**
  * SideNav — the Competent Authority Portal's primary left navigation rail.
- * Two forms: expanded (257px, logo wordmark + labels) and collapsed
- * (80px, logo mark + icons only). Groups are separated by rules and may
+ * Two forms: expanded (16.0625rem, logo wordmark + labels) and collapsed
+ * (5rem, logo mark + icons only). Groups are separated by rules and may
  * carry an uppercase caption. Items support an icon, a notification
  * badge, and an expandable list of subsections.
  *
@@ -4915,13 +5063,13 @@ function Counter({
 }) {
   return /*#__PURE__*/React.createElement("span", {
     style: {
-      minWidth: 20,
-      height: 20,
-      padding: "0 5px",
+      minWidth: "1.25rem",
+      height: "1.25rem",
+      padding: "0 0.3125rem",
       borderRadius: "var(--ax-radius-full)",
       background: "var(--ax-sea-depths)",
       color: "#fff",
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       fontWeight: "var(--ax-fw-semibold)",
       display: "inline-flex",
       alignItems: "center",
@@ -4946,11 +5094,11 @@ function Caption({
 }) {
   return /*#__PURE__*/React.createElement("div", {
     style: {
-      height: collapsed ? 12 : 38,
+      height: collapsed ? "0.75rem" : "2.375rem",
       display: "flex",
       alignItems: "center",
-      padding: "0 28px",
-      fontSize: 14,
+      padding: "0 1.75rem",
+      fontSize: "var(--ax-text-sm)",
       fontWeight: "var(--ax-fw-medium)",
       color: "var(--ax-text-tertiary)",
       letterSpacing: "var(--ax-tracking-wide)",
@@ -4984,17 +5132,17 @@ function Item({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 8,
-      height: 44,
+      gap: "var(--ax-space-2)",
+      height: "2.75rem",
       flexShrink: 0,
-      padding: collapsed ? "12px 27px 12px 27px" : "12px 28px 12px 25px",
+      padding: collapsed ? "0.75rem 1.6875rem 0.75rem 1.6875rem" : "0.75rem 1.75rem 0.75rem 1.5625rem",
       justifyContent: "flex-start",
       overflow: "hidden",
       boxSizing: "border-box",
       borderLeft: `3px solid ${on ? "var(--ax-sea-depths)" : "transparent"}`,
       background: on ? "var(--ax-teal-50)" : "transparent",
       color: tinted ? "var(--ax-sea-depths)" : "var(--ax-text-secondary)",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: "var(--ax-fw-medium)",
       textDecoration: "none",
       whiteSpace: "nowrap",
@@ -5004,7 +5152,7 @@ function Item({
     title: collapsed ? item.label : undefined
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 20,
+      width: "1.25rem",
       display: "inline-flex",
       justifyContent: "center",
       flexShrink: 0
@@ -5017,7 +5165,7 @@ function Item({
       minWidth: 0,
       overflow: "hidden",
       textOverflow: "ellipsis",
-      maxWidth: collapsed ? 0 : 180,
+      maxWidth: collapsed ? 0 : "11.25rem",
       opacity: collapsed ? 0 : 1,
       transition: tr("max-width", "opacity")
     }
@@ -5026,7 +5174,7 @@ function Item({
       display: "inline-flex",
       overflow: "hidden",
       flexShrink: 0,
-      maxWidth: collapsed ? 0 : 48,
+      maxWidth: collapsed ? 0 : "3rem",
       opacity: collapsed ? 0 : 1,
       transition: tr("max-width", "opacity")
     }
@@ -5035,10 +5183,10 @@ function Item({
   })), item.children && /*#__PURE__*/React.createElement("i", {
     className: "bi bi-chevron-down",
     style: {
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       flexShrink: 0,
       display: "block",
-      maxWidth: collapsed ? 0 : 16,
+      maxWidth: collapsed ? 0 : "1rem",
       opacity: collapsed ? 0 : 1,
       overflow: "hidden",
       transition: `transform .18s ease, ${tr("max-width", "opacity")}`,
@@ -5063,12 +5211,12 @@ function SubItem({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 12,
-      height: 38,
+      gap: "var(--ax-space-3)",
+      height: "2.375rem",
       flexShrink: 0,
-      padding: "0 28px 0 56px",
+      padding: "0 1.75rem 0 3.5rem",
       textDecoration: "none",
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       fontWeight: "var(--ax-fw-medium)",
       whiteSpace: "nowrap",
       cursor: "pointer",
@@ -5076,9 +5224,9 @@ function SubItem({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 6,
-      height: 6,
-      borderRadius: 1,
+      width: "0.375rem",
+      height: "0.375rem",
+      borderRadius: "0.0625rem",
       flexShrink: 0,
       background: tinted ? "var(--ax-sea-depths)" : "var(--ax-gray-400)"
     }
@@ -5127,8 +5275,8 @@ function SideNav({
       boxSizing: "border-box",
       display: "flex",
       flexDirection: "column",
-      gap: 16,
-      padding: "24px 0",
+      gap: "var(--ax-space-4)",
+      padding: "var(--ax-space-6) 0",
       background: "var(--ax-surface-card)",
       borderRight: "1px solid var(--ax-border-subtle)",
       fontFamily: "var(--ax-font-base)",
@@ -5144,16 +5292,16 @@ function SideNav({
       alignItems: "center",
       flexShrink: 0,
       justifyContent: "space-between",
-      padding: collapsed ? "0 27px" : "0 28px",
-      height: 26,
+      padding: collapsed ? "0 1.6875rem" : "0 1.75rem",
+      height: "1.625rem",
       transition: tr("padding")
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       position: "relative",
       display: "block",
-      height: 26,
-      width: collapsed ? 26 : 160,
+      height: "1.625rem",
+      width: collapsed ? "1.625rem" : "10rem",
       flexShrink: 0,
       transition: tr("width")
     }
@@ -5161,8 +5309,8 @@ function SideNav({
     src: logoMark,
     alt: "ApostilleXpress",
     style: {
-      width: 26,
-      height: 26,
+      width: "1.625rem",
+      height: "1.625rem",
       display: "block",
       position: "absolute",
       left: 0,
@@ -5174,7 +5322,7 @@ function SideNav({
     src: logo,
     alt: "ApostilleXpress",
     style: {
-      height: 26,
+      height: "1.625rem",
       display: "block",
       position: "absolute",
       left: 0,
@@ -5189,13 +5337,13 @@ function SideNav({
     style: {
       ...toggleStyle,
       position: collapsed ? "absolute" : "static",
-      left: collapsed ? 58 : undefined,
-      top: collapsed ? 29 : undefined
+      left: collapsed ? "3.625rem" : undefined,
+      top: collapsed ? "1.8125rem" : undefined
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-chevron-double-left",
     style: {
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       display: "block",
       transform: collapsed ? "rotate(180deg)" : "none",
       transition: `transform ${DUR}ms ${EASE}`
@@ -5204,11 +5352,11 @@ function SideNav({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       flex: 1,
       minHeight: 0,
       overflowY: "auto",
-      paddingBottom: 272
+      paddingBottom: "17rem"
     }
   }, groups.map((g, gi) => /*#__PURE__*/React.createElement(React.Fragment, {
     key: gi
@@ -5216,7 +5364,7 @@ function SideNav({
     style: {
       display: "flex",
       flexDirection: "column",
-      gap: 4,
+      gap: "var(--ax-space-1)",
       alignSelf: "stretch"
     }
   }, g.label && /*#__PURE__*/React.createElement(Caption, {
@@ -5240,20 +5388,20 @@ function SideNav({
       borderBottom: "1px solid var(--ax-border-subtle)",
       display: "flex",
       flexDirection: "column",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       justifyContent: "center",
       alignItems: collapsed ? "center" : "flex-start",
       overflow: "hidden",
-      padding: collapsed ? "22px 16px" : "10px 28px",
+      padding: collapsed ? "1.375rem 1rem" : "0.625rem 1.75rem",
       transition: tr("padding")
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-tertiary)",
       whiteSpace: "nowrap",
       overflow: "hidden",
-      height: collapsed ? 0 : 20,
+      height: collapsed ? 0 : "1.25rem",
       opacity: collapsed ? 0 : 1,
       transition: tr("height", "opacity")
     }
@@ -5261,14 +5409,14 @@ function SideNav({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 8
+      gap: "var(--ax-space-2)"
     }
   }, /*#__PURE__*/React.createElement("img", {
     src: flag,
     alt: "",
     style: {
-      width: 22,
-      height: 22,
+      width: "1.375rem",
+      height: "1.375rem",
       borderRadius: "50%",
       objectFit: "cover",
       display: "block",
@@ -5276,19 +5424,19 @@ function SideNav({
     }
   }), /*#__PURE__*/React.createElement("span", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-tertiary)",
       whiteSpace: "nowrap",
       overflow: "hidden",
-      maxWidth: collapsed ? 0 : 140,
+      maxWidth: collapsed ? 0 : "8.75rem",
       opacity: collapsed ? 0 : 1,
       transition: tr("max-width", "opacity")
     }
   }, country))));
 }
 const toggleStyle = {
-  width: 16,
-  height: 16,
+  width: "1rem",
+  height: "1rem",
   padding: 0,
   border: "none",
   background: "transparent",
@@ -5310,54 +5458,54 @@ try { (() => {
  *
  * type: "underline" | "button-brand" | "button-gray" | "button-white"
  *       | "button-minimal" | "button-border"   ("pill" → button-border)
- * size: "sm" (36px row, 14/20 type) | "md" (44px row, 16/24 type)
+ * size: "sm" (2.25rem row, 14/20 type) | "md" (2.75rem row, 16/24 type)
  */
 
 const SIZE = {
   sm: {
-    h: 36,
-    font: 14,
-    line: "20px",
-    badgeFont: 12,
-    badgeLine: "18px",
-    badgePad: "2px 8px",
-    badgeH: 22,
-    underlineH: 32
+    h: "2.25rem",
+    font: "var(--ax-text-sm)",
+    line: "1.25rem",
+    badgeFont: "var(--ax-text-xs)",
+    badgeLine: "1.125rem",
+    badgePad: "0.125rem 0.5rem",
+    badgeH: "1.375rem",
+    underlineH: "2rem"
   },
   md: {
-    h: 44,
-    font: 16,
-    line: "24px",
-    badgeFont: 14,
-    badgeLine: "20px",
-    badgePad: "2px 10px",
-    badgeH: 24,
-    underlineH: 36
+    h: "2.75rem",
+    font: "var(--ax-text-md)",
+    line: "1.5rem",
+    badgeFont: "var(--ax-text-sm)",
+    badgeLine: "1.25rem",
+    badgePad: "0.125rem 0.625rem",
+    badgeH: "1.5rem",
+    underlineH: "2.25rem"
   }
 };
 
 /* Track (container) geometry per type — exact values from the kit. */
 const TRACK = {
   underline: {
-    gap: 12,
+    gap: "var(--ax-space-3)",
     borderBottom: "1px solid var(--ax-border-subtle)"
   },
   "button-brand": {
-    gap: 4
+    gap: "var(--ax-space-1)"
   },
   "button-gray": {
-    gap: 4
+    gap: "var(--ax-space-1)"
   },
   "button-white": {
-    gap: 4
+    gap: "var(--ax-space-1)"
   },
   "button-minimal": {
-    gap: 4
+    gap: "var(--ax-space-1)"
   },
   "button-border": {
-    gap: 4,
-    padding: 6,
-    borderRadius: 12,
+    gap: "var(--ax-space-1)",
+    padding: "var(--ax-space-1-5)",
+    borderRadius: "var(--ax-radius-xl)",
     background: "var(--ax-gray-50)",
     boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)"
   }
@@ -5375,7 +5523,7 @@ function Badge({
       justifyContent: "center",
       height: s.badgeH,
       padding: s.badgePad,
-      borderRadius: 9999,
+      borderRadius: "var(--ax-radius-full)",
       boxSizing: "border-box",
       background: brand ? "var(--ax-teal-50)" : "var(--ax-gray-50)",
       boxShadow: `inset 0 0 0 1px ${brand ? "var(--ax-teal-100)" : "var(--ax-border-subtle)"}`,
@@ -5396,8 +5544,8 @@ function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
   const base = {
     height: s.h,
-    padding: "8px 12px",
-    borderRadius: 6,
+    padding: "var(--ax-space-2) var(--ax-space-3)",
+    borderRadius: "var(--ax-radius-sm)",
     border: "none",
     background: "transparent",
     color: "var(--ax-text-tertiary)",
@@ -5407,7 +5555,7 @@ function buttonSkin(type, size, active, hover) {
     case "underline":
       return {
         height: s.underlineH,
-        padding: "0 4px 12px",
+        padding: "0 var(--ax-space-1) var(--ax-space-3)",
         borderRadius: 0,
         border: "none",
         background: "transparent",
@@ -5438,7 +5586,7 @@ function buttonSkin(type, size, active, hover) {
     case "button-minimal":
       return {
         ...base,
-        borderRadius: 8,
+        borderRadius: "var(--ax-radius-md)",
         background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
         boxShadow: active ? "inset 0 0 0 1px var(--ax-border-strong), 0px 1px 2px 0px rgba(10,13,18,0.05)" : "none",
         color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
@@ -5476,7 +5624,7 @@ function Tab({
     style: {
       display: "inline-flex",
       flexDirection: "row",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       alignItems: "center",
       justifyContent: "center",
       boxSizing: "border-box",
@@ -5612,15 +5760,15 @@ function Drawer({
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      gap: 12,
-      padding: "18px 22px",
+      gap: "var(--ax-space-3)",
+      padding: "1.125rem 1.375rem",
       borderBottom: "1px solid var(--ax-border-subtle)"
     }
   }, /*#__PURE__*/React.createElement("h2", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 18,
+      fontSize: "var(--ax-text-lg)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
@@ -5630,9 +5778,9 @@ function Drawer({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
+      color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: 4
+      padding: "var(--ax-space-1)"
     }
   }, /*#__PURE__*/React.createElement("svg", {
     width: "18",
@@ -5648,17 +5796,17 @@ function Drawer({
     style: {
       flex: 1,
       overflowY: "auto",
-      padding: "20px 22px",
+      padding: "var(--ax-space-5) 1.375rem",
       color: "var(--ax-text-secondary)",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       lineHeight: "var(--ax-lh-base)"
     }
   }, children), footer ? /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "flex-end",
-      gap: 10,
-      padding: "16px 22px",
+      gap: "0.625rem",
+      padding: "var(--ax-space-4) 1.375rem",
       borderTop: "1px solid var(--ax-border-subtle)",
       background: "var(--ax-gray-25)"
     }
@@ -5671,7 +5819,7 @@ Object.assign(__ds_scope, { Drawer });
 try { (() => {
 // Buttons.fig "Dropdown" (Type Button | Icon | Avatar × Open) + "_Dropdown list item" + "_Dropdown list header".
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px rgb(8,121,144)";
+const RING = "var(--ax-focus-ring)";
 const Chevron = ({
   up
 }) => /*#__PURE__*/React.createElement("svg", {
@@ -5724,19 +5872,19 @@ function ButtonTrigger({
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     style: {
-      height: 40,
+      height: "2.5rem",
       boxSizing: "border-box",
       display: "inline-flex",
       alignItems: "center",
-      gap: 4,
-      padding: "10px 14px",
-      borderRadius: 6,
+      gap: "var(--ax-space-1)",
+      padding: "0.625rem 0.875rem",
+      borderRadius: "var(--ax-radius-sm)",
       background: hover ? "rgb(242,242,242)" : "rgb(255,255,255)",
-      boxShadow: "inset 0 0 0 1px var(--ax-border-input, #8D949B), " + SH + (open ? ", " + RING : ""),
+      boxShadow: "inset 0 0 0 1px var(--ax-border-input), " + SH + (open ? ", " + RING : ""),
       fontFamily: "var(--ax-font-base)",
       fontWeight: 600,
-      fontSize: 14,
-      lineHeight: "20px",
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "1.25rem",
       color: "rgb(73,80,87)",
       cursor: "pointer",
       whiteSpace: "nowrap",
@@ -5745,17 +5893,17 @@ function ButtonTrigger({
   }, icon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 20,
-      height: 20,
+      width: "1.25rem",
+      height: "1.25rem",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 17,
+      fontSize: "1.0625rem",
       color: "rgb(173,181,189)"
     }
   }, icon) : null, /*#__PURE__*/React.createElement("span", {
     style: {
-      padding: "0 2px"
+      padding: "0 var(--ax-space-0-5)"
     }
   }, label), /*#__PURE__*/React.createElement("span", {
     style: {
@@ -5783,8 +5931,8 @@ function IconTrigger({
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      padding: 6,
-      borderRadius: 6,
+      padding: "var(--ax-space-1-5)",
+      borderRadius: "var(--ax-radius-sm)",
       background: open ? "rgb(255,255,255)" : hover ? "rgb(242,242,242)" : "transparent",
       boxShadow: open ? RING : "none",
       color: hover || open ? "rgb(73,80,87)" : "rgb(113,118,128)",
@@ -5804,8 +5952,8 @@ function AvatarTrigger({
     "aria-expanded": open,
     "aria-label": label || "Account menu",
     style: {
-      width: 40,
-      height: 40,
+      width: "2.5rem",
+      height: "2.5rem",
       borderRadius: "50%",
       overflow: "hidden",
       display: "inline-flex",
@@ -5817,7 +5965,7 @@ function AvatarTrigger({
       color: "rgb(113,118,128)",
       fontFamily: "var(--ax-font-base)",
       fontWeight: 600,
-      fontSize: 16
+      fontSize: "var(--ax-text-md)"
     }
   }, typeof avatar === "string" && /[./]/.test(avatar) ? /*#__PURE__*/React.createElement("img", {
     src: avatar,
@@ -5852,7 +6000,7 @@ function Item({
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
-      padding: "1px 6px"
+      padding: "0.0625rem var(--ax-space-1-5)"
     }
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
@@ -5869,9 +6017,9 @@ function Item({
       flexGrow: 1,
       display: "flex",
       alignItems: "center",
-      gap: 12,
-      padding: "8px 10px",
-      borderRadius: 6,
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-2) 0.625rem",
+      borderRadius: "var(--ax-radius-sm)",
       border: "none",
       appearance: "none",
       textAlign: "left",
@@ -5884,18 +6032,18 @@ function Item({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 8,
+      gap: "var(--ax-space-2)",
       flexGrow: 1,
       minWidth: 0
     }
   }, it.checkbox ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 16,
-      height: 16,
+      width: "1rem",
+      height: "1rem",
       flexShrink: 0,
       boxSizing: "border-box",
-      borderRadius: 4,
+      borderRadius: "var(--ax-radius-xs)",
       border: "1px solid " + (it.checked ? "rgb(13,82,87)" : "rgb(213,215,218)"),
       background: it.checked ? "rgb(13,82,87)" : "rgb(255,255,255)",
       display: "inline-flex",
@@ -5916,21 +6064,21 @@ function Item({
   })) : null) : it.icon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
-      width: 16,
-      height: 16,
+      width: "1rem",
+      height: "1rem",
       flexShrink: 0,
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 15,
+      fontSize: "0.9375rem",
       color: dis ? "rgb(164,167,174)" : it.danger ? color : "rgb(113,118,128)"
     }
   }, it.icon) : null, /*#__PURE__*/React.createElement("span", {
     style: {
       flexGrow: 1,
       fontWeight: 600,
-      fontSize: 14,
-      lineHeight: "20px",
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "1.25rem",
       color,
       whiteSpace: "nowrap",
       overflow: "hidden",
@@ -5939,12 +6087,12 @@ function Item({
   }, it.label)), it.shortcut ? /*#__PURE__*/React.createElement("span", {
     style: {
       flexShrink: 0,
-      borderRadius: 4,
+      borderRadius: "var(--ax-radius-xs)",
       boxShadow: "inset 0 0 0 1px rgb(233,234,235)",
-      padding: "1px 4px",
+      padding: "0.0625rem var(--ax-space-1)",
       fontWeight: 500,
-      fontSize: 12,
-      lineHeight: "18px",
+      fontSize: "var(--ax-text-xs)",
+      lineHeight: "1.125rem",
       color: "rgb(113,118,128)"
     }
   }, it.shortcut) : null));
@@ -6021,13 +6169,13 @@ function Dropdown({
     role: "menu",
     style: {
       position: "absolute",
-      top: "calc(100% + 8px)",
+      top: "calc(100% + 0.5rem)",
       [side]: 0,
       zIndex: "var(--ax-z-dropdown, 1000)",
       width,
       boxSizing: "border-box",
       overflow: "hidden",
-      borderRadius: 8,
+      borderRadius: "var(--ax-radius-md)",
       background: "rgb(255,255,255)",
       boxShadow: "0 0 0 1px rgba(0,0,0,0.08), 0px 12px 16px -4px rgba(10,13,18,0.08), 0px 4px 6px -2px rgba(10,13,18,0.03), 0px 2px 2px -1px rgba(10,13,18,0.04)",
       display: "flex",
@@ -6036,29 +6184,29 @@ function Dropdown({
     }
   }, headerContent ? /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: 12,
+      padding: "var(--ax-space-3)",
       borderBottom: "1px solid rgb(233,236,239)"
     }
   }, headerContent) : header ? /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: "12px 16px",
+      padding: "var(--ax-space-3) var(--ax-space-4)",
       borderBottom: "1px solid rgb(233,236,239)",
       fontWeight: 600,
-      fontSize: 14,
-      lineHeight: "20px",
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "1.25rem",
       color: "rgb(73,80,87)"
     }
   }, header) : null, /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       flexDirection: "column",
-      padding: "4px 0"
+      padding: "var(--ax-space-1) 0"
     }
   }, items.map((it, i) => {
     if (it.divider) return /*#__PURE__*/React.createElement("div", {
       key: i,
       style: {
-        padding: "4px 0"
+        padding: "var(--ax-space-1) 0"
       }
     }, /*#__PURE__*/React.createElement("div", {
       style: {
@@ -6069,10 +6217,10 @@ function Dropdown({
     if (it.header) return /*#__PURE__*/React.createElement("div", {
       key: i,
       style: {
-        padding: "8px 16px 4px",
+        padding: "var(--ax-space-2) var(--ax-space-4) var(--ax-space-1)",
         fontWeight: 600,
-        fontSize: 12,
-        lineHeight: "18px",
+        fontSize: "var(--ax-text-xs)",
+        lineHeight: "1.125rem",
         color: "rgb(113,118,128)"
       }
     }, it.header);
@@ -6115,7 +6263,7 @@ function Modal({
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      padding: "24px"
+      padding: "var(--ax-space-6)"
     }
   }, /*#__PURE__*/React.createElement("div", {
     role: "dialog",
@@ -6130,7 +6278,7 @@ function Modal({
       display: "flex",
       flexDirection: "column",
       background: "var(--ax-surface-card)",
-      borderRadius: "4px",
+      borderRadius: "var(--ax-radius-xs)",
       boxShadow: "var(--ax-shadow-2xl)",
       overflow: "hidden",
       fontFamily: "var(--ax-font-base)",
@@ -6141,14 +6289,15 @@ function Modal({
       display: "flex",
       alignItems: "flex-start",
       justifyContent: "space-between",
-      gap: "16px",
-      padding: "20px 24px 12px"
+      gap: "var(--ax-space-4)",
+      padding: "var(--ax-space-5) var(--ax-space-6) var(--ax-space-3)",
+      borderBottom: "1px solid var(--ax-border-subtle)"
     }
   }, /*#__PURE__*/React.createElement("h2", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-heading)",
-      fontSize: "18px",
+      fontSize: "var(--ax-text-lg)",
       fontWeight: "var(--ax-fw-semibold)",
       color: "var(--ax-text-primary)"
     }
@@ -6158,10 +6307,10 @@ function Modal({
     style: {
       border: "none",
       background: "transparent",
-      color: "var(--ax-icon-close, #848B92)",
+      color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: 4,
-      marginTop: -2
+      padding: "var(--ax-space-1)",
+      marginTop: "-0.125rem"
     }
   }, /*#__PURE__*/React.createElement("svg", {
     width: "18",
@@ -6175,18 +6324,20 @@ function Modal({
     strokeLinecap: "round"
   })))) : null, /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: title ? "0 24px 20px" : "24px",
+      padding: title ? "0 1.5rem 1.25rem" : "1.5rem",
       overflowY: "auto",
       color: "var(--ax-text-secondary)",
-      fontSize: "14px",
-      lineHeight: "var(--ax-lh-base)"
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "var(--ax-lh-base)",
+      paddingTop: title ? "1.25rem" : "1.5rem",
+      textAlign: "left"
     }
   }, children), footer ? /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "flex-end",
-      gap: "10px",
-      padding: "16px 24px",
+      gap: "0.625rem",
+      padding: "var(--ax-space-4) var(--ax-space-6)",
       borderTop: "1px solid var(--ax-border-subtle)",
       background: "var(--ax-gray-25)"
     }
@@ -6219,7 +6370,7 @@ function InfoCard({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 6,
+      width: "0.375rem",
       flexShrink: 0,
       background: "linear-gradient(180deg, var(--ax-aqua), var(--ax-sea-depths))"
     }
@@ -6233,21 +6384,21 @@ function InfoCard({
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      gap: 12,
-      padding: "16px 20px",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-4) var(--ax-space-5)",
       borderBottom: "1px solid var(--ax-border-subtle)"
     }
   }, /*#__PURE__*/React.createElement("h3", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 16,
+      fontSize: "var(--ax-text-md)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, title), action), /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: "16px 20px"
+      padding: "var(--ax-space-4) var(--ax-space-5)"
     }
   }, children)));
 }
@@ -6262,11 +6413,11 @@ function KVRow({
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: "grid",
-      gridTemplateColumns: "200px 1fr",
-      gap: 16,
-      padding: "7px 0",
+      gridTemplateColumns: "12.5rem 1fr",
+      gap: "var(--ax-space-4)",
+      padding: "0.4375rem 0",
       fontFamily: "var(--ax-font-base)",
-      fontSize: 14
+      fontSize: "var(--ax-text-sm)"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
@@ -6293,21 +6444,21 @@ function EditPill({
     style: {
       display: "inline-flex",
       alignItems: "center",
-      gap: 7,
-      padding: "6px 12px",
+      gap: "0.4375rem",
+      padding: "var(--ax-space-1-5) var(--ax-space-3)",
       border: "1px solid var(--ax-border)",
       borderRadius: "var(--ax-radius-full)",
       background: "var(--ax-surface-card)",
       color: "var(--ax-text-secondary)",
       fontFamily: "var(--ax-font-base)",
-      fontSize: 13,
+      fontSize: "0.8125rem",
       fontWeight: 600,
       cursor: "pointer"
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-pencil",
     style: {
-      fontSize: 13
+      fontSize: "0.8125rem"
     }
   }), children);
 }
@@ -6330,18 +6481,18 @@ function DocChip({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 10,
-      padding: "10px 14px",
+      gap: "0.625rem",
+      padding: "0.625rem 0.875rem",
       border: "1px solid var(--ax-border-subtle)",
       borderRadius: "var(--ax-radius-md)",
       background: "var(--ax-surface-card)",
-      minWidth: 200
+      minWidth: "12.5rem"
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-file-earmark-pdf-fill",
     style: {
       color: "var(--ax-danger-600)",
-      fontSize: 22
+      fontSize: "1.375rem"
     }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -6349,13 +6500,13 @@ function DocChip({
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, name), /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)"
     }
   }, "Uploaded ", ago)));
@@ -6368,8 +6519,8 @@ function Recipient({
     style: {
       display: "flex",
       alignItems: "flex-start",
-      gap: 12,
-      padding: "12px 0",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-3) 0",
       borderTop: "1px solid var(--ax-border-subtle)"
     }
   }, /*#__PURE__*/React.createElement(NS.Checkbox, null), /*#__PURE__*/React.createElement("div", {
@@ -6379,15 +6530,15 @@ function Recipient({
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 600,
       color: "var(--ax-text-primary)"
     }
   }, name), /*#__PURE__*/React.createElement("div", {
     style: {
-      fontSize: 13,
+      fontSize: "0.8125rem",
       color: "var(--ax-text-tertiary)",
-      marginTop: 2
+      marginTop: "var(--ax-space-0-5)"
     }
   }, meta)), /*#__PURE__*/React.createElement(NS.IconButton, {
     icon: /*#__PURE__*/React.createElement("i", {
@@ -6410,8 +6561,8 @@ function OrderDetail({
   }, "Electronic");
   return /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: "22px 28px 28px",
-      maxWidth: 1180
+      padding: "1.375rem 1.75rem 1.75rem",
+      maxWidth: "73.75rem"
     }
   }, /*#__PURE__*/React.createElement(NS.Breadcrumb, {
     items: [{
@@ -6427,14 +6578,14 @@ function OrderDetail({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 12,
-      margin: "12px 0 20px"
+      gap: "var(--ax-space-3)",
+      margin: "var(--ax-space-3) 0 var(--ax-space-5)"
     }
   }, /*#__PURE__*/React.createElement("h1", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 26,
+      fontSize: "1.625rem",
       fontWeight: 700,
       color: "var(--ax-text-primary)"
     }
@@ -6445,7 +6596,7 @@ function OrderDetail({
     style: {
       display: "grid",
       gridTemplateColumns: "1fr 1fr",
-      gap: 18
+      gap: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement(InfoCard, {
     title: "Document Information",
@@ -6481,13 +6632,13 @@ function OrderDetail({
     title: "Notes / Special Instructions",
     action: /*#__PURE__*/React.createElement(EditPill, null),
     style: {
-      marginTop: 18
+      marginTop: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement("p", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-base)",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-secondary)",
       lineHeight: 1.55
     }
@@ -6501,7 +6652,7 @@ function OrderDetail({
       })
     }, "Add Recipient"),
     style: {
-      marginTop: 18
+      marginTop: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -6526,12 +6677,12 @@ function OrderDetail({
   })), /*#__PURE__*/React.createElement(InfoCard, {
     title: "Attached Documents: 2",
     style: {
-      marginTop: 18
+      marginTop: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
-      gap: 14,
+      gap: "0.875rem",
       flexWrap: "wrap"
     }
   }, /*#__PURE__*/React.createElement(DocChip, {
@@ -6544,7 +6695,7 @@ function OrderDetail({
     style: {
       display: "flex",
       justifyContent: "space-between",
-      marginTop: 24
+      marginTop: "var(--ax-space-6)"
     }
   }, /*#__PURE__*/React.createElement(NS.Button, {
     variant: "secondary",
@@ -6630,31 +6781,31 @@ function Stat({
       flex: 1,
       display: "flex",
       alignItems: "center",
-      gap: 14,
+      gap: "0.875rem",
       background: "var(--ax-surface-card)",
       border: "1px solid var(--ax-border-subtle)",
       borderRadius: "var(--ax-radius-lg)",
-      padding: "16px 18px",
+      padding: "var(--ax-space-4) 1.125rem",
       boxShadow: "var(--ax-shadow-xs)"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 42,
-      height: 42,
+      width: "2.625rem",
+      height: "2.625rem",
       borderRadius: "var(--ax-radius-md)",
       background: tint,
       color: "#fff",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
-      fontSize: 18
+      fontSize: "var(--ax-text-lg)"
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: `bi bi-${icon}`
   })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 24,
+      fontSize: "var(--ax-h4)",
       fontWeight: 700,
       color: "var(--ax-text-primary)",
       lineHeight: 1.1
@@ -6662,7 +6813,7 @@ function Stat({
   }, value), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: "var(--ax-font-base)",
-      fontSize: 13,
+      fontSize: "0.8125rem",
       color: "var(--ax-text-tertiary)"
     }
   }, label)));
@@ -6675,7 +6826,7 @@ function OrderList({
   const cols = [{
     key: "id",
     header: "Order",
-    width: "96px",
+    width: "6rem",
     render: v => /*#__PURE__*/React.createElement("span", {
       style: {
         fontWeight: 600,
@@ -6691,7 +6842,7 @@ function OrderList({
       }
     }, v), /*#__PURE__*/React.createElement("div", {
       style: {
-        fontSize: 12,
+        fontSize: "var(--ax-text-xs)",
         color: "var(--ax-text-tertiary)"
       }
     }, r.type, " \xB7 ", r.country))
@@ -6702,7 +6853,7 @@ function OrderList({
       style: {
         display: "inline-flex",
         alignItems: "center",
-        gap: 8
+        gap: "var(--ax-space-2)"
       }
     }, /*#__PURE__*/React.createElement(NSL.Avatar, {
       name: v,
@@ -6722,35 +6873,35 @@ function OrderList({
     render: v => /*#__PURE__*/React.createElement("span", {
       style: {
         color: "var(--ax-text-tertiary)",
-        fontSize: 13
+        fontSize: "0.8125rem"
       }
     }, v)
   }];
   return /*#__PURE__*/React.createElement("div", {
     style: {
-      padding: "22px 28px 28px",
-      maxWidth: 1180
+      padding: "1.375rem 1.75rem 1.75rem",
+      maxWidth: "73.75rem"
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "flex-end",
       justifyContent: "space-between",
-      marginBottom: 18
+      marginBottom: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h1", {
     style: {
       margin: 0,
       fontFamily: "var(--ax-font-heading)",
-      fontSize: 26,
+      fontSize: "1.625rem",
       fontWeight: 700,
       color: "var(--ax-text-primary)"
     }
   }, "Order Management"), /*#__PURE__*/React.createElement("p", {
     style: {
-      margin: "4px 0 0",
+      margin: "var(--ax-space-1) 0 0",
       fontFamily: "var(--ax-font-base)",
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       color: "var(--ax-text-tertiary)"
     }
   }, "Review and process incoming apostille requests.")), /*#__PURE__*/React.createElement(NSL.Button, {
@@ -6760,8 +6911,8 @@ function OrderList({
   }, "Create New Order")), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
-      gap: 14,
-      marginBottom: 20
+      gap: "0.875rem",
+      marginBottom: "var(--ax-space-5)"
     }
   }, /*#__PURE__*/React.createElement(Stat, {
     label: "Awaiting review",
@@ -6788,8 +6939,8 @@ function OrderList({
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      marginBottom: 14,
-      gap: 16
+      marginBottom: "0.875rem",
+      gap: "var(--ax-space-4)"
     }
   }, /*#__PURE__*/React.createElement(NSL.Tabs, {
     value: tab,
@@ -6805,7 +6956,7 @@ function OrderList({
     }]
   }), /*#__PURE__*/React.createElement("div", {
     style: {
-      width: 280
+      width: "17.5rem"
     }
   }, /*#__PURE__*/React.createElement(NSL.Input, {
     leadingIcon: /*#__PURE__*/React.createElement("i", {
@@ -6822,7 +6973,7 @@ function OrderList({
     style: {
       display: "flex",
       justifyContent: "flex-end",
-      marginTop: 18
+      marginTop: "1.125rem"
     }
   }, /*#__PURE__*/React.createElement(NSL.Pagination, {
     page: page,
@@ -6843,7 +6994,7 @@ try { (() => {
 function PortalSidebar({
   active = "orders",
   onNavigate,
-  logoBase = "../../assets/logos"
+  logoBase
 }) {
   const {
     SideNav
@@ -6901,9 +7052,9 @@ function PortalSidebar({
     collapsed: collapsed,
     onToggleCollapse: () => setCollapsed(c => !c),
     onNavigate: item => onNavigate && onNavigate(item.id),
-    logo: `${logoBase}/ax-gov-color.svg`,
-    logoMark: `${logoBase}/ax-mark-color.svg`,
-    flag: "../../assets/flags/us.png",
+    logo: logoBase ? `${logoBase}/ax-gov-color.svg` : "/_blob/973dbbf2b2df5ce2385583d922f9c38c",
+    logoMark: logoBase ? `${logoBase}/ax-mark-color.svg` : "/_blob/13ff4899a0e9f7eb3f33406b857f78bb",
+    flag: "/_blob/69425285b648bcd86a3e56e00ce59456",
     height: "100%",
     style: {
       flexShrink: 0
@@ -6924,33 +7075,33 @@ function PortalTopBar({
 }) {
   return /*#__PURE__*/React.createElement("header", {
     style: {
-      height: 72,
+      height: "4.5rem",
       flexShrink: 0,
       background: "var(--ax-surface-card)",
       borderBottom: "1px solid var(--ax-border-subtle)",
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      padding: "0 28px",
+      padding: "0 1.75rem",
       fontFamily: "var(--ax-font-base)"
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 14
+      gap: "0.875rem"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 38,
-      height: 38,
+      width: "2.375rem",
+      height: "2.375rem",
       borderRadius: "50%",
       background: "radial-gradient(circle at 50% 40%, #c8a24a, #8a6d2a)",
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",
       color: "#fff",
-      fontSize: 9,
+      fontSize: "0.5625rem",
       fontWeight: 700,
       textAlign: "center",
       lineHeight: 1.05,
@@ -6960,7 +7111,7 @@ function PortalTopBar({
     style: {
       fontFamily: "var(--ax-font-condensed)",
       fontWeight: 600,
-      fontSize: 18,
+      fontSize: "var(--ax-text-lg)",
       letterSpacing: ".04em",
       textTransform: "uppercase",
       color: "var(--ax-text-primary)"
@@ -6969,12 +7120,12 @@ function PortalTopBar({
     style: {
       display: "flex",
       alignItems: "center",
-      gap: 10
+      gap: "0.625rem"
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
-      width: 34,
-      height: 34,
+      width: "2.125rem",
+      height: "2.125rem",
       borderRadius: "50%",
       background: "var(--ax-teal-50)",
       color: "var(--ax-sea-depths)",
@@ -6982,12 +7133,12 @@ function PortalTopBar({
       alignItems: "center",
       justifyContent: "center",
       fontWeight: 600,
-      fontSize: 13,
+      fontSize: "0.8125rem",
       border: "1px solid var(--ax-border-subtle)"
     }
   }, user.split(" ").map(w => w[0]).slice(0, 2).join("")), /*#__PURE__*/React.createElement("span", {
     style: {
-      fontSize: 14,
+      fontSize: "var(--ax-text-sm)",
       fontWeight: 500,
       color: "var(--ax-text-primary)"
     }

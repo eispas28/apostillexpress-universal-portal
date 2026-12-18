@@ -164,7 +164,7 @@
   --ax-text-placeholder: var(--ax-gray-600);
   --ax-text-brand:      var(--ax-sea-depths);
   --ax-text-on-brand:   var(--ax-white);
-  --ax-text-error:      var(--ax-danger-600);
+  --ax-text-error:      var(--ax-danger-700);
   --ax-text-success:    var(--ax-success-600);
   --ax-text-link:       var(--ax-sea-depths);
 
@@ -194,8 +194,8 @@
   --ax-fill-info:    var(--ax-info-50);
 
   /* Focus ring */
-  --ax-focus-ring: 0 0 0 4px rgba(0, 182, 189, 0.35);
+  --ax-focus-ring: 0 0 0 2px #FFFFFF, 0 0 0 4px #3D8BFD;
   /* Form-control focus (inputs, selects, textareas, checkbox, switch) */
-  --ax-focus-control: #6EA8FE;
-  --ax-focus-ring-control: 0 0 0 4px rgba(110, 168, 254, 0.35);
+  --ax-focus-control: var(--ax-blue-400);
+  --ax-focus-ring-control: 0 0 0 2px #FFFFFF, 0 0 0 4px #3D8BFD;
 }

@@ -242,3 +242,12 @@ img,svg,video,canvas{max-width:100%}
   .pv-tname{flex-wrap:wrap}
   .pv-file .pfn,.pv-file .pfs,.pv-tname,.pv-tname>span{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;min-width:0}
 }
+
+/* ==========================  FOCUS (design system v6)  ====================
+   Keyboard focus only. Hand-built fields, selects, checkboxes, radios,
+   switches, pagination, and icon / utility / close buttons get the control
+   ring (2px white gap + 2px #3D8BFD); hand-built link buttons get the
+   button ring (2px white gap + 2px #087990). :where() keeps these at the
+   lowest specificity so any page or component rule still wins.            */
+:where(button:not(.ax-btn),[role="button"],[role="radio"],[role="checkbox"],[role="switch"],[role="tab"],input[type="checkbox"],input[type="radio"],select,.pgbtn,.x,.ax-modal-x,.modal-x,.ax-toast-x,.toast-x,.co-notice-x,.cpb-x):focus-visible{outline:none;box-shadow:var(--ax-focus-ring-control)}
+:where(.linkbtn,.btn-link):focus-visible{outline:none;box-shadow:0 0 0 2px #FFFFFF,0 0 0 4px #087990;border-radius:var(--ax-radius-xs)}
