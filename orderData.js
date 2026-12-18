@@ -378,11 +378,11 @@
       case "Reissued":
         return { kind: "success", icon: "bi-check-circle-fill", title: "Your e-Apostille is ready", adobeNotice: true, showDownload: true, deletion: true };
       case "Rejected":
-        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Your request was rejected", body: "Your request cannot be processed for the following reason(s):", reasonBlock: { reasonLabel: "Rejection reason:", reason: child.rejectionReason || "Improper Notarization/Certification", nextLabel: "Next steps:", next: "Please address the issue noted above and submit a new order at your earliest convenience.", refundLabel: "Refund:", refund: "A refund has already been processed." } };
+        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Your request was rejected", body: "Your request cannot be processed for the following reason(s):", reasonBlock: { reasonLabel: "Rejection reason:", reason: child.rejectionReason || "Improper Notarization/Certification", nextLabel: "Next steps:", next: "Please address the issue noted above and submit a new order at your earliest convenience.", refundLabel: "Refund:", refund: child.refundNote || "A refund has already been processed." } };
       case "Cancelled":
         return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order Canceled", lines: [["Reason:", child.cancelReason || "Customer requested cancellation."], ["Refund:", child.refundNote || (child.unpaid ? "No refund applies — this incomplete order was canceled before payment." : "A refund has already been processed.")]] };
       case "Revoked & Cancelled":
-        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order #" + child.number + " Revoked & Cancelled", body: "Your Apostille Certificate has been revoked and cancelled.", lines: [["Reason:", child.revokeReason || "Illegible"]] };
+        return { kind: "danger", icon: "bi-exclamation-circle-fill", title: "Order #" + child.number + " Revoked & Cancelled", body: "Your Apostille Certificate has been revoked and cancelled.", lines: [["Reason:", child.revokeReason || "Illegible"], ["Refund:", child.refundNote || "A refund has already been processed."]] };
       default:
         return null;
     }
