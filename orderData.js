@@ -160,6 +160,15 @@
         child("711-450-120-01", "paper-to-digital", "Incomplete", { placedOn: "04/24/2026", ref: "RO711" }),
         child("711-450-120-02", "paper-to-paper", "Incomplete", { placedOn: "04/24/2026", ref: "RO711" })
       ], { orderOption: "walkin", payment: { method: "walkin", brand: "", last4: "" } }),
+      // Issued: every child issued, ready to download (digital e-Apostilles)
+      parent("712-120-340", "05/04/2026", [
+        child("712-120-340-01", "digital-upload", "Issued", { placedOn: "05/04/2026", ref: "RO712" }),
+        child("712-120-340-02", "digital-upload", "Issued", { placedOn: "05/04/2026", ref: "RO712", serviceType: "Express" }),
+        child("712-120-340-03", "paper-to-digital", "Issued", { placedOn: "05/04/2026", ref: "RO712" })
+      ]),
+      parent("713-230-450", "04/30/2026", [
+        child("713-230-450-01", "digital-upload", "Issued", { placedOn: "04/30/2026", ref: "RO713" })
+      ]),
       // 1 — New: all children New
       parent("701-100-200", "04/02/2026", [
         child("701-100-200-01", "digital-upload", "New", { placedOn: "04/02/2026", ref: "RO701" }),
@@ -371,8 +380,10 @@
       case "In Process":
         return { kind: "warn", icon: "bi-info-circle-fill", body: "This order is currently under review by the Issuing Authority and cannot be modified at this time.", emphasis: "Issuing Authority" };
       case "Pending Print":
+        if (!isPaper) return { kind: "success", icon: "bi-check-circle-fill", title: "Your e-Apostille is ready", adobeNotice: true, showDownload: true, deletion: true };
         return { kind: "warn", icon: "bi-printer", title: "Your request has been issued.", body: "Your document will be printed and dispatched." };
       case "Printed":
+        if (!isPaper) return { kind: "success", icon: "bi-check-circle-fill", title: "Your e-Apostille is ready", adobeNotice: true, showDownload: true, deletion: true };
         return { kind: "success", icon: "bi-check-circle-fill", title: "Your request has been issued.", body: "Your order will be fulfilled using your selected delivery method." };
       case "Issued":
       case "Reissued":

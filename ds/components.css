@@ -42,9 +42,9 @@
 /* ---- Interactive rows / list items ------------------------------ */
 .ax-row--hover:hover { background: var(--ax-gray-50); }
 .ax-tab:hover:not(.ax-tab--active) { color: var(--ax-text-primary); }
-.ax-page-item:hover:not(:disabled):not(.ax-page-num--active):not(.ax-page-item--ellipsis) { background: var(--ax-gray-100) !important; }
-.ax-page-group > :first-child { border-radius: var(--ax-radius-sm) 0 0 var(--ax-radius-sm); }
-.ax-page-group > :last-child { border-radius: 0 var(--ax-radius-sm) var(--ax-radius-sm) 0; }
+.ax-page-item:hover:not(:disabled):not(.ax-page-num--active):not(.ax-page-item--ellipsis) { background: #F8F9FA !important; color: #212529 !important; }
+.ax-page-group > :first-child { border-radius: var(--ax-radius-md) 0 0 var(--ax-radius-md); }
+.ax-page-group > :last-child { border-radius: 0 var(--ax-radius-md) var(--ax-radius-md) 0; }
 .ax-page-item:focus-visible, .ax-page-size:focus-visible { position: relative; z-index: 1; outline: none; box-shadow: var(--ax-focus-ring-control); }
 .ax-dropdown-item:hover { background: var(--ax-gray-50); }
 

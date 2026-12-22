@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"TableLead","sourcePath":"components/data-display/Table.jsx"},{"name":"TableTrend","sourcePath":"components/data-display/Table.jsx"},{"name":"TableActions","sourcePath":"components/data-display/Table.jsx"},{"name":"TableSelectionBar","sourcePath":"components/data-display/Table.jsx"},{"name":"TablePagination","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"NumberStepper","sourcePath":"components/forms/NumberStepper.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -399,7 +399,7 @@ function Button({
   const s = SIZES[size] || SIZES.md;
   const isLink = variant === "link" || variant === "link-gray";
   const pal = resolve(variant, destructive);
-  const st = state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : focus ? "focused" : "default");
+  const st = focus && !disabled ? "focused" : state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : "default");
   const look = st === "disabled" ? pal.disabled : st === "loading" ? pal.loading || pal.default : st === "hover" ? pal.hover : st === "focused" ? pal.focus || pal.default : pal.default;
   const focused = st === "focused";
   const shadow = [look.sh !== "none" ? look.sh : null, focused ? ring(pal.ring) : null].filter(Boolean).join(", ") || "none";
@@ -483,25 +483,58 @@ Object.assign(__ds_scope, { ButtonSpinner, Button });
 // components/buttons/ButtonGroup.jsx
 try { (() => {
 /**
- * ButtonGroup — Buttons.fig "_Button group base" (Current × Icon False|Leading|Only|Dot × State).
- * Segments: min-height 40, 1px rgb(213,215,218) dividers, Roboto 14/20 semibold, gap 6 (dot: 8),
- * padding 8/16 (leading icon 8/16/8/14, icon-only 8/12). Current & hover: bg #FAFAFA, text #252B37.
- * Shell: radius 8, hairline outline, shadow-xs.
+ * ButtonGroup — connected buttons (Buttons.fig "_Button group base"). Two modes:
+ *  - Actions (no `value`): each button does something once (Edit / Duplicate / Delete), like Primer's ButtonGroup.
+ *  - Select (pass `value` + `onChange`): one option stays active, e.g. order-status filters above a table.
+ *    The active item has a light grey fill (--ax-gray-200 #E9ECEF), #212529 text (13.0:1) and bold (700) text,
+ *    so it is not shown by colour alone (WCAG 1.4.1). role="radiogroup" / role="radio" + aria-checked,
+ *    one Tab stop, arrow keys move and select.
+ * Segments: min-height 40 (sm 36, lg 44), Roboto 14/20 semibold, gap 6 (dot: 8), padding 8/16
+ * (leading icon 8/16/8/14, icon-only 8/12). Hover: bg #FAFAFA, text #252B37.
+ * Shell: radius 8, 1px #D5D7DA border and dividers (Figma), shadow-xs. The border is decorative (each
+ * button has a text label or aria-label), so it is exempt from 3:1.
+ * role="toolbar" (pass `label`) makes it one Tab stop with ArrowLeft/ArrowRight/Home/End between buttons.
  */
-function ButtonGroup({
+function ButtonGroup(props) {
+  if (props.value !== undefined) return /*#__PURE__*/React.createElement(SelectGroup, props);
+  return /*#__PURE__*/React.createElement(ActionGroup, props);
+}
+function ActionGroup({
   items = [],
-  value,
   onChange,
   size = "md",
+  toolbar = false,
+  label,
   className = "",
   style = {}
 }) {
   const h = size === "sm" ? 36 : size === "lg" ? 44 : 40;
   const fs = size === "lg" ? 16 : 14;
   const lh = size === "lg" ? "1.5rem" : "1.25rem";
+  const [cur, setCur] = React.useState(0);
+  const firstEnabled = items.findIndex(it => !it.disabled);
+  const stop = items[cur] && !items[cur].disabled ? cur : firstEnabled;
+  const onKeyDown = e => {
+    if (!toolbar) return;
+    const btns = [...e.currentTarget.querySelectorAll("button:not(:disabled)")];
+    const i = btns.indexOf(document.activeElement);
+    const to = {
+      ArrowRight: i + 1,
+      ArrowLeft: i - 1,
+      Home: 0,
+      End: btns.length - 1
+    }[e.key];
+    if (to == null || i < 0) return;
+    e.preventDefault();
+    const next = btns[(to + btns.length) % btns.length];
+    next.focus();
+    setCur(Number(next.dataset.index));
+  };
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-btn-group ${className}`,
-    role: "group",
+    role: toolbar ? "toolbar" : "group",
+    "aria-label": label,
+    onKeyDown: onKeyDown,
     style: {
       display: "inline-flex",
       flexDirection: "row",
@@ -509,30 +542,83 @@ function ButtonGroup({
       borderRadius: "var(--ax-radius-md)",
       overflow: "hidden",
       isolation: "isolate",
-      boxShadow: "inset 0 0 0 1px rgb(213,215,218), 0px 1px 2px 0px rgba(10,13,18,0.05)",
+      border: "1px solid #D5D7DA",
+      boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
       ...style
     }
   }, items.map((item, i) => {
     const v = item.value ?? item.label;
     return /*#__PURE__*/React.createElement(Segment, {
       key: v ?? i,
+      index: i,
       item: item,
-      active: v === value,
       first: i === 0,
       h: h,
       fs: fs,
       lh: lh,
-      onSelect: () => !item.disabled && onChange && onChange(v)
+      lg: size === "lg",
+      tabIndex: toolbar ? i === stop ? 0 : -1 : undefined,
+      onFocusIndex: () => setCur(i),
+      onSelect: e => {
+        if (item.disabled) return;
+        item.onClick && item.onClick(e);
+        onChange && onChange(v);
+      }
     });
   }));
 }
+
+// Count badge — same look as the Tabs badge (Figma): #FAFAFA fill, #E9EAEB ring, #414651 text (9.9:1).
+function CountBadge({
+  value,
+  label,
+  lg
+}) {
+  return /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      flexShrink: 0,
+      height: lg ? "1.5rem" : "1.375rem",
+      padding: lg ? "0.125rem 0.625rem" : "0.125rem 0.5rem",
+      boxSizing: "border-box",
+      borderRadius: "var(--ax-radius-full)",
+      background: "#FAFAFA",
+      boxShadow: "inset 0 0 0 1px #E9EAEB",
+      color: "#414651",
+      fontFamily: "var(--ax-font-base)",
+      fontSize: lg ? "var(--ax-text-sm)" : "var(--ax-text-xs)",
+      lineHeight: lg ? "1.25rem" : "1.125rem",
+      fontWeight: "var(--ax-fw-medium)",
+      whiteSpace: "nowrap"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": label ? "true" : undefined
+  }, value), label ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: "absolute",
+      width: 1,
+      height: 1,
+      padding: 0,
+      margin: -1,
+      overflow: "hidden",
+      clip: "rect(0,0,0,0)",
+      whiteSpace: "nowrap",
+      border: 0
+    }
+  }, label) : null);
+}
 function Segment({
   item,
-  active,
+  index,
   first,
   h,
   fs,
   lh,
+  lg,
+  tabIndex,
+  onFocusIndex,
   onSelect
 }) {
   const [hover, setHover] = React.useState(false);
@@ -540,16 +626,18 @@ function Segment({
   const iconOnly = item.iconOnly || item.icon && !item.label;
   const dot = !!item.dot;
   const dis = !!item.disabled;
-  const lit = !dis && (active || hover);
+  const lit = !dis && hover;
   const pad = iconOnly ? "0.5rem 0.75rem" : item.icon ? "0.5rem 1rem 0.5rem 0.875rem" : "0.5rem 1rem";
   return /*#__PURE__*/React.createElement("button", {
     type: "button",
-    "aria-pressed": active,
     disabled: dis,
-    className: `ax-btn-group-item ${active ? "ax-btn-group-item--active" : ""}`,
+    tabIndex: tabIndex,
+    "data-index": index,
+    className: "ax-btn-group-item",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onFocus: e => {
+      onFocusIndex && onFocusIndex();
       let v = true;
       try {
         v = e.target.matches(":focus-visible");
@@ -559,7 +647,7 @@ function Segment({
     onBlur: () => setFocus(false),
     onClick: onSelect,
     title: iconOnly && item.label ? item.label : undefined,
-    "aria-label": iconOnly ? item.label : undefined,
+    "aria-label": iconOnly ? item.badge != null ? `${item.label}, ${item.badgeLabel || item.badge}` : item.label : undefined,
     style: {
       display: "inline-flex",
       flexDirection: "row",
@@ -569,10 +657,10 @@ function Segment({
       boxSizing: "border-box",
       minHeight: h,
       padding: pad,
-      background: active || hover && !dis ? "rgb(250,250,250)" : "rgb(255,255,255)",
+      background: hover && !dis ? "rgb(250,250,250)" : "rgb(255,255,255)",
       color: dis ? "rgb(113,118,128)" : lit ? "rgb(37,43,55)" : "rgb(65,70,81)",
       border: "none",
-      borderLeft: first ? "none" : "1px solid rgb(213,215,218)",
+      borderLeft: first ? "none" : "1px solid #D5D7DA",
       fontFamily: "var(--ax-font-base)",
       fontSize: fs,
       lineHeight: lh,
@@ -582,8 +670,9 @@ function Segment({
       appearance: "none",
       outline: "none",
       position: "relative",
-      zIndex: focus ? 2 : active ? 1 : 0,
-      boxShadow: focus ? "var(--ax-focus-ring)" : "none",
+      zIndex: focus ? 2 : 0,
+      // Inset ring: the shell clips with overflow hidden, so an outside ring would be cut off.
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
       transition: "background .12s ease, color .12s ease"
     }
   }, dot ? /*#__PURE__*/React.createElement("span", {
@@ -615,7 +704,172 @@ function Segment({
       fontSize: "var(--ax-text-lg)",
       lineHeight: 1
     }
-  }, item.icon) : null, iconOnly ? null : item.label);
+  }, item.icon) : null, iconOnly ? null : item.label, item.badge != null ? /*#__PURE__*/React.createElement(CountBadge, {
+    value: item.badge,
+    label: item.badgeLabel,
+    lg: lg
+  }) : null);
+}
+
+/* ---- Select mode (value) ---- */
+const SR = {
+  position: "absolute",
+  width: 1,
+  height: 1,
+  padding: 0,
+  margin: -1,
+  overflow: "hidden",
+  clip: "rect(0,0,0,0)",
+  whiteSpace: "nowrap",
+  border: 0
+};
+function SelectGroup({
+  items = [],
+  value,
+  onChange,
+  label,
+  size = "md",
+  fullWidth = false,
+  className = "",
+  style = {}
+}) {
+  const h = size === "sm" ? 36 : size === "lg" ? 44 : 40;
+  const fs = size === "lg" ? 16 : 14;
+  const lh = size === "lg" ? "1.5rem" : "1.25rem";
+  const lg = size === "lg";
+  const keyOf = it => it.value ?? it.label;
+  const enabled = items.filter(it => !it.disabled);
+  const activeKey = items.some(it => keyOf(it) === value && !it.disabled) ? value : enabled[0] ? keyOf(enabled[0]) : undefined;
+  const refs = React.useRef([]);
+  const onKeyDown = (e, i) => {
+    const order = items.map((it, k) => k).filter(k => !items[k].disabled);
+    const pos = order.indexOf(i);
+    let to = null;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown") to = order[(pos + 1) % order.length];else if (e.key === "ArrowLeft" || e.key === "ArrowUp") to = order[(pos - 1 + order.length) % order.length];else if (e.key === "Home") to = order[0];else if (e.key === "End") to = order[order.length - 1];else if (e.key === " " || e.key === "Enter") {
+      e.preventDefault();
+      onChange && onChange(keyOf(items[i]));
+      return;
+    }
+    if (to == null) return;
+    e.preventDefault();
+    refs.current[to] && refs.current[to].focus();
+    onChange && onChange(keyOf(items[to]));
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    role: "radiogroup",
+    "aria-label": label,
+    className: `ax-btn-group ax-btn-group--select ${className}`,
+    style: {
+      display: fullWidth ? "flex" : "inline-flex",
+      width: fullWidth ? "100%" : undefined,
+      alignSelf: fullWidth ? undefined : "flex-start",
+      alignItems: "stretch",
+      borderRadius: "var(--ax-radius-md)",
+      overflow: "hidden",
+      isolation: "isolate",
+      border: "1px solid #D5D7DA",
+      boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
+      background: "#FFFFFF",
+      ...style
+    }
+  }, items.map((it, i) => /*#__PURE__*/React.createElement(SelectSegment, {
+    key: keyOf(it) ?? i,
+    item: it,
+    first: i === 0,
+    active: keyOf(it) === activeKey,
+    h: h,
+    fs: fs,
+    lh: lh,
+    lg: lg,
+    fullWidth: fullWidth,
+    btnRef: el => refs.current[i] = el,
+    onKeyDown: e => onKeyDown(e, i),
+    onSelect: () => !it.disabled && onChange && onChange(keyOf(it))
+  })));
+}
+function SelectSegment({
+  item,
+  first,
+  active,
+  h,
+  fs,
+  lh,
+  lg,
+  fullWidth,
+  btnRef,
+  onKeyDown,
+  onSelect
+}) {
+  const [hover, setHover] = React.useState(false);
+  const [focus, setFocus] = React.useState(false);
+  const dis = !!item.disabled;
+  const iconOnly = item.iconOnly || item.icon && !item.label;
+  const color = dis ? "rgb(113,118,128)" : active || hover ? "#212529" : "#414651";
+  const name = iconOnly ? item.badge != null ? `${item.label}, ${item.badgeLabel || item.badge}` : item.label : undefined;
+  return /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    role: "radio",
+    "aria-checked": active,
+    "aria-label": name,
+    title: iconOnly ? item.label : undefined,
+    ref: btnRef,
+    disabled: dis,
+    tabIndex: active ? 0 : -1,
+    className: `ax-btn-group-item ${active ? "ax-btn-group-item--active" : ""}`,
+    onMouseEnter: () => setHover(true),
+    onMouseLeave: () => setHover(false),
+    onFocus: e => {
+      let v = true;
+      try {
+        v = e.target.matches(":focus-visible");
+      } catch (_) {}
+      setFocus(v);
+    },
+    onBlur: () => setFocus(false),
+    onKeyDown: onKeyDown,
+    onClick: onSelect,
+    style: {
+      position: "relative",
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: "var(--ax-space-1-5)",
+      boxSizing: "border-box",
+      minHeight: h,
+      padding: iconOnly ? "0.5rem 0.75rem" : "0.5rem 1rem",
+      flex: fullWidth ? "1 1 0" : "0 0 auto",
+      background: active ? "var(--ax-gray-200)" : hover && !dis ? "#F8F9FA" : "#FFFFFF",
+      color,
+      border: "none",
+      borderLeft: first ? "none" : "1px solid #D5D7DA",
+      fontFamily: "var(--ax-font-base)",
+      fontSize: fs,
+      lineHeight: lh,
+      fontWeight: active ? 700 : 600,
+      whiteSpace: "nowrap",
+      cursor: dis ? "not-allowed" : "pointer",
+      appearance: "none",
+      outline: "none",
+      zIndex: focus ? 2 : 0,
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
+      transition: "background .12s ease, color .12s ease"
+    }
+  }, item.icon ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex",
+      width: "1.25rem",
+      height: "1.25rem",
+      alignItems: "center",
+      justifyContent: "center",
+      fontSize: "var(--ax-text-lg)",
+      lineHeight: 1
+    }
+  }, item.icon) : null, iconOnly ? null : /*#__PURE__*/React.createElement("span", null, item.label), item.badge != null ? /*#__PURE__*/React.createElement(CountBadge, {
+    value: item.badge,
+    label: item.badgeLabel,
+    lg: lg
+  }) : null);
 }
 Object.assign(__ds_scope, { ButtonGroup });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/buttons/ButtonGroup.jsx", error: String((e && e.message) || e) }); }
@@ -644,7 +898,7 @@ function CloseButton({
 }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (hover ? "hover" : focus ? "focused" : "default");
+  const st = focus ? "focused" : state || (hover ? "hover" : "default");
   const [box, ico] = DIM[size] || DIM.sm;
   const bg = st === "default" ? "transparent" : darkBackground ? "rgba(255,255,255,0.2)" : st === "hover" ? "rgb(250,250,250)" : "rgb(255,255,255)";
   const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close)" : "rgb(113,118,128)";
@@ -797,7 +1051,8 @@ const rem = n => `${n / 16}rem`;
 // Buttons.fig "Buttons/Button utility" — Size xs (1rem icon) | sm (1.25rem icon), Hierarchy secondary | tertiary,
 // State default | hover | focused | disabled. Padding 6, radius 6.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "var(--ax-focus-ring)";
+const RING = "0 0 0 2px #ffffff, 0 0 0 4px var(--ax-cyan-700)"; // same focus ring as Button (Buttons.fig)
+
 function look(h, st) {
   if (h === "secondary") {
     if (st === "disabled") return {
@@ -857,7 +1112,7 @@ function UtilityButton({
 }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (disabled ? "disabled" : hover ? "hover" : focus ? "focused" : "default");
+  const st = focus && !disabled ? "focused" : state || (disabled ? "disabled" : hover ? "hover" : "default");
   const L = look(hierarchy, st);
   const ico = size === "xs" ? 16 : 20;
   return /*#__PURE__*/React.createElement("button", _extends({
@@ -1431,28 +1686,47 @@ function Carousel({
   }, s))), n > 1 ? navBtn("prev") : null, n > 1 ? navBtn("next") : null, n > 1 ? /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
-      bottom: "0.875rem",
+      bottom: "0.375rem",
       left: 0,
       right: 0,
       display: "flex",
       justifyContent: "center",
-      gap: "0.4375rem",
+      gap: 0,
       zIndex: 2
     }
-  }, slides.map((_, idx) => /*#__PURE__*/React.createElement("button", {
+  }, slides.map((_, idx) =>
+  /*#__PURE__*/
+  /* 24×24 hit area (WCAG 2.5.8) around the same 8px dot */
+  React.createElement("button", {
     key: idx,
+    type: "button",
+    className: "ax-carousel-dot",
     onClick: () => setI(idx),
     "aria-label": `Go to slide ${idx + 1}`,
+    "aria-current": idx === i ? "true" : undefined,
     style: {
+      minWidth: "1.5rem",
+      height: "1.5rem",
+      padding: "0 0.21875rem",
+      border: "none",
+      background: "transparent",
+      cursor: "pointer",
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      borderRadius: "var(--ax-radius-full)"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "block",
       width: idx === i ? "1.375rem" : "0.5rem",
       height: "0.5rem",
       borderRadius: "var(--ax-radius-full)",
-      border: "none",
-      cursor: "pointer",
       background: idx === i ? "var(--ax-sea-depths)" : dark ? "rgba(255,255,255,.6)" : "var(--ax-gray-300)",
       transition: "width .25s ease, background .25s ease"
     }
-  }))) : null);
+  })))) : null);
 }
 Object.assign(__ds_scope, { Carousel });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/data-display/Carousel.jsx", error: String((e && e.message) || e) }); }
@@ -1522,6 +1796,7 @@ Object.assign(__ds_scope, { EmptyState });
 
 // components/data-display/ListGroup.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * ListGroup — bordered vertical list of rows. Compose with ListItem.
  */
@@ -1559,8 +1834,19 @@ function ListItem({
   className = "",
   style = {}
 }) {
-  return /*#__PURE__*/React.createElement("div", {
-    onClick: onClick,
+  return /*#__PURE__*/React.createElement("div", _extends({
+    onClick: onClick
+  }, onClick ? {
+    role: "button",
+    "aria-current": active || undefined,
+    tabIndex: 0,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onClick(e);
+      }
+    }
+  } : {}, {
     className: `ax-list-item ${onClick ? "ax-row--hover" : ""} ${className}`,
     style: {
       display: "flex",
@@ -1572,7 +1858,7 @@ function ListItem({
       cursor: onClick ? "pointer" : "default",
       ...style
     }
-  }, leading ? /*#__PURE__*/React.createElement("span", {
+  }), leading ? /*#__PURE__*/React.createElement("span", {
     style: {
       display: "inline-flex",
       flexShrink: 0
@@ -1654,71 +1940,720 @@ Object.assign(__ds_scope, { Skeleton });
 
 // components/data-display/Table.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
- * Table — lightweight data table. Pass `columns` ([{key,header,width,align,render}])
- * and `rows` (array of objects). Header is gray-50; rows hover. For order lists.
+ * Table — data table from the Figma "Table" set (Design System 2.0, node 3945:49663):
+ * card header, filter bar, sortable header cells, lead cells, selection, alternating fills,
+ * loading / error / empty states, selection bar and pagination footer.
+ *
+ * Backward compatible: <Table columns rows rowKey onRowClick /> works as before.
+ *
+ * Colors from Figma: header #F8F9FA, row lines #E9ECEF, header text #495057 (12/18 semibold),
+ * cell text #212529 (14/20), supporting text #6C757D, alternating fill #FDFDFD, selected row #F8F9FA.
+ * Accessibility changes: unavailable rows use #6C757D (Figma #ADB5BD is 2.07:1), the help icon is
+ * #6C757D, checkbox borders use --ax-border-input (3:1).
  */
+
+function dsPart(name) {
+  const ns = typeof window !== "undefined" ? window.ApostilleXpressDesignSystem_141fbe : null;
+  return ns && ns[name];
+}
+const C = {
+  head: "#F8F9FA",
+  line: "#E9ECEF",
+  headText: "#495057",
+  text: "#212529",
+  sub: "#6C757D",
+  alt: "#FDFDFD",
+  selected: "#F8F9FA",
+  cardLine: "#E9EAEB"
+};
+const Icon = {
+  up: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 9.5v-7M6 2.5 2.5 6M6 2.5 9.5 6",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  down: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 2.5v7M6 9.5 9.5 6M6 9.5 2.5 6",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  selector: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M3.5 7.5 6 10l2.5-2.5M3.5 4.5 6 2l2.5 2.5",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  help: /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "8",
+    cy: "8",
+    r: "6.67",
+    stroke: "currentColor",
+    strokeWidth: "1.33"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M6.06 6a2 2 0 0 1 3.88.67c0 1.33-2 2-2 2M8 11.33h.01",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  alert: /*#__PURE__*/React.createElement("svg", {
+    width: "24",
+    height: "24",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M12 8v4m0 4h.01M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2s10 4.477 10 10Z",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  retry: /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  dots: /*#__PURE__*/React.createElement("svg", {
+    width: "20",
+    height: "20",
+    viewBox: "0 0 20 20",
+    fill: "currentColor",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "4.5",
+    r: "1.5"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "1.5"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "15.5",
+    r: "1.5"
+  }))
+};
+
+/* ---- Cell helpers -------------------------------------------------------- */
+
+/** TableLead — the primary column: optional avatar / icon / media, title and supporting text. */
+function TableLead({
+  avatar,
+  icon,
+  media,
+  title,
+  subtitle,
+  className = "",
+  style = {}
+}) {
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-lead ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-3)",
+      minWidth: 0,
+      ...style
+    }
+  }, avatar || media || (icon ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex",
+      color: C.sub
+    }
+  }, icon) : null), /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "flex",
+      flexDirection: "column",
+      minWidth: 0
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontWeight: 600,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: "inherit"
+    }
+  }, title), subtitle ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontWeight: 400,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: C.sub
+    }
+  }, subtitle) : null));
+}
+
+/** TableTrend — positive / negative change with an arrow; the direction is also in the text. */
+function TableTrend({
+  value,
+  direction = "up",
+  label,
+  className = "",
+  style = {}
+}) {
+  const up = direction === "up";
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-trend ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: 4,
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 500,
+      color: up ? "var(--ax-success-700)" : "var(--ax-danger-700)",
+      ...style
+    }
+  }, up ? Icon.up : Icon.down, /*#__PURE__*/React.createElement("span", null, value), /*#__PURE__*/React.createElement("span", {
+    className: "ax-table-sr"
+  }, up ? "increase" : "decrease"), label ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      color: C.sub,
+      fontWeight: 400
+    }
+  }, label) : null);
+}
+
+/** TableActions — row action icon buttons. Each action needs a `label` (it becomes the button name). */
+function TableActions({
+  actions = [],
+  className = "",
+  style = {}
+}) {
+  const UtilityButton = dsPart("UtilityButton");
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-actions ${className}`,
+    style: {
+      display: "inline-flex",
+      gap: 2,
+      ...style
+    }
+  }, actions.map((a, i) => UtilityButton ? /*#__PURE__*/React.createElement(UtilityButton, {
+    key: i,
+    hierarchy: "tertiary",
+    size: "sm",
+    icon: a.icon,
+    label: a.label,
+    onClick: a.onClick,
+    disabled: a.disabled
+  }) : /*#__PURE__*/React.createElement("button", {
+    key: i,
+    type: "button",
+    "aria-label": a.label,
+    onClick: a.onClick,
+    disabled: a.disabled
+  }, a.icon)));
+}
+
+/** TableSelectionBar — footer shown while rows are selected (count, quick links, actions). */
+function TableSelectionBar({
+  count = 0,
+  label = "selected",
+  links = [],
+  actions,
+  className = "",
+  style = {}
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    role: "region",
+    "aria-label": "Selection",
+    className: `ax-table-selection ${className}`,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-4)",
+      flexWrap: "wrap",
+      padding: "var(--ax-space-3) var(--ax-space-6)",
+      borderTop: `1px solid ${C.line}`,
+      background: "var(--ax-white)",
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-live": "polite",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-2)",
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 600,
+      color: C.text,
+      marginRight: "auto"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      minWidth: 24,
+      height: 24,
+      padding: "0 6px",
+      boxSizing: "border-box",
+      borderRadius: 9999,
+      background: C.head,
+      border: `1px solid ${C.line}`,
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      fontSize: "var(--ax-text-xs)"
+    }
+  }, count), label), links.length ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-4)"
+    }
+  }, links.map((l, i) => /*#__PURE__*/React.createElement(React.Fragment, {
+    key: i
+  }, i ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: 1,
+      height: 20,
+      background: C.line
+    }
+  }) : null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-table-link",
+    onClick: l.onClick
+  }, l.label)))) : null, actions ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      gap: "var(--ax-space-3)"
+    }
+  }, actions) : null);
+}
+
+/** TablePagination — footer from Figma: "Page X of Y" with Previous / Next. For numbered pages use <Pagination>. */
+function TablePagination({
+  page = 1,
+  total = 1,
+  onChange,
+  className = "",
+  style = {}
+}) {
+  const Button = dsPart("Button");
+  const btn = (label, to, dis) => Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: "secondary",
+    size: "sm",
+    disabled: dis,
+    onClick: () => onChange && onChange(to)
+  }, label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    disabled: dis,
+    onClick: () => onChange && onChange(to)
+  }, label);
+  return /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Table pagination",
+    className: `ax-table-pagination ${className}`,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-3) var(--ax-space-6) var(--ax-space-4)",
+      borderTop: `1px solid ${C.cardLine}`,
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-live": "polite",
+    style: {
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 500,
+      color: "#495057",
+      marginRight: "auto"
+    }
+  }, "Page ", page, " of ", total), btn("Previous", page - 1, page <= 1), btn("Next", page + 1, page >= total));
+}
+
+/* ---- Table ---------------------------------------------------------------- */
+
 function Table({
   columns = [],
   rows = [],
   rowKey = "id",
   onRowClick,
+  // card header
+  title,
+  titleBadge,
+  description,
+  headerActions,
+  menuItems,
+  caption,
+  // toolbar / footer
+  toolbar,
+  footer,
+  // look
+  size = "sm",
+  dividers = "line",
+  bordered = true,
+  // selection
+  selectable = false,
+  selected = [],
+  onSelectionChange,
+  isRowSelectable,
+  unavailableReason,
+  rowLabel,
+  // sorting
+  sort,
+  onSortChange,
+  // states
+  state = "default",
+  loadingText = "Loading results…",
+  errorTitle = "Unable to load data.",
+  errorText = "There was a problem loading this table. Please check your connection and try again.",
+  onRetry,
+  retryLabel = "Try again",
+  empty,
   className = "",
   style = {}
 }) {
+  const Checkbox = dsPart("Checkbox");
+  const Spinner = dsPart("Spinner");
+  const Button = dsPart("Button");
+  const Tooltip = dsPart("Tooltip");
+  const Dropdown = dsPart("Dropdown");
+  const keyOf = (row, i) => row[rowKey] ?? i;
+  const nameOf = row => rowLabel ? rowLabel(row) : String(row[columns[0] && columns[0].key] ?? "");
+  const canSelect = row => !isRowSelectable || isRowSelectable(row);
+  const sel = new Set(selected);
+  const selectableKeys = rows.filter(canSelect).map((r, i) => keyOf(r, i));
+  const allOn = selectableKeys.length > 0 && selectableKeys.every(k => sel.has(k));
+  const someOn = !allOn && selectableKeys.some(k => sel.has(k));
+  const setSel = next => onSelectionChange && onSelectionChange([...next]);
+  const toggleRow = k => {
+    const n = new Set(sel);
+    n.has(k) ? n.delete(k) : n.add(k);
+    setSel(n);
+  };
+  const toggleAll = () => setSel(allOn ? new Set([...sel].filter(k => !selectableKeys.includes(k))) : new Set([...sel, ...selectableKeys]));
+  const rowMin = size === "md" ? 72 : 52;
+  const cellPad = "var(--ax-space-4) var(--ax-space-6)";
+  const colCount = columns.length + (selectable ? 1 : 0);
+  const tableName = caption || (typeof title === "string" ? title : undefined);
+  const check = props => Checkbox ? /*#__PURE__*/React.createElement(Checkbox, props) : /*#__PURE__*/React.createElement("input", _extends({
+    type: "checkbox"
+  }, props));
+  const headerCell = (c, i) => {
+    const sorted = sort && sort.key === c.key ? sort.direction : null;
+    const label = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("span", null, c.header), c.sortable ? sorted === "asc" ? Icon.up : sorted === "desc" ? Icon.down : Icon.selector : null);
+    const help = c.help ? Tooltip ? /*#__PURE__*/React.createElement(Tooltip, {
+      label: c.help
+    }, /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      className: "ax-table-sort",
+      "aria-label": `About ${c.header}`,
+      style: {
+        color: C.sub
+      }
+    }, Icon.help)) : /*#__PURE__*/React.createElement("span", {
+      title: c.help,
+      style: {
+        color: C.sub
+      }
+    }, Icon.help) : null;
+    return /*#__PURE__*/React.createElement("th", {
+      key: c.key,
+      scope: "col",
+      className: c.hideOnMobile ? "ax-table-hide-mobile" : "",
+      "aria-sort": c.sortable ? sorted === "asc" ? "ascending" : sorted === "desc" ? "descending" : "none" : undefined,
+      style: {
+        textAlign: c.align || "left",
+        padding: "var(--ax-space-3) var(--ax-space-6)",
+        height: 44,
+        boxSizing: "border-box",
+        background: C.head,
+        borderBottom: `1px solid ${C.line}`,
+        width: c.width,
+        whiteSpace: "nowrap",
+        fontSize: "var(--ax-text-xs)",
+        lineHeight: "18px",
+        fontWeight: 600,
+        color: C.headText
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        display: "inline-flex",
+        alignItems: "center",
+        gap: "var(--ax-space-1)"
+      }
+    }, c.sortable ? /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      className: "ax-table-sort",
+      onClick: () => onSortChange && onSortChange({
+        key: c.key,
+        direction: sorted === "asc" ? "desc" : "asc"
+      })
+    }, label) : label, help));
+  };
+  let body;
+  if (state === "loading" || state === "error" || state === "empty" || rows.length === 0) {
+    const inner = state === "loading" ? /*#__PURE__*/React.createElement("div", {
+      role: "status",
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "var(--ax-space-3)"
+      }
+    }, Spinner ? /*#__PURE__*/React.createElement(Spinner, {
+      size: 24
+    }) : null, /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        fontWeight: 600,
+        color: C.text
+      }
+    }, loadingText)) : state === "error" ? /*#__PURE__*/React.createElement("div", {
+      role: "alert",
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "var(--ax-space-4)",
+        maxWidth: 360,
+        margin: "0 auto",
+        textAlign: "center"
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      "aria-hidden": "true",
+      style: {
+        width: 48,
+        height: 48,
+        borderRadius: 9999,
+        background: "#FEE4E2",
+        color: "var(--ax-red-500)",
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center"
+      }
+    }, Icon.alert), /*#__PURE__*/React.createElement("span", {
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        gap: "var(--ax-space-1)"
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-md)",
+        fontWeight: 600,
+        color: C.text
+      }
+    }, errorTitle), /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        lineHeight: "20px",
+        color: C.sub
+      }
+    }, errorText)), onRetry && Button ? /*#__PURE__*/React.createElement(Button, {
+      size: "sm",
+      leadingIcon: Icon.retry,
+      onClick: onRetry
+    }, retryLabel) : null) : empty || /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        color: C.sub
+      }
+    }, "No results.");
+    body = /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
+      colSpan: colCount,
+      style: {
+        padding: "var(--ax-space-10) var(--ax-space-8) var(--ax-space-12)",
+        textAlign: "center",
+        background: "var(--ax-white)"
+      }
+    }, inner));
+  } else {
+    body = rows.map((row, ri) => {
+      const k = keyOf(row, ri);
+      const ok = canSelect(row);
+      const isSel = sel.has(k);
+      const muted = selectable && !ok;
+      const bg = isSel ? C.selected : dividers === "alternating" && ri % 2 === 1 ? C.alt : "var(--ax-white)";
+      const reasonId = muted && unavailableReason ? `ax-tr-${String(k).replace(/\W/g, "")}-why` : undefined;
+      return /*#__PURE__*/React.createElement("tr", {
+        key: k,
+        className: onRowClick ? "ax-table-row--click" : "",
+        "aria-selected": selectable ? isSel : undefined,
+        onClick: onRowClick ? () => onRowClick(row) : undefined
+      }, selectable ? /*#__PURE__*/React.createElement("td", {
+        style: {
+          width: 20,
+          padding: "0 0 0 var(--ax-space-6)",
+          borderBottom: ri === rows.length - 1 ? "none" : `1px solid ${C.line}`,
+          background: bg
+        },
+        onClick: e => e.stopPropagation()
+      }, (() => {
+        const box = check({
+          checked: isSel,
+          disabled: !ok,
+          onChange: () => toggleRow(k),
+          "aria-label": `Select ${nameOf(row)}`,
+          "aria-describedby": reasonId
+        });
+        return muted && unavailableReason && Tooltip ? /*#__PURE__*/React.createElement(Tooltip, {
+          label: unavailableReason
+        }, box) : box;
+      })(), reasonId ? /*#__PURE__*/React.createElement("span", {
+        id: reasonId,
+        className: "ax-table-sr"
+      }, unavailableReason) : null) : null, columns.map(c => /*#__PURE__*/React.createElement("td", {
+        key: c.key,
+        className: c.hideOnMobile ? "ax-table-hide-mobile" : "",
+        style: {
+          textAlign: c.align || "left",
+          padding: cellPad,
+          height: rowMin,
+          boxSizing: "border-box",
+          fontSize: "var(--ax-text-sm)",
+          lineHeight: "20px",
+          color: muted ? C.sub : C.text,
+          verticalAlign: "middle",
+          borderBottom: ri === rows.length - 1 ? "none" : `1px solid ${C.line}`,
+          background: bg,
+          whiteSpace: c.wrap ? "normal" : "nowrap"
+        }
+      }, c.render ? c.render(row[c.key], row) : row[c.key])));
+    });
+  }
+  const hasHeader = title || description || headerActions || menuItems && menuItems.length;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-table-wrap ${className}`,
+    "aria-busy": state === "loading" || undefined,
     style: {
-      border: "1px solid var(--ax-border-subtle)",
+      background: "var(--ax-white)",
       borderRadius: "var(--ax-radius-xl)",
       overflow: "hidden",
-      background: "var(--ax-surface-card)",
+      fontFamily: "var(--ax-font-base)",
+      border: bordered ? `1px solid ${C.cardLine}` : "none",
+      boxShadow: bordered ? "var(--ax-shadow-xs)" : "none",
       ...style
     }
+  }, hasHeader ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "flex-start",
+      gap: "var(--ax-space-4)",
+      padding: "var(--ax-space-5) var(--ax-space-6)",
+      borderBottom: `1px solid ${C.cardLine}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      display: "flex",
+      flexDirection: "column",
+      gap: 2
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-2)",
+      flexWrap: "wrap"
+    }
+  }, title ? /*#__PURE__*/React.createElement("h2", {
+    style: {
+      margin: 0,
+      fontFamily: "var(--ax-font-heading)",
+      fontSize: "var(--ax-text-lg)",
+      lineHeight: "28px",
+      fontWeight: 600,
+      color: C.text
+    }
+  }, title) : null, titleBadge || null), description ? /*#__PURE__*/React.createElement("p", {
+    style: {
+      margin: 0,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: "var(--ax-text-secondary)"
+    }
+  }, description) : null), headerActions ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: "var(--ax-space-3)",
+      flexShrink: 0
+    }
+  }, headerActions) : null, menuItems && menuItems.length && Dropdown ? /*#__PURE__*/React.createElement(Dropdown, {
+    type: "icon",
+    label: `${tableName || "Table"} options`,
+    items: menuItems
+  }) : null) : null, toolbar ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      padding: "var(--ax-space-3) var(--ax-space-6)",
+      borderBottom: `1px solid ${C.cardLine}`
+    }
+  }, toolbar) : null, /*#__PURE__*/React.createElement("div", {
+    className: "ax-table-scroll",
+    role: "region",
+    "aria-label": tableName ? `${tableName} table` : "Table",
+    tabIndex: 0,
+    style: {
+      overflowX: "auto"
+    }
   }, /*#__PURE__*/React.createElement("table", {
+    className: "ax-table",
     style: {
       width: "100%",
-      borderCollapse: "collapse",
-      fontFamily: "var(--ax-font-base)"
+      borderCollapse: "separate",
+      borderSpacing: 0
     }
-  }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", {
+  }, tableName ? /*#__PURE__*/React.createElement("caption", {
+    className: "ax-table-sr"
+  }, tableName) : null, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, selectable ? /*#__PURE__*/React.createElement("th", {
+    scope: "col",
     style: {
-      background: "var(--ax-gray-50)"
+      width: 20,
+      padding: "0 0 0 var(--ax-space-6)",
+      background: C.head,
+      borderBottom: `1px solid ${C.line}`,
+      height: 44
     }
-  }, columns.map(c => /*#__PURE__*/React.createElement("th", {
-    key: c.key,
-    style: {
-      textAlign: c.align || "left",
-      padding: "0.625rem var(--ax-space-4)",
-      fontSize: "var(--ax-text-xs)",
-      fontWeight: "var(--ax-fw-semibold)",
-      color: "var(--ax-text-tertiary)",
-      textTransform: "uppercase",
-      letterSpacing: "var(--ax-tracking-wide)",
-      borderBottom: "1px solid var(--ax-border-subtle)",
-      width: c.width,
-      whiteSpace: "nowrap"
-    }
-  }, c.header)))), /*#__PURE__*/React.createElement("tbody", null, rows.map((row, ri) => /*#__PURE__*/React.createElement("tr", {
-    key: row[rowKey] ?? ri,
-    className: "ax-row--hover",
-    onClick: onRowClick ? () => onRowClick(row) : undefined,
-    style: {
-      cursor: onRowClick ? "pointer" : "default",
-      borderBottom: ri === rows.length - 1 ? "none" : "0.0625rem solid var(--ax-border-subtle)"
-    }
-  }, columns.map(c => /*#__PURE__*/React.createElement("td", {
-    key: c.key,
-    style: {
-      textAlign: c.align || "left",
-      padding: "var(--ax-space-3) var(--ax-space-4)",
-      fontSize: "var(--ax-text-sm)",
-      color: "var(--ax-text-primary)",
-      verticalAlign: "middle"
-    }
-  }, c.render ? c.render(row[c.key], row) : row[c.key])))))));
+  }, check({
+    checked: allOn,
+    indeterminate: someOn,
+    onChange: toggleAll,
+    disabled: !selectableKeys.length || state !== "default",
+    "aria-label": "Select all rows"
+  })) : null, columns.map(headerCell))), /*#__PURE__*/React.createElement("tbody", null, body))), footer || null);
 }
-Object.assign(__ds_scope, { Table });
+Object.assign(__ds_scope, { TableLead, TableTrend, TableActions, TableSelectionBar, TablePagination, Table });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/data-display/Table.jsx", error: String((e && e.message) || e) }); }
 
 // components/feedback/Alert.jsx
@@ -1807,6 +2742,33 @@ const CSS = `
 .ax-alert__extra a{color:inherit;text-decoration:underline}
 .ax-alert__extra p{margin:0}
 .ax-alert__extra ul,.ax-alert__extra ol{margin:0;padding-left:1.25rem}
+.ax-alert__desc p{margin:0}
+.ax-alert__desc ul,.ax-alert__desc ol{margin:0;padding-left:1.25rem}
+.ax-alert__body{flex:1 0 0;min-width:1px;display:flex;flex-direction:column;gap:var(--ax-space-4);align-items:flex-start}
+.ax-alert__text{display:flex;flex-direction:column;gap:var(--ax-space-2);width:100%}
+.ax-alert__buttons{display:flex;flex-wrap:wrap;gap:var(--ax-space-3)}
+.ax-alert__footer{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ax-space-2) var(--ax-space-3);padding:var(--ax-space-3) var(--ax-space-6);font-size:var(--ax-text-sm);line-height:20px;word-break:break-word}
+.ax-alert[data-breakpoint=mobile] .ax-alert__footer,.ax-alert--compact .ax-alert__footer{padding:var(--ax-space-3) var(--ax-space-4)}
+@media (max-width:575.98px){.ax-alert[data-breakpoint=auto] .ax-alert__footer{padding:var(--ax-space-3) var(--ax-space-4)}}
+.ax-alert__footer strong{font-weight:var(--ax-fw-semibold)}
+.ax-alert__footer-item{display:inline-flex;align-items:center;gap:var(--ax-space-1-5)}
+.ax-alert__footer-sep{width:1px;height:16px;background:currentColor;opacity:.4}
+/* layout="inline": buttons sit beside the text on desktop, under it on mobile */
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-6)}
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__text{flex:1 1 280px;width:auto}
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__extra{order:10;flex-basis:100%}
+@media (min-width:576px){
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-6)}
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__text{flex:1 1 280px;width:auto}
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__extra{order:10;flex-basis:100%}}
+/* compact: one row, title and description run together */
+.ax-alert--compact,.ax-alert--compact[data-breakpoint]{--axa-pad:var(--ax-space-3) var(--ax-space-4);--axa-gap:var(--ax-space-3);--axa-h:var(--ax-text-md);--axa-hlh:24px;--axa-close:16px;--axa-cr:-8px;--axa-ct:-4px;--axa-dcr:-8px;--axa-dct:-4px}
+.ax-alert--compact .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:var(--ax-space-2) var(--ax-space-4)}
+.ax-alert--compact .ax-alert__text{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:var(--ax-space-2);row-gap:0;width:auto;flex:1 1 240px}
+.ax-alert--compact .ax-alert__body>.ax-btn,.ax-alert--compact .ax-alert__buttons{flex:none;align-self:center}
+.ax-alert--compact .ax-alert__extra{flex-basis:100%}
+/* banner: full-width page banner, square corners, bottom border only */
+.ax-alert--banner{border-radius:0 !important;border-width:0 0 1px !important;box-shadow:none !important}
 `;
 // Icon/text alignment: the icon slot takes the height of the first text line (heading line
 // height when a heading shows, else the body line height) and centers the 24px icon in it.
@@ -1888,6 +2850,13 @@ function dsPart(name) {
  * Alert — inline contextual message, matching the Figma Alert component set.
  * Every section toggles independently: showHeading, showInfoIcon, showDescription,
  * showAction, showCloseButton, showAdditionalContent.
+ * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
+ * With both, the main action is a secondary button and the other a tertiary button (lighter in an alert);
+ * with one, primaryAction is a primary button and secondaryAction a secondary button.
+ * Colors (variant): info, warning, error, success.
+ * Layouts: layout="stacked" (default) or "inline" (buttons beside the text on desktop);
+ * compact (one row); banner (full-width page banner). description and children take any content.
+ * footer: a lighter strip along the bottom for supporting details (dates, deadlines, references).
  */
 function Alert({
   theme = "light",
@@ -1901,6 +2870,8 @@ function Alert({
   actionLabel,
   actionHref,
   onAction,
+  primaryAction,
+  secondaryAction,
   icon,
   onDismiss,
   dismissLabel = "Dismiss",
@@ -1910,6 +2881,11 @@ function Alert({
   showAction,
   showCloseButton,
   showAdditionalContent,
+  layout = "stacked",
+  compact = false,
+  banner = false,
+  bannerMaxWidth,
+  footer,
   className = "",
   style = {},
   ...props
@@ -1930,6 +2906,8 @@ function Alert({
   const hasDesc = showDescription ?? (descNode != null && descNode !== false);
   const hasExtra = showAdditionalContent ?? (extraNode != null && extraNode !== false);
   const hasAction = showAction ?? actionLabel != null;
+  const Button = dsPart("Button");
+  const hasButtons = !!(primaryAction || secondaryAction);
   const hasClose = showCloseButton ?? typeof onDismiss === "function";
   const actionStyle = dark ? {
     color: "var(--ax-gray-100)",
@@ -1957,30 +2935,27 @@ function Alert({
     whiteSpace: "nowrap",
     alignSelf: "flex-start"
   };
-  return /*#__PURE__*/React.createElement("div", _extends({
-    role: v === "error" || v === "warning" ? "alert" : "status",
-    "data-breakpoint": breakpoint,
-    "data-theme": dark ? "dark" : "light",
-    "data-hierarchy": hierarchy === "secondary" ? "secondary" : "primary",
-    "data-variant": v,
-    className: `ax-alert ax-alert--${v} ${className}`
-  }, props, {
-    style: {
-      display: "flex",
-      alignItems: "flex-start",
-      gap: "var(--axa-gap)",
-      padding: "var(--axa-pad)",
-      boxSizing: "border-box",
-      width: "100%",
-      overflow: "hidden",
-      background: L.bg,
-      border: `1px solid ${L.bd}`,
-      borderRadius: "var(--ax-radius-xl)",
-      boxShadow: "var(--ax-shadow-xs)",
-      fontFamily: "var(--ax-font-base)",
-      ...style
-    }
-  }), showInfoIcon ? /*#__PURE__*/React.createElement("span", {
+  const hasFooter = footer != null && footer !== false;
+  const sidePad = banner && bannerMaxWidth ? (() => {
+    const w = typeof bannerMaxWidth === "number" ? bannerMaxWidth + "px" : bannerMaxWidth;
+    const side = `max(var(--ax-space-4), calc((100% - ${w}) / 2))`;
+    return {
+      paddingLeft: side,
+      paddingRight: side
+    };
+  })() : null;
+  const rowStyle = {
+    display: "flex",
+    alignItems: "flex-start",
+    gap: "var(--axa-gap)",
+    padding: "var(--axa-pad)",
+    boxSizing: "border-box",
+    width: "100%",
+    ...sidePad
+  };
+  // Footer strip: a lighter tint of the alert color with the alert border above it.
+  const footerBg = dark ? hierarchy === "secondary" ? "var(--ax-gray-950)" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))` : hierarchy === "secondary" ? "var(--ax-gray-100)" : `color-mix(in srgb, var(${TINT_LIGHT[v]}) 20%, var(--ax-white))`;
+  const main = /*#__PURE__*/React.createElement(React.Fragment, null, showInfoIcon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
       width: 24,
@@ -1992,20 +2967,10 @@ function Alert({
       color: L.icon
     }
   }, icon || /*#__PURE__*/React.createElement(AlertCircle, null)) : null, /*#__PURE__*/React.createElement("div", {
-    style: {
-      flex: "1 0 0",
-      minWidth: 1,
-      display: "flex",
-      flexDirection: "column",
-      gap: "var(--ax-space-4)",
-      alignItems: "flex-start"
-    }
+    className: "ax-alert__body"
   }, hasHeading || hasDesc ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__text",
     style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: "var(--ax-space-2)",
-      width: "100%",
       color: L.text,
       wordBreak: "break-word",
       overflowWrap: "anywhere"
@@ -2018,7 +2983,7 @@ function Alert({
       fontSize: "var(--axa-h)",
       lineHeight: "var(--axa-hlh)"
     }
-  }, title) : null, hasDesc ? /*#__PURE__*/React.createElement("p", {
+  }, title) : null, hasDesc ? /*#__PURE__*/React.createElement("div", {
     className: "ax-alert__desc",
     style: {
       margin: 0,
@@ -2036,7 +3001,27 @@ function Alert({
       wordBreak: "break-word",
       overflowWrap: "anywhere"
     }
-  }, extraNode) : null, hasAction ? actionHref ? /*#__PURE__*/React.createElement("a", {
+  }, extraNode) : null, hasButtons ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__buttons"
+  }, secondaryAction ? Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: primaryAction ? "tertiary" : "secondary",
+    size: "sm",
+    leadingIcon: secondaryAction.icon,
+    disabled: secondaryAction.disabled,
+    onClick: secondaryAction.onClick
+  }, secondaryAction.label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: secondaryAction.onClick
+  }, secondaryAction.label) : null, primaryAction ? Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: secondaryAction ? "secondary" : "primary",
+    size: "sm",
+    leadingIcon: primaryAction.icon,
+    disabled: primaryAction.disabled,
+    onClick: primaryAction.onClick
+  }, primaryAction.label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: primaryAction.onClick
+  }, primaryAction.label) : null) : null, hasAction ? actionHref ? /*#__PURE__*/React.createElement("a", {
     href: actionHref,
     onClick: onAction,
     className: "ax-btn ax-btn--link-gray",
@@ -2084,6 +3069,41 @@ function Alert({
       color: "var(--ax-icon-close)"
     }
   })) : null);
+  return /*#__PURE__*/React.createElement("div", _extends({
+    role: v === "error" || v === "warning" ? "alert" : "status",
+    "data-breakpoint": breakpoint,
+    "data-theme": dark ? "dark" : "light",
+    "data-hierarchy": hierarchy === "secondary" ? "secondary" : "primary",
+    "data-variant": v,
+    className: `ax-alert ax-alert--${v}${layout === "inline" ? " ax-alert--inline" : ""}${compact ? " ax-alert--compact" : ""}${banner ? " ax-alert--banner" : ""} ${className}`
+  }, props, {
+    style: {
+      ...(hasFooter ? {
+        display: "flex",
+        flexDirection: "column",
+        boxSizing: "border-box",
+        width: "100%"
+      } : rowStyle),
+      overflow: "hidden",
+      background: L.bg,
+      border: `1px solid ${L.bd}`,
+      borderRadius: "var(--ax-radius-xl)",
+      boxShadow: "var(--ax-shadow-xs)",
+      fontFamily: "var(--ax-font-base)",
+      ...style
+    }
+  }), hasFooter ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__main",
+    style: rowStyle
+  }, main) : main, hasFooter ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__footer",
+    style: {
+      ...sidePad,
+      background: footerBg,
+      borderTop: `1px solid ${L.bd}`,
+      color: dark ? "var(--ax-gray-100)" : "var(--ax-gray-900)"
+    }
+  }, footer) : null);
 }
 Object.assign(__ds_scope, { Alert });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/Alert.jsx", error: String((e && e.message) || e) }); }
@@ -2448,6 +3468,7 @@ Object.assign(__ds_scope, { Badge, BadgeGroup, Tag });
 
 // components/feedback/NotificationItem.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const TYPES = {
   info: {
     icon: "info-circle-fill",
@@ -2484,8 +3505,18 @@ function NotificationItem({
   style = {}
 }) {
   const t = TYPES[type] || TYPES.order;
-  return /*#__PURE__*/React.createElement("div", {
-    onClick: onClick,
+  return /*#__PURE__*/React.createElement("div", _extends({
+    onClick: onClick
+  }, onClick ? {
+    role: "button",
+    tabIndex: 0,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onClick(e);
+      }
+    }
+  } : {}, {
     className: `ax-notification ${onClick ? "ax-row--hover" : ""} ${className}`,
     style: {
       display: "flex",
@@ -2496,7 +3527,7 @@ function NotificationItem({
       fontFamily: "var(--ax-font-base)",
       ...style
     }
-  }, avatar ? /*#__PURE__*/React.createElement("span", {
+  }), avatar ? /*#__PURE__*/React.createElement("span", {
     style: {
       flexShrink: 0
     }
@@ -2607,12 +3638,18 @@ function ProgressBar({
   height = 8,
   color = "var(--ax-sea-depths)",
   showLabel = false,
+  label = "Progress",
   className = "",
   style = {}
 }) {
   const pct = Math.max(0, Math.min(100, value));
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-progress ${className}`,
+    role: "progressbar",
+    "aria-label": label,
+    "aria-valuenow": pct,
+    "aria-valuemin": 0,
+    "aria-valuemax": 100,
     style: {
       display: "flex",
       alignItems: "center",
@@ -2679,6 +3716,7 @@ function Stepper({
     const circleFg = status === "complete" ? "#fff" : status === "current" ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)";
     return /*#__PURE__*/React.createElement("li", {
       key: i,
+      "aria-current": status === "current" ? "step" : undefined,
       style: {
         flex: last ? "0 0 auto" : 1,
         display: "flex",
@@ -2761,6 +3799,89 @@ Object.assign(__ds_scope, { Stepper });
 
 // components/feedback/Toast.jsx
 try { (() => {
+// Featured icons (38×38, from the Figma Notification component) for success, error and warning.
+const FEATURED = {
+  success: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#198754",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#198754",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M15.25 19L17.75 21.5L22.75 16.5M27.3333 19C27.3333 23.6023 23.6023 27.3333 19 27.3333C14.3976 27.3333 10.6666 23.6023 10.6666 19C10.6666 14.3976 14.3976 10.6666 19 10.6666C23.6023 10.6666 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#198754"
+  })),
+  danger: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#DC3545",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#DC3545",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M19 15.6667V19M19 22.3334H19.0083M27.3333 19C27.3333 23.6024 23.6023 27.3334 19 27.3334C14.3976 27.3334 10.6666 23.6024 10.6666 19C10.6666 14.3976 14.3976 10.6667 19 10.6667C23.6023 10.6667 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#DC3545"
+  })),
+  warning: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#DC6803",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#DC6803",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M19 15.6666V19M19 22.3333H19.0083M27.3333 19C27.3333 23.6023 23.6023 27.3333 19 27.3333C14.3976 27.3333 10.6666 23.6023 10.6666 19C10.6666 14.3976 14.3976 10.6666 19 10.6666C23.6023 10.6666 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#FD7E14"
+  }))
+};
+FEATURED.error = FEATURED.danger;
+function dsPart(name) {
+  const ns = typeof window !== "undefined" ? window.ApostilleXpressDesignSystem_141fbe : null;
+  return ns && ns[name];
+}
 const KINDS = {
   info: {
     fg: "var(--ax-info-600)",
@@ -2779,6 +3900,7 @@ const KINDS = {
     icon: "x-circle-fill"
   }
 };
+KINDS.error = KINDS.danger;
 
 /**
  * Toast — transient notification card. Render inside a fixed container
@@ -2794,8 +3916,11 @@ function Toast({
   style = {}
 }) {
   const k = KINDS[kind] || KINDS.info;
+  const featured = FEATURED[kind];
+  const CloseButton = dsPart("CloseButton");
+  const urgent = kind === "danger" || kind === "error" || kind === "warning";
   return /*#__PURE__*/React.createElement("div", {
-    role: "status",
+    role: urgent ? "alert" : "status",
     className: `ax-toast ${className}`,
     style: {
       display: "flex",
@@ -2811,7 +3936,14 @@ function Toast({
       fontFamily: "var(--ax-font-base)",
       ...style
     }
-  }, /*#__PURE__*/React.createElement("span", {
+  }, featured ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex",
+      flexShrink: 0,
+      margin: "-0.5625rem 0 -0.5625rem -0.5625rem"
+    }
+  }, featured) : /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
       color: k.fg,
@@ -2842,7 +3974,16 @@ function Toast({
     style: {
       marginTop: "0.625rem"
     }
-  }, action) : null), onClose ? /*#__PURE__*/React.createElement("button", {
+  }, action) : null), onClose ? CloseButton ? /*#__PURE__*/React.createElement(CloseButton, {
+    size: "sm",
+    label: "Close",
+    onClick: onClose,
+    style: {
+      margin: "-0.5rem -0.5rem -0.5rem 0",
+      flexShrink: 0
+    }
+  }) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {
@@ -2850,17 +3991,25 @@ function Toast({
       background: "transparent",
       color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: "var(--ax-space-0-5)"
+      width: "2.25rem",
+      height: "2.25rem",
+      margin: "-0.5rem -0.5rem -0.5rem 0",
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      borderRadius: "var(--ax-radius-md)",
+      flexShrink: 0
     }
   }, /*#__PURE__*/React.createElement("svg", {
-    width: "14",
-    height: "14",
-    viewBox: "0 0 16 16",
-    fill: "none"
+    width: "20",
+    height: "20",
+    viewBox: "0 0 20 20",
+    fill: "none",
+    "aria-hidden": "true"
   }, /*#__PURE__*/React.createElement("path", {
-    d: "M4 4l8 8M12 4l-8 8",
+    d: "M15 5L5 15M5 5L15 15",
     stroke: "currentColor",
-    strokeWidth: "1.8",
+    strokeWidth: "1.67",
     strokeLinecap: "round"
   }))) : null);
 }
@@ -2905,6 +4054,11 @@ function Tooltip({
       marginLeft: "0.5rem"
     }
   }[placement];
+  // The bubble is the trigger's description (aria-describedby) and shows on hover and keyboard focus.
+  const id = React.useRef(`ax-tip-${Math.random().toString(36).slice(2, 9)}`).current;
+  const child = React.isValidElement(children) ? React.cloneElement(children, {
+    "aria-describedby": [children.props["aria-describedby"], id].filter(Boolean).join(" ")
+  }) : children;
   return /*#__PURE__*/React.createElement("span", {
     className: `ax-tooltip-wrap ${className}`,
     style: {
@@ -2912,8 +4066,10 @@ function Tooltip({
       display: "inline-flex",
       ...style
     }
-  }, children, /*#__PURE__*/React.createElement("span", {
+  }, child, /*#__PURE__*/React.createElement("span", {
     className: "ax-tooltip-bubble",
+    id: id,
+    role: "tooltip",
     style: {
       position: "absolute",
       ...pos,
@@ -3085,6 +4241,10 @@ function Datepicker({
       ...style
     }
   }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-trigger",
+    "aria-haspopup": "dialog",
+    "aria-expanded": open,
     onClick: () => setOpen(o => !o),
     style: {
       display: "inline-flex",
@@ -3131,6 +4291,8 @@ function Datepicker({
       marginBottom: "0.625rem"
     }
   }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-nav",
     onClick: () => setView(new Date(y, m - 1, 1)),
     "aria-label": "Previous month",
     style: navBtn
@@ -3143,6 +4305,8 @@ function Datepicker({
       color: "var(--ax-text-primary)"
     }
   }, MONTHS[m], " ", y), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-nav",
     onClick: () => setView(new Date(y, m + 1, 1)),
     "aria-label": "Next month",
     style: navBtn
@@ -3178,6 +4342,9 @@ function Datepicker({
     const isToday = sameDay(d, today);
     return /*#__PURE__*/React.createElement("button", {
       key: i,
+      type: "button",
+      className: "ax-datepicker-day",
+      "aria-pressed": !!selected,
       onClick: () => {
         onChange && onChange(d);
         setOpen(false);
@@ -3227,6 +4394,8 @@ function FileUpload({
   style = {}
 }) {
   const [drag, setDrag] = React.useState(false);
+  const inputRef = React.useRef(null);
+  const hintId = React.useRef(`ax-upload-${Math.random().toString(36).slice(2, 9)}`).current;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-upload ${className}`,
     style: {
@@ -3237,6 +4406,16 @@ function FileUpload({
       ...style
     }
   }, /*#__PURE__*/React.createElement("label", {
+    className: "ax-upload-zone",
+    role: "button",
+    tabIndex: 0,
+    "aria-describedby": hintId,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        inputRef.current && inputRef.current.click();
+      }
+    },
     onDragOver: e => {
       e.preventDefault();
       setDrag(true);
@@ -3261,6 +4440,7 @@ function FileUpload({
       outlineOffset: -1
     }
   }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       width: "2.75rem",
       height: "2.75rem",
@@ -3288,14 +4468,17 @@ function FileUpload({
       color: "var(--ax-text-tertiary)"
     }
   }, " or drag and drop")), /*#__PURE__*/React.createElement("div", {
+    id: hintId,
     style: {
       fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)"
     }
   }, hint), /*#__PURE__*/React.createElement("input", {
+    ref: inputRef,
     type: "file",
     multiple: true,
     hidden: true,
+    tabIndex: -1,
     onChange: e => onSelect && onSelect(e.target.files)
   })), files.map((f, i) => {
     const err = f.status === "error";
@@ -3402,7 +4585,10 @@ try { (() => {
 /**
  * FormField — label + hint/error wrapper (Design system.fig "Input with label").
  * Label 16/400 gray-700 with red asterisk; hint 14/400 gray-600; error 14 danger.
+ * Accessibility: the label is tied to the field (htmlFor/id), the hint or error is read with it
+ * (aria-describedby), and errors set aria-invalid and are announced (role="alert").
  */
+let _ffSeq = 0;
 function FormField({
   label,
   hint,
@@ -3413,6 +4599,20 @@ function FormField({
   className = "",
   style = {}
 }) {
+  const auto = React.useRef(null);
+  if (auto.current === null) auto.current = `ax-field-${++_ffSeq}`;
+  const only = React.Children.count(children) === 1 && React.isValidElement(children) ? children : null;
+  const fieldId = htmlFor || only && only.props.id || auto.current;
+  const msgId = `${fieldId}-msg`;
+  const field = only ? React.cloneElement(only, {
+    id: fieldId,
+    "aria-describedby": [only.props["aria-describedby"], error || hint ? msgId : null].filter(Boolean).join(" ") || undefined,
+    "aria-invalid": error ? true : only.props["aria-invalid"],
+    "aria-required": required || undefined,
+    ...(error && only.props.invalid === undefined && typeof only.type !== "string" ? {
+      invalid: true
+    } : {})
+  }) : children;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-field ${className}`,
     style: {
@@ -3422,7 +4622,7 @@ function FormField({
       ...style
     }
   }, label ? /*#__PURE__*/React.createElement("label", {
-    htmlFor: htmlFor,
+    htmlFor: fieldId,
     style: {
       display: "flex",
       gap: "var(--ax-space-0-5)",
@@ -3433,12 +4633,15 @@ function FormField({
       color: "var(--ax-gray-700)"
     }
   }, label, required ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       color: "var(--ax-text-error)",
       fontWeight: 500,
       fontSize: "var(--ax-text-sm)"
     }
-  }, "*") : null) : null, children, error ? /*#__PURE__*/React.createElement("span", {
+  }, "*") : null) : null, field, error ? /*#__PURE__*/React.createElement("span", {
+    id: msgId,
+    role: "alert",
     style: {
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-sm)",
@@ -3446,6 +4649,7 @@ function FormField({
       color: "var(--ax-text-error)"
     }
   }, error) : hint ? /*#__PURE__*/React.createElement("span", {
+    id: msgId,
     style: {
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-sm)",
@@ -3456,6 +4660,233 @@ function FormField({
 }
 Object.assign(__ds_scope, { FormField });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/FormField.jsx", error: String((e && e.message) || e) }); }
+
+// components/forms/NumberStepper.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/**
+ * NumberStepper — minus button, a number field you can type in, plus button (e.g. number of copies).
+ * Joined like ButtonGroup, but it is a form field, so the outer border is the input border
+ * (--ax-border-input #8D949B, 3.07:1) and FormField can wrap it for label / hint / error.
+ *
+ * Accessibility: the field is a native text input with inputMode="numeric" and role="spinbutton"
+ * (aria-valuenow / -valuemin / -valuemax); ArrowUp/ArrowDown step, PageUp/PageDown step x10,
+ * Home/End jump to min/max. The buttons are named "Decrease {label}" / "Increase {label}" and are
+ * disabled at min / max. Values typed out of range are clamped on blur.
+ */
+const SIZES = {
+  sm: {
+    h: 36,
+    fs: 14,
+    w: 56
+  },
+  md: {
+    h: 40,
+    fs: 16,
+    w: 64
+  },
+  lg: {
+    h: 44,
+    fs: 16,
+    w: 72
+  }
+};
+const Minus = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M4.167 10h11.666",
+  stroke: "currentColor",
+  strokeWidth: "1.67",
+  strokeLinecap: "round"
+}));
+const Plus = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M10 4.167v11.666M4.167 10h11.666",
+  stroke: "currentColor",
+  strokeWidth: "1.67",
+  strokeLinecap: "round"
+}));
+function StepButton({
+  label,
+  disabled,
+  onClick,
+  children,
+  h,
+  side
+}) {
+  const [hover, setHover] = React.useState(false);
+  const [focus, setFocus] = React.useState(false);
+  return /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    "aria-label": label,
+    title: label,
+    disabled: disabled,
+    tabIndex: -1,
+    onMouseEnter: () => setHover(true),
+    onMouseLeave: () => setHover(false),
+    onFocus: e => {
+      let v = true;
+      try {
+        v = e.target.matches(":focus-visible");
+      } catch (_) {}
+      setFocus(v);
+    },
+    onBlur: () => setFocus(false),
+    onClick: onClick,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      width: h,
+      minHeight: h,
+      padding: 0,
+      border: "none",
+      [side === "left" ? "borderRight" : "borderLeft"]: "1px solid var(--ax-border-input)",
+      background: disabled ? "var(--ax-gray-100)" : hover ? "#F8F9FA" : "#FFFFFF",
+      color: disabled ? "#ADB5BD" : hover ? "#212529" : "#495057",
+      cursor: disabled ? "not-allowed" : "pointer",
+      appearance: "none",
+      outline: "none",
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none"
+    }
+  }, children);
+}
+function NumberStepper({
+  value,
+  defaultValue = 1,
+  onChange,
+  min = 0,
+  max = Infinity,
+  step = 1,
+  label = "quantity",
+  size = "md",
+  disabled = false,
+  invalid = false,
+  id,
+  className = "",
+  style = {},
+  ...props
+}) {
+  const s = SIZES[size] || SIZES.md;
+  const controlled = value !== undefined;
+  const [inner, setInner] = React.useState(defaultValue);
+  const cur = controlled ? value : inner;
+  const [text, setText] = React.useState(String(cur ?? ""));
+  React.useEffect(() => {
+    setText(String(cur ?? ""));
+  }, [cur]);
+  const [focus, setFocus] = React.useState(false);
+  const clamp = n => Math.min(max, Math.max(min, n));
+  const set = n => {
+    const v = clamp(n);
+    if (!controlled) setInner(v);
+    onChange && onChange(v);
+    setText(String(v));
+  };
+  const num = Number(cur) || 0;
+  const onKeyDown = e => {
+    const k = {
+      ArrowUp: step,
+      ArrowDown: -step,
+      PageUp: step * 10,
+      PageDown: -step * 10
+    }[e.key];
+    if (k != null) {
+      e.preventDefault();
+      set(num + k);
+      return;
+    }
+    if (e.key === "Home" && Number.isFinite(min)) {
+      e.preventDefault();
+      set(min);
+    }
+    if (e.key === "End" && Number.isFinite(max)) {
+      e.preventDefault();
+      set(max);
+    }
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: `ax-stepper ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "stretch",
+      alignSelf: "flex-start",
+      height: s.h,
+      boxSizing: "border-box",
+      borderRadius: "var(--ax-radius-md)",
+      overflow: "hidden",
+      background: "#FFFFFF",
+      border: `1px solid ${invalid ? "var(--ax-border-error)" : "var(--ax-border-input)"}`,
+      boxShadow: focus ? invalid ? "var(--ax-ring-error)" : "var(--ax-focus-ring)" : "0px 1px 2px 0px rgba(10,13,18,0.05)",
+      opacity: disabled ? 0.6 : 1,
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement(StepButton, {
+    side: "left",
+    h: s.h - 2,
+    label: `Decrease ${label}`,
+    disabled: disabled || num <= min,
+    onClick: () => set(num - step)
+  }, /*#__PURE__*/React.createElement(Minus, null)), /*#__PURE__*/React.createElement("input", _extends({
+    id: id,
+    type: "text",
+    inputMode: "numeric",
+    role: "spinbutton",
+    disabled: disabled,
+    "aria-label": id ? undefined : label,
+    "aria-valuenow": num,
+    "aria-valuemin": Number.isFinite(min) ? min : undefined,
+    "aria-valuemax": Number.isFinite(max) ? max : undefined,
+    "aria-invalid": invalid || undefined,
+    value: text,
+    onChange: e => {
+      const t = e.target.value.replace(/[^\d-]/g, "");
+      setText(t);
+      if (t !== "" && t !== "-" && !isNaN(Number(t))) {
+        const v = Number(t);
+        if (!controlled) setInner(v);
+        onChange && onChange(v);
+      }
+    },
+    onBlur: () => {
+      setFocus(false);
+      set(text === "" || isNaN(Number(text)) ? Number.isFinite(min) ? min : 0 : Number(text));
+    },
+    onFocus: () => setFocus(true),
+    onKeyDown: onKeyDown,
+    style: {
+      width: s.w,
+      border: "none",
+      outline: "none",
+      textAlign: "center",
+      padding: 0,
+      margin: 0,
+      fontFamily: "var(--ax-font-base)",
+      fontSize: s.fs,
+      fontWeight: 500,
+      color: "var(--ax-text-primary)",
+      background: "transparent",
+      MozAppearance: "textfield"
+    }
+  }, props)), /*#__PURE__*/React.createElement(StepButton, {
+    side: "right",
+    h: s.h - 2,
+    label: `Increase ${label}`,
+    disabled: disabled || num >= max,
+    onClick: () => set(num + step)
+  }, /*#__PURE__*/React.createElement(Plus, null)));
+}
+Object.assign(__ds_scope, { NumberStepper });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/NumberStepper.jsx", error: String((e && e.message) || e) }); }
 
 // components/forms/Input.jsx
 try { (() => {
@@ -3534,7 +4965,8 @@ function Input({
     }, leadingIcon) : null, /*#__PURE__*/React.createElement("input", _extends({
       className: "ax-input",
       style: input,
-      disabled: disabled
+      disabled: disabled,
+      "aria-invalid": invalid || undefined
     }, props)), trailingIcon ? /*#__PURE__*/React.createElement("span", {
       style: iconStyle,
       "aria-hidden": "true"
@@ -3543,6 +4975,7 @@ function Input({
   return /*#__PURE__*/React.createElement("input", _extends({
     className: `ax-input ${invalid ? "ax-invalid" : ""} ${className}`,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     style: {
       ...wrap,
       ...input,
@@ -3567,6 +5000,7 @@ function Textarea({
   return /*#__PURE__*/React.createElement("textarea", _extends({
     rows: rows,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     className: `ax-textarea ${invalid ? "ax-invalid" : ""} ${className}`,
     style: {
       display: "block",
@@ -3856,16 +5290,19 @@ function RadioGroupItem({
   name,
   value,
   onSelect,
+  tabIndex,
   className = "",
   style = {},
   ...props
 }) {
   const [hover, setHover] = React.useState(false);
+  const [kbFocus, setKbFocus] = React.useState(false);
+  const titleId = React.useRef(`ax-rgi-${Math.random().toString(36).slice(2, 9)}`).current;
   const s = SZ[size];
   const isCard = type === "card";
   const trailing = type === "radio" ? "radio" : "checkbox";
   const textColor = disabled ? "var(--ax-text-disabled)" : "var(--ax-text-secondary)";
-  const ring = focused ? ", var(--ax-focus-ring-control)" : "";
+  const ring = focused || kbFocus ? ", var(--ax-focus-ring-control)" : "";
   const container = {
     position: "relative",
     boxSizing: "border-box",
@@ -3889,7 +5326,49 @@ function RadioGroupItem({
   const handlers = {
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
-    onClick: disabled ? undefined : () => onSelect && onSelect(value)
+    onClick: disabled ? undefined : () => onSelect && onSelect(value),
+    // Keyboard: Space/Enter select; arrow keys move to the next/previous option and select it (radio pattern).
+    onFocus: e => {
+      let v = true;
+      try {
+        v = e.target.matches(":focus-visible");
+      } catch (_) {}
+      setKbFocus(v);
+    },
+    onBlur: () => setKbFocus(false),
+    onKeyDown: e => {
+      if (disabled) return;
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        onSelect && onSelect(value);
+        return;
+      }
+      const dir = {
+        ArrowDown: 1,
+        ArrowRight: 1,
+        ArrowUp: -1,
+        ArrowLeft: -1
+      }[e.key];
+      if (!dir) return;
+      const group = e.currentTarget.closest('[role="radiogroup"]');
+      if (!group) return;
+      e.preventDefault();
+      const radios = [...group.querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+      const cur = radios.indexOf(e.target.closest('[role="radio"]'));
+      const next = radios[(cur + dir + radios.length) % radios.length];
+      if (next) {
+        next.focus();
+        next.click();
+      }
+    }
+  };
+  // The element that carries role="radio". With actions (buttons) inside, the radio moves to the
+  // check indicator so interactive controls are not nested inside it.
+  const radioProps = {
+    role: "radio",
+    "aria-checked": selected,
+    "aria-disabled": disabled || undefined,
+    tabIndex: disabled ? -1 : tabIndex ?? 0
   };
   const titleStyle = {
     fontSize: s.title,
@@ -3904,12 +5383,13 @@ function RadioGroupItem({
     color: textColor
   };
   if (isCard) {
-    return /*#__PURE__*/React.createElement("div", _extends({
-      role: "radio",
-      "aria-checked": selected,
-      "aria-disabled": disabled || undefined,
+    return /*#__PURE__*/React.createElement("div", _extends({}, radioProps, {
+      "aria-labelledby": titleId,
       className: `ax-radio-item ${className}`,
-      style: container
+      style: {
+        ...container,
+        outline: "none"
+      }
     }, handlers, props), /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
@@ -3932,6 +5412,7 @@ function RadioGroupItem({
       size: "md",
       icon: icon
     }), /*#__PURE__*/React.createElement("span", {
+      id: titleId,
       style: {
         fontSize: "var(--ax-text-md)",
         fontWeight: 600,
@@ -3988,12 +5469,15 @@ function RadioGroupItem({
   }
   const showMedia = type === "icon" || type === "avatar" || type === "payment";
   const leadingControl = type === "radio" || type === "checkbox";
-  return /*#__PURE__*/React.createElement("div", _extends({
-    role: "radio",
-    "aria-checked": selected,
-    "aria-disabled": disabled || undefined,
+  return /*#__PURE__*/React.createElement("div", _extends({}, actions ? {} : {
+    ...radioProps,
+    "aria-labelledby": titleId
+  }, {
     className: `ax-radio-item ${className}`,
-    style: container
+    style: {
+      ...container,
+      outline: "none"
+    }
   }, handlers, props), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
@@ -4003,13 +5487,17 @@ function RadioGroupItem({
       flexGrow: 1,
       minWidth: 0
     }
-  }, leadingControl ? /*#__PURE__*/React.createElement("span", {
+  }, leadingControl ? /*#__PURE__*/React.createElement("span", _extends({}, actions ? {
+    ...radioProps,
+    "aria-labelledby": titleId
+  } : {}, {
     style: {
       display: "inline-flex",
       padding: "0.0625rem 0",
-      flexShrink: 0
+      flexShrink: 0,
+      outline: "none"
     }
-  }, /*#__PURE__*/React.createElement(Control, {
+  }), /*#__PURE__*/React.createElement(Control, {
     kind: type,
     size: size,
     selected: selected,
@@ -4042,6 +5530,7 @@ function RadioGroupItem({
       flexWrap: "wrap"
     }
   }, /*#__PURE__*/React.createElement("span", {
+    id: titleId,
     style: type === "payment" ? {
       fontSize: "var(--ax-text-md)",
       fontWeight: 500,
@@ -4070,12 +5559,21 @@ function RadioGroupItem({
       gap: "var(--ax-space-3)",
       alignItems: "center"
     }
-  }, actions) : null)), !leadingControl ? /*#__PURE__*/React.createElement(Control, {
+  }, actions) : null)), !leadingControl ? /*#__PURE__*/React.createElement("span", _extends({}, actions ? {
+    ...radioProps,
+    "aria-labelledby": titleId
+  } : {}, {
+    style: {
+      display: "inline-flex",
+      flexShrink: 0,
+      outline: "none"
+    }
+  }), /*#__PURE__*/React.createElement(Control, {
     kind: "checkboxBase",
     size: size,
     selected: selected,
     disabled: disabled
-  }) : null);
+  })) : null);
 }
 
 /* RadioGroupItemGroup — manages single-select across a list of items. */
@@ -4086,11 +5584,14 @@ function RadioGroupItemGroup({
   type = "radio",
   size = "sm",
   gap = 12,
+  label,
+  "aria-label": ariaLabel,
   className = "",
   style = {}
 }) {
   return /*#__PURE__*/React.createElement("div", {
     role: "radiogroup",
+    "aria-label": ariaLabel || label,
     className: `ax-radio-item-group ${className}`,
     style: {
       display: "flex",
@@ -4105,7 +5606,8 @@ function RadioGroupItemGroup({
     size: o.size || size,
     value: o.value,
     selected: value === o.value,
-    onSelect: onChange
+    onSelect: onChange,
+    tabIndex: value === o.value || value == null && o === options.find(x => !x.disabled) ? 0 : -1
   }))));
 }
 Object.assign(__ds_scope, { RadioGroupItem, RadioGroupItemGroup });
@@ -4124,6 +5626,7 @@ function SearchBox({
   onSelect,
   results = [],
   placeholder = "Search…",
+  label = "Search",
   loading = false,
   width = 360,
   className = "",
@@ -4149,6 +5652,7 @@ function SearchBox({
       ...style
     }
   }, /*#__PURE__*/React.createElement("div", {
+    className: "ax-input-wrap",
     style: {
       display: "flex",
       alignItems: "center",
@@ -4161,6 +5665,7 @@ function SearchBox({
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-search",
+    "aria-hidden": "true",
     style: {
       color: "var(--ax-text-tertiary)"
     }
@@ -4169,6 +5674,7 @@ function SearchBox({
     onChange: e => onChange && onChange(e.target.value),
     onFocus: () => setOpen(true),
     placeholder: placeholder,
+    "aria-label": label,
     className: "ax-input",
     style: {
       flex: 1,
@@ -4179,8 +5685,9 @@ function SearchBox({
       color: "var(--ax-text-primary)"
     }
   }), value ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: () => onChange && onChange(""),
-    "aria-label": "Clear",
+    "aria-label": "Clear search",
     style: {
       border: "none",
       background: "transparent",
@@ -4273,7 +5780,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * Select — styled native select with a 1.25rem chevron (Design system.fig "Select").
- * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #3D8BFD).
+ * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #2A9AA1 teal).
  */
 function Select({
   size = "md",
@@ -4297,6 +5804,7 @@ function Select({
   }, /*#__PURE__*/React.createElement("select", _extends({
     className: `ax-select ${invalid ? "ax-invalid" : ""}`,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     onFocus: () => setOpen(true),
     onBlur: () => setOpen(false),
     style: {
@@ -4597,75 +6105,101 @@ Object.assign(__ds_scope, { FeaturedIcon });
 // components/navigation/Breadcrumb.jsx
 try { (() => {
 /**
- * Breadcrumb — page hierarchy. `items` = [{label, href?}]; last is current.
+ * Breadcrumb — page hierarchy, from Figma "Breadcrumbs" (Design System 2.0, node 1802:8995).
+ * Text with a 16px chevron divider (#A4A7AE, aria-hidden, decorative).
+ * Items: Roboto 14 semibold #495057 (8.18:1); hover #343A40 + underline; current page #064B50 (9.86:1).
+ * Focus: 2px white + 2px #087990 ring.
+ * Gap 8px (6px on mobile).
+ * `maxItems` collapses the middle into a "…" button that expands the trail.
+ * Every link has at least a 24px-tall target (WCAG 2.5.8).
  */
+const ICON = {
+  chevron: /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true",
+    style: {
+      display: "block"
+    }
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 12l4-4-4-4",
+    stroke: "#A4A7AE",
+    strokeWidth: "1.333",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }))
+};
 function Breadcrumb({
   items = [],
-  separator,
+  maxItems,
+  label = "Breadcrumb",
   className = "",
   style = {}
 }) {
-  const sep = separator || /*#__PURE__*/React.createElement("svg", {
-    width: "14",
-    height: "14",
-    viewBox: "0 0 16 16",
-    fill: "none",
-    "aria-hidden": "true"
-  }, /*#__PURE__*/React.createElement("path", {
-    d: "M6 4l4 4-4 4",
-    stroke: "currentColor",
-    strokeWidth: "1.5",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
+  const [expanded, setExpanded] = React.useState(false);
+  const sep = ICON.chevron;
+
+  // Build the trail; collapse the middle when asked.
+  let trail = items.map((it, i) => ({
+    ...it,
+    key: `i${i}`,
+    current: i === items.length - 1
   }));
+  if (maxItems && !expanded && trail.length > maxItems && maxItems >= 2) {
+    // Figma pattern: first › … › current
+    const keepStart = 1;
+    const keepEnd = Math.max(1, maxItems - keepStart);
+    trail = [...trail.slice(0, keepStart), {
+      key: "more",
+      more: true,
+      hidden: trail.length - keepStart - keepEnd
+    }, ...trail.slice(trail.length - keepEnd)];
+  }
   return /*#__PURE__*/React.createElement("nav", {
-    "aria-label": "Breadcrumb",
+    "aria-label": label,
     className: `ax-breadcrumb ${className}`,
     style: {
+      fontFamily: "var(--ax-font-base)",
       ...style
     }
   }, /*#__PURE__*/React.createElement("ol", {
+    className: "ax-breadcrumb-list",
     style: {
       display: "flex",
       alignItems: "center",
       flexWrap: "wrap",
-      gap: "var(--ax-space-2)",
       listStyle: "none",
       margin: 0,
-      padding: 0,
-      fontFamily: "var(--ax-font-base)",
-      fontSize: "var(--ax-text-sm)"
+      padding: 0
     }
-  }, items.map((item, i) => {
-    const last = i === items.length - 1;
-    return /*#__PURE__*/React.createElement("li", {
-      key: i,
-      style: {
-        display: "inline-flex",
-        alignItems: "center",
-        gap: "var(--ax-space-2)"
-      }
-    }, item.href && !last ? /*#__PURE__*/React.createElement("a", {
-      href: item.href,
-      className: "ax-link",
-      style: {
-        color: "var(--ax-text-tertiary)",
-        fontWeight: "var(--ax-fw-medium)",
-        textDecoration: "none"
-      }
-    }, item.label) : /*#__PURE__*/React.createElement("span", {
-      style: {
-        color: last ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)",
-        fontWeight: last ? "var(--ax-fw-semibold)" : "var(--ax-fw-medium)"
-      },
-      "aria-current": last ? "page" : undefined
-    }, item.label), !last ? /*#__PURE__*/React.createElement("span", {
-      style: {
-        color: "var(--ax-gray-400)",
-        display: "inline-flex"
-      }
-    }, sep) : null);
-  })));
+  }, trail.map((it, i) => /*#__PURE__*/React.createElement("li", {
+    key: it.key,
+    className: "ax-breadcrumb-li",
+    style: {
+      display: "inline-flex",
+      alignItems: "center"
+    }
+  }, i > 0 ? /*#__PURE__*/React.createElement("span", {
+    className: "ax-breadcrumb-sep",
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex"
+    }
+  }, sep) : null, it.more ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-breadcrumb-item",
+    "aria-label": `Show ${it.hidden} more breadcrumb${it.hidden === 1 ? "" : "s"}`,
+    onClick: () => setExpanded(true)
+  }, "\u2026") : it.current ? /*#__PURE__*/React.createElement("span", {
+    className: "ax-breadcrumb-item ax-breadcrumb-item--current",
+    "aria-current": "page"
+  }, it.label) : /*#__PURE__*/React.createElement("a", {
+    className: "ax-breadcrumb-item",
+    href: it.href || "#",
+    onClick: it.onClick
+  }, it.label)))));
 }
 Object.assign(__ds_scope, { Breadcrumb });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Breadcrumb.jsx", error: String((e && e.message) || e) }); }
@@ -4781,6 +6315,8 @@ const LABELS = {
 /**
  * Pagination — joined page group with first/prev/next/last, ellipsis, an optional
  * "Total N items" count and an optional "Items per page" select.
+ * Looks like ButtonGroup: 40px cells, 1px #D5D7DA border and dividers (decorative), radius 8, 14/20 semibold
+ * #414651. Current page: #E9ECEF fill + bold #212529 text + aria-current="page", so it is not colour-only.
  */
 function Pagination({
   page = 1,
@@ -4809,17 +6345,17 @@ function Pagination({
     alignItems: "center",
     justifyContent: "center",
     boxSizing: "border-box",
-    height: "2.375rem",
-    padding: "0 0.75rem",
+    height: "2.5rem",
+    padding: "0 0.875rem",
     margin: 0,
     marginLeft: "-1px",
-    border: "1px solid var(--ax-border-strong)",
+    border: "1px solid #D5D7DA",
     background: "var(--ax-surface-card)",
     fontFamily: "var(--ax-font-base)",
-    fontSize: "var(--ax-text-md)",
-    lineHeight: 1.5,
-    fontWeight: "var(--ax-fw-regular)",
-    color: "var(--ax-text-tertiary)"
+    fontSize: "var(--ax-text-sm)",
+    lineHeight: "1.25rem",
+    fontWeight: 600,
+    color: "#414651"
   };
   const arrow = (dir, disabled, target) => /*#__PURE__*/React.createElement("button", {
     key: dir,
@@ -4830,9 +6366,9 @@ function Pagination({
     "aria-label": LABELS[dir],
     style: {
       ...cell,
-      width: "2.4375rem",
+      width: "2.5rem",
       padding: 0,
-      color: disabled ? "var(--ax-gray-400)" : "var(--ax-text-primary)",
+      color: disabled ? "var(--ax-gray-400)" : "#414651",
       cursor: disabled ? "not-allowed" : "pointer"
     }
   }, /*#__PURE__*/React.createElement("svg", {
@@ -4841,7 +6377,7 @@ function Pagination({
     viewBox: "0 0 16 16",
     fill: "none",
     stroke: "currentColor",
-    strokeWidth: "1.1",
+    strokeWidth: "1.5",
     strokeLinecap: "round",
     strokeLinejoin: "round",
     "aria-hidden": "true"
@@ -4870,7 +6406,9 @@ function Pagination({
     style: {
       display: "inline-flex",
       alignItems: "stretch",
-      paddingLeft: "1px"
+      paddingLeft: "1px",
+      borderRadius: "var(--ax-radius-md)",
+      boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)"
     }
   }, showFirstLast ? arrow("first", atStart, 1) : null, arrow("prev", atStart, page - 1), items.map((it, i) => it === "…" ? /*#__PURE__*/React.createElement("span", {
     key: `e${i}`,
@@ -4902,10 +6440,11 @@ function Pagination({
     className: `ax-page-item ax-page-num ${it === page ? "ax-page-num--active" : ""}`,
     style: {
       ...cell,
-      minWidth: "2.1875rem",
+      minWidth: "2.5rem",
       cursor: "pointer",
       background: it === page ? "var(--ax-gray-200)" : "var(--ax-surface-card)",
-      color: it === page ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+      fontWeight: it === page ? 700 : 600,
+      color: it === page ? "#212529" : "#414651"
     }
   }, it)), arrow("next", atEnd, page + 1), showFirstLast ? arrow("last", atEnd, pages) : null), withSize ? /*#__PURE__*/React.createElement("label", {
     className: "ax-pagination-size",
@@ -4929,10 +6468,10 @@ function Pagination({
       appearance: "none",
       WebkitAppearance: "none",
       boxSizing: "border-box",
-      height: "2.375rem",
+      height: "2.5rem",
       padding: "0 1.875rem 0 1rem",
       border: "1px solid var(--ax-border-input)",
-      borderRadius: "var(--ax-radius-sm)",
+      borderRadius: "var(--ax-radius-md)",
       background: "var(--ax-surface-card)",
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-md)",
@@ -5456,8 +6995,8 @@ try { (() => {
  * Tabs — horizontal tab bar transcribed from the Tabs Figma kit
  * ("Horizontal tabs" / "_Tab button base": Type × Size × Full width).
  *
- * type: "underline" | "button-brand" | "button-gray" | "button-white"
- *       | "button-minimal" | "button-border"   ("pill" → button-border)
+ * type: "underline" | "button-gray" | "button-white" | "button-minimal" | "button-border"
+ *       ("pill" → button-border; the removed "button-brand" → button-gray)
  * size: "sm" (2.25rem row, 14/20 type) | "md" (2.75rem row, 16/24 type)
  */
 
@@ -5488,10 +7027,7 @@ const SIZE = {
 const TRACK = {
   underline: {
     gap: "var(--ax-space-3)",
-    borderBottom: "1px solid var(--ax-border-subtle)"
-  },
-  "button-brand": {
-    gap: "var(--ax-space-1)"
+    borderBottom: "1px solid #E9EAEB"
   },
   "button-gray": {
     gap: "var(--ax-space-1)"
@@ -5506,8 +7042,8 @@ const TRACK = {
     gap: "var(--ax-space-1)",
     padding: "var(--ax-space-1-5)",
     borderRadius: "var(--ax-radius-xl)",
-    background: "var(--ax-gray-50)",
-    boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)"
+    background: "#FAFAFA",
+    boxShadow: "inset 0 0 0 1px #E9EAEB"
   }
 };
 function Badge({
@@ -5525,9 +7061,9 @@ function Badge({
       padding: s.badgePad,
       borderRadius: "var(--ax-radius-full)",
       boxSizing: "border-box",
-      background: brand ? "var(--ax-teal-50)" : "var(--ax-gray-50)",
-      boxShadow: `inset 0 0 0 1px ${brand ? "var(--ax-teal-100)" : "var(--ax-border-subtle)"}`,
-      color: brand ? "var(--ax-sea-depths)" : "var(--ax-text-primary)",
+      background: "#FAFAFA",
+      boxShadow: "inset 0 0 0 1px #E9EAEB",
+      color: "#414651",
       fontFamily: "var(--ax-font-base)",
       fontSize: s.badgeFont,
       lineHeight: s.badgeLine,
@@ -5540,6 +7076,20 @@ function Badge({
 }
 
 /* Per-type button appearance for the three Current/State combinations. */
+/* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
+   inactive text #495057 (8.18:1), selected underline tab #064B50 (10.2:1), selected button tabs #212529, underline bar #087990.
+   Selected button-style tabs match ButtonGroup: #E9ECEF fill + bold (700) text, so the selected state is not
+   shown by colour alone (WCAG 1.4.1). The underline type keeps its 2px #087990 bar and also turns bold. */
+const T = {
+  text: "#495057",
+  textActive: "#212529",
+  brand: "#064B50",
+  bar: "#087990",
+  fill: "#F8F9FA",
+  hover: "#F8F9FA",
+  white: "#FEFEFE",
+  line: "#E9EAEB"
+};
 function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
   const base = {
@@ -5548,9 +7098,10 @@ function buttonSkin(type, size, active, hover) {
     borderRadius: "var(--ax-radius-sm)",
     border: "none",
     background: "transparent",
-    color: "var(--ax-text-tertiary)",
+    color: T.text,
     boxShadow: "none"
   };
+  const selFill = "var(--ax-gray-200)";
   switch (type) {
     case "underline":
       return {
@@ -5561,43 +7112,34 @@ function buttonSkin(type, size, active, hover) {
         background: "transparent",
         boxShadow: "none",
         alignItems: "center",
-        borderBottom: `2px solid ${active ? "var(--ax-sea-depths)" : "transparent"}`,
-        color: active ? "var(--ax-sea-depths)" : hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
-      };
-    case "button-brand":
-      return {
-        ...base,
-        background: active ? "var(--ax-teal-50)" : hover ? "var(--ax-teal-50)" : "transparent",
-        color: active || hover ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)"
+        borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
+        color: active ? T.brand : hover ? T.textActive : T.text
       };
     case "button-gray":
       return {
         ...base,
-        background: active || hover ? "var(--ax-gray-50)" : "transparent",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? selFill : hover ? T.fill : "transparent",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-white":
       return {
         ...base,
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? selFill : hover ? T.hover : "transparent",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-minimal":
       return {
         ...base,
         borderRadius: "var(--ax-radius-md)",
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "inset 0 0 0 1px var(--ax-border-strong), 0px 1px 2px 0px rgba(10,13,18,0.05)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? selFill : hover ? T.fill : "transparent",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-border":
     default:
       return {
         ...base,
-        background: active ? "#FEFEFE" : hover ? "var(--ax-white)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? selFill : hover ? T.hover : "transparent",
+        color: active || hover ? T.textActive : T.text
       };
   }
 }
@@ -5612,15 +7154,37 @@ function Tab({
   const [hover, setHover] = React.useState(false);
   const s = SIZE[size];
   const skin = buttonSkin(type, size, active, hover);
-  const brandBadge = active && (type === "underline" || type === "button-brand");
+  const brandBadge = active && type === "underline";
   return /*#__PURE__*/React.createElement("button", {
     type: "button",
     role: "tab",
     "aria-selected": active,
+    tabIndex: active ? 0 : -1,
+    "aria-label": item.iconOnly ? item.label : undefined,
     className: `ax-tab ${active ? "ax-tab--active" : ""}`,
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onClick: () => onSelect && onSelect(),
+    onKeyDown: e => {
+      // Tabs pattern: arrow keys / Home / End move between tabs and select them.
+      const list = e.currentTarget.closest('[role="tablist"]');
+      if (!list) return;
+      const all = [...list.querySelectorAll('[role="tab"]:not(:disabled)')];
+      const i = all.indexOf(e.currentTarget);
+      const to = {
+        ArrowRight: i + 1,
+        ArrowDown: i + 1,
+        ArrowLeft: i - 1,
+        ArrowUp: i - 1,
+        Home: 0,
+        End: all.length - 1
+      }[e.key];
+      if (to == null) return;
+      e.preventDefault();
+      const next = all[(to + all.length) % all.length];
+      next.focus();
+      next.click();
+    },
     style: {
       display: "inline-flex",
       flexDirection: "row",
@@ -5635,7 +7199,7 @@ function Tab({
       fontFamily: "var(--ax-font-base)",
       fontSize: s.font,
       lineHeight: s.line,
-      fontWeight: "var(--ax-fw-semibold)",
+      fontWeight: active ? 700 : "var(--ax-fw-semibold)",
       whiteSpace: "nowrap",
       appearance: "none",
       outline: "none",
@@ -5670,7 +7234,8 @@ function Tabs({
   className = "",
   style = {}
 }) {
-  const t = type || (variant === "pill" ? "button-border" : variant);
+  const t0 = type || (variant === "pill" ? "button-border" : variant);
+  const t = t0 === "button-brand" ? "button-gray" : t0;
   const track = TRACK[t] || TRACK["button-gray"];
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-tabs ax-tabs--${t} ${className}`,
@@ -5706,6 +7271,45 @@ Object.assign(__ds_scope, { Tabs });
 
 // components/overlays/Drawer.jsx
 try { (() => {
+// Dialog behaviour: focus moves into the dialog on open, Tab stays inside it,
+// Escape closes it, and focus returns to the element that opened it.
+function useDialogFocus(open, onClose, ref) {
+  React.useEffect(() => {
+    if (!open || !ref.current) return;
+    const prev = document.activeElement;
+    const sel = 'a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex]:not([tabindex="-1"])';
+    const first = ref.current.querySelector(sel);
+    (first || ref.current).focus();
+    const onKey = e => {
+      if (e.key === "Escape") {
+        e.stopPropagation();
+        onClose && onClose();
+        return;
+      }
+      if (e.key !== "Tab" || !ref.current) return;
+      const f = [...ref.current.querySelectorAll(sel)];
+      if (!f.length) {
+        e.preventDefault();
+        return;
+      }
+      const a = f[0],
+        z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) {
+        e.preventDefault();
+        z.focus();
+      } else if (!e.shiftKey && document.activeElement === z) {
+        e.preventDefault();
+        a.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      prev && prev.focus && prev.focus();
+    };
+  }, [open]);
+}
+
 /**
  * Drawer (Offcanvas) — side panel that slides in over a scrim.
  * Controlled via `open`. `side`: "right" | "left".
@@ -5721,6 +7325,8 @@ function Drawer({
   className = "",
   style = {}
 }) {
+  const dlg = React.useRef(null);
+  useDialogFocus(open, onClose, dlg);
   if (!open) return null;
   const edge = side === "left" ? {
     left: 0
@@ -5739,6 +7345,9 @@ function Drawer({
   }, /*#__PURE__*/React.createElement("div", {
     role: "dialog",
     "aria-modal": "true",
+    ref: dlg,
+    tabIndex: -1,
+    "aria-label": typeof title === "string" ? title : undefined,
     className: `ax-drawer ${className}`,
     onClick: e => e.stopPropagation(),
     style: {
@@ -5773,6 +7382,7 @@ function Drawer({
       color: "var(--ax-text-primary)"
     }
   }, title), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {
@@ -5869,6 +7479,7 @@ function ButtonTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     style: {
@@ -5924,6 +7535,7 @@ function IconTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     "aria-label": label || "More",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
@@ -5950,6 +7562,7 @@ function AvatarTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     "aria-label": label || "Account menu",
     style: {
       width: "2.5rem",
@@ -6007,6 +7620,8 @@ function Item({
     role: it.checkbox ? "menuitemcheckbox" : "menuitem",
     "aria-checked": it.checkbox ? !!it.checked : undefined,
     disabled: dis,
+    className: "ax-dd-item",
+    tabIndex: -1,
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onClick: () => {
@@ -6118,13 +7733,34 @@ function Dropdown({
 }) {
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
+  const menuRef = React.useRef(null);
+  const pending = React.useRef(null); // "first" | "last" when opened from the keyboard
+  const itemsOf = () => menuRef.current ? [...menuRef.current.querySelectorAll(".ax-dd-item:not(:disabled)")] : [];
+  const trigEl = () => ref.current ? ref.current.querySelector(".ax-dd-trigger, [aria-haspopup], button, [tabindex]") : null;
+  const close = refocus => {
+    setOpen(false);
+    if (refocus) {
+      const t = trigEl();
+      t && t.focus();
+    }
+  };
+  React.useEffect(() => {
+    if (!open || !pending.current) return;
+    const list = itemsOf();
+    const el = pending.current === "last" ? list[list.length - 1] : list[0];
+    pending.current = null;
+    el && el.focus();
+  }, [open]);
   React.useEffect(() => {
     if (!open) return;
     const onDoc = e => {
       if (ref.current && !ref.current.contains(e.target)) setOpen(false);
     };
     const onKey = e => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        e.preventDefault();
+        close(true);
+      }
     };
     document.addEventListener("mousedown", onDoc);
     document.addEventListener("keydown", onKey);
@@ -6134,7 +7770,16 @@ function Dropdown({
     };
   }, [open]);
   const side = align || (type === "button" && !trigger ? "left" : "right");
-  const trig = trigger ? trigger : type === "icon" ? /*#__PURE__*/React.createElement(IconTrigger, {
+  const trig = trigger ? React.isValidElement(trigger) ? React.cloneElement(trigger, {
+    "aria-haspopup": "menu",
+    "aria-expanded": open,
+    className: `${trigger.props.className || ""} ax-dd-trigger`.trim(),
+    // a non-button element used as trigger becomes a focusable button
+    ...(typeof trigger.type === "string" && trigger.type !== "button" && !trigger.props.role ? {
+      role: "button",
+      tabIndex: trigger.props.tabIndex ?? 0
+    } : {})
+  }) : trigger : type === "icon" ? /*#__PURE__*/React.createElement(IconTrigger, {
     open: open,
     label: label
   }) : type === "avatar" ? /*#__PURE__*/React.createElement(AvatarTrigger, {
@@ -6157,9 +7802,21 @@ function Dropdown({
   }, /*#__PURE__*/React.createElement("span", {
     onClick: () => setOpen(o => !o),
     onKeyDown: e => {
-      if (e.key === "Enter" || e.key === " ") {
+      // Menu button pattern: Enter/Space/ArrowDown open and focus the first item; ArrowUp the last.
+      if (e.key === "Enter" || e.key === " " || e.key === "ArrowDown") {
         e.preventDefault();
-        setOpen(o => !o);
+        pending.current = "first";
+        if (open) {
+          const l = itemsOf();
+          l[0] && l[0].focus();
+        } else setOpen(true);
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        pending.current = "last";
+        if (open) {
+          const l = itemsOf();
+          l[l.length - 1] && l[l.length - 1].focus();
+        } else setOpen(true);
       }
     },
     style: {
@@ -6167,6 +7824,24 @@ function Dropdown({
     }
   }, trig), open ? /*#__PURE__*/React.createElement("div", {
     role: "menu",
+    ref: menuRef,
+    "aria-label": typeof label === "string" ? label : "Menu",
+    onKeyDown: e => {
+      const list = itemsOf();
+      const i = list.indexOf(document.activeElement);
+      const to = {
+        ArrowDown: i + 1,
+        ArrowUp: i - 1,
+        Home: 0,
+        End: list.length - 1
+      }[e.key];
+      if (to != null && list.length) {
+        e.preventDefault();
+        list[(to + list.length) % list.length].focus();
+      } else if (e.key === "Tab") {
+        setOpen(false);
+      }
+    },
     style: {
       position: "absolute",
       top: "calc(100% + 0.5rem)",
@@ -6227,7 +7902,7 @@ function Dropdown({
     return /*#__PURE__*/React.createElement(Item, {
       key: i,
       it: it,
-      close: () => setOpen(false)
+      close: () => close(true)
     });
   }))) : null);
 }
@@ -6236,6 +7911,45 @@ Object.assign(__ds_scope, { Dropdown });
 
 // components/overlays/Modal.jsx
 try { (() => {
+// Dialog behaviour: focus moves into the dialog on open, Tab stays inside it,
+// Escape closes it, and focus returns to the element that opened it.
+function useDialogFocus(open, onClose, ref) {
+  React.useEffect(() => {
+    if (!open || !ref.current) return;
+    const prev = document.activeElement;
+    const sel = 'a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex]:not([tabindex="-1"])';
+    const first = ref.current.querySelector(sel);
+    (first || ref.current).focus();
+    const onKey = e => {
+      if (e.key === "Escape") {
+        e.stopPropagation();
+        onClose && onClose();
+        return;
+      }
+      if (e.key !== "Tab" || !ref.current) return;
+      const f = [...ref.current.querySelectorAll(sel)];
+      if (!f.length) {
+        e.preventDefault();
+        return;
+      }
+      const a = f[0],
+        z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) {
+        e.preventDefault();
+        z.focus();
+      } else if (!e.shiftKey && document.activeElement === z) {
+        e.preventDefault();
+        a.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      prev && prev.focus && prev.focus();
+    };
+  }, [open]);
+}
+
 /**
  * Modal — centered dialog over a scrim. Controlled via `open`.
  * Renders nothing when closed. Includes header (title + close), body, footer.
@@ -6250,6 +7964,8 @@ function Modal({
   className = "",
   style = {}
 }) {
+  const dlg = React.useRef(null);
+  useDialogFocus(open, onClose, dlg);
   if (!open) return null;
   return /*#__PURE__*/React.createElement("div", {
     className: "ax-modal-backdrop",
@@ -6268,6 +7984,8 @@ function Modal({
   }, /*#__PURE__*/React.createElement("div", {
     role: "dialog",
     "aria-modal": "true",
+    ref: dlg,
+    tabIndex: -1,
     "aria-label": typeof title === "string" ? title : undefined,
     className: `ax-modal ${className}`,
     onClick: e => e.stopPropagation(),
@@ -6302,6 +8020,7 @@ function Modal({
       color: "var(--ax-text-primary)"
     }
   }, title), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {
@@ -7189,6 +8908,16 @@ __ds_ns.Skeleton = __ds_scope.Skeleton;
 
 __ds_ns.Table = __ds_scope.Table;
 
+__ds_ns.TableLead = __ds_scope.TableLead;
+
+__ds_ns.TableTrend = __ds_scope.TableTrend;
+
+__ds_ns.TableActions = __ds_scope.TableActions;
+
+__ds_ns.TableSelectionBar = __ds_scope.TableSelectionBar;
+
+__ds_ns.TablePagination = __ds_scope.TablePagination;
+
 __ds_ns.Alert = __ds_scope.Alert;
 
 __ds_ns.Badge = __ds_scope.Badge;
@@ -7216,6 +8945,8 @@ __ds_ns.Datepicker = __ds_scope.Datepicker;
 __ds_ns.FileUpload = __ds_scope.FileUpload;
 
 __ds_ns.FormField = __ds_scope.FormField;
+
+__ds_ns.NumberStepper = __ds_scope.NumberStepper;
 
 __ds_ns.Input = __ds_scope.Input;
 
